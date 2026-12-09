@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:40:08.259936+00:00",
+ "atualizado": "2026-12-08T23:59:13.759504+00:00",
  "juros": {
   "meses": [
    "2025-01",
@@ -2580,24 +2580,24 @@
    },
    {
     "nome": "Petróleo Brent",
-    "valor": 90.79,
+    "valor": 90.67,
     "unidade": "US$",
     "casas": 2,
-    "var": 1.0
+    "var": 0.87
    },
    {
     "nome": "Ouro",
-    "valor": 3782.4,
+    "valor": 3778.3,
     "unidade": "US$",
     "casas": 2,
-    "var": -0.06
+    "var": -0.17
    },
    {
     "nome": "Bitcoin",
-    "valor": 47403.57,
+    "valor": 47263.94,
     "unidade": "US$",
     "casas": 0,
-    "var": 0.0
+    "var": -0.29
    }
   ],
   "acoes": [
@@ -2689,11 +2689,11 @@
      {
       "nome": "Dólar comercial",
       "simbolo": "BRL=X",
-      "valor": 5.7094,
+      "valor": 5.7107,
       "unidade": "R$",
       "casas": 4,
-      "var": 0.15,
-      "var_mes": 3.74,
+      "var": 0.18,
+      "var_mes": 3.77,
       "serie": [
        5.5034,
        5.5086,
@@ -2716,17 +2716,17 @@
        5.5882,
        5.6585,
        5.7006,
-       5.7094
+       5.7107
       ]
      },
      {
       "nome": "Euro",
       "simbolo": "EURBRL=X",
-      "valor": 6.2022,
+      "valor": 6.2031,
       "unidade": "R$",
       "casas": 4,
-      "var": 0.54,
-      "var_mes": 1.16,
+      "var": 0.55,
+      "var_mes": 1.17,
       "serie": [
        6.1312,
        6.1767,
@@ -2749,17 +2749,17 @@
        6.0533,
        6.1125,
        6.169,
-       6.2022
+       6.2031
       ]
      },
      {
       "nome": "Libra",
       "simbolo": "GBPBRL=X",
-      "valor": 7.4304,
+      "valor": 7.431,
       "unidade": "R$",
       "casas": 4,
-      "var": 0.33,
-      "var_mes": 1.08,
+      "var": 0.34,
+      "var_mes": 1.09,
       "serie": [
        7.3509,
        7.4043,
@@ -2782,7 +2782,7 @@
        7.2674,
        7.3368,
        7.4056,
-       7.4304
+       7.431
       ]
      }
     ]
@@ -2930,7 +2930,7 @@
       "valor": 6173.87,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.23,
+      "var": -0.45,
       "var_mes": -1.85,
       "serie": [
        6290.4502,
@@ -2953,8 +2953,7 @@
        6210.5898,
        6221.0098,
        6201.54,
-       6188.3901,
-       6173.8701
+       6188.3901
       ]
      },
      {
@@ -2963,7 +2962,7 @@
       "valor": 25758.99,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.16,
+      "var": -0.61,
       "var_mes": -1.93,
       "serie": [
        26267.1895,
@@ -2986,8 +2985,7 @@
        25801.2402,
        25812.6797,
        25917.0508,
-       25799.3594,
-       25758.9902
+       25799.3594
       ]
      },
      {
@@ -3029,7 +3027,7 @@
       "valor": 8310.46,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.43,
+      "var": -0.44,
       "var_mes": 0.94,
       "serie": [
        8233.2998,
@@ -3052,8 +3050,7 @@
        8359.0898,
        8365.5898,
        8347.4004,
-       8346.75,
-       8310.46
+       8346.75
       ]
      }
     ]
@@ -3206,11 +3203,11 @@
      {
       "nome": "IPC (México)",
       "simbolo": "^MXX",
-      "valor": 70896.56,
+      "valor": 70871.57,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.11,
-      "var_mes": -1.33,
+      "var": -0.14,
+      "var_mes": -1.37,
       "serie": [
        71855.6406,
        71893.8828,
@@ -3232,7 +3229,7 @@
        71732.4609,
        71555.6719,
        70972.5,
-       70896.5625
+       70871.5703
       ]
      }
     ]
@@ -3376,11 +3373,11 @@
      {
       "nome": "Petróleo Brent (US$/barril)",
       "simbolo": "BZ=F",
-      "valor": 90.79,
+      "valor": 90.67,
       "unidade": "US$",
       "casas": 2,
-      "var": 1.0,
-      "var_mes": -1.92,
+      "var": 0.87,
+      "var_mes": -2.05,
       "serie": [
        92.57,
        91.49,
@@ -3402,17 +3399,17 @@
        92.94,
        91.63,
        89.89,
-       90.79
+       90.67
       ]
      },
      {
       "nome": "Petróleo WTI (US$/barril)",
       "simbolo": "CL=F",
-      "valor": 82.26,
+      "valor": 82.13,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.82,
-      "var_mes": -5.28,
+      "var": 0.66,
+      "var_mes": -5.43,
       "serie": [
        86.85,
        86.04,
@@ -3434,17 +3431,17 @@
        84.36,
        83.15,
        81.59,
-       82.26
+       82.13
       ]
      },
      {
       "nome": "Ouro (US$/onça)",
       "simbolo": "GC=F",
-      "valor": 3782.4,
+      "valor": 3778.3,
       "unidade": "US$",
       "casas": 2,
-      "var": -0.06,
-      "var_mes": -8.07,
+      "var": -0.17,
+      "var_mes": -8.17,
       "serie": [
        4114.5,
        4030.2,
@@ -3466,17 +3463,17 @@
        3770.8999,
        3783.3,
        3784.8,
-       3782.3999
+       3778.3
       ]
      },
      {
       "nome": "Prata (US$/onça)",
       "simbolo": "SI=F",
-      "valor": 45.21,
+      "valor": 44.96,
       "unidade": "US$",
       "casas": 2,
-      "var": 1.29,
-      "var_mes": -13.99,
+      "var": 0.73,
+      "var_mes": -14.47,
       "serie": [
        52.564,
        51.101,
@@ -3498,17 +3495,17 @@
        45.926,
        45.683,
        44.634,
-       45.21
+       44.96
       ]
      },
      {
       "nome": "Cobre (US$/libra)",
       "simbolo": "HG=F",
-      "valor": 5.586,
+      "valor": 5.5635,
       "unidade": "US$",
       "casas": 3,
-      "var": 2.14,
-      "var_mes": -11.73,
+      "var": 1.73,
+      "var_mes": -12.09,
       "serie": [
        6.3285,
        6.2195,
@@ -3530,7 +3527,7 @@
        5.618,
        5.578,
        5.469,
-       5.586
+       5.5635
       ]
      },
      {
@@ -3668,11 +3665,11 @@
      {
       "nome": "Índice do dólar (DXY)",
       "simbolo": "DX-Y.NYB",
-      "valor": 104.74,
+      "valor": 104.753,
       "unidade": "pts",
       "casas": 2,
-      "var": 0.1,
-      "var_mes": 3.04,
+      "var": 0.11,
+      "var_mes": 3.05,
       "serie": [
        101.65,
        102.23,
@@ -3694,7 +3691,7 @@
        105.04,
        104.9,
        104.64,
-       104.74
+       104.753
       ]
      },
      {
@@ -3733,10 +3730,10 @@
      {
       "nome": "Dólar / iene",
       "simbolo": "JPY=X",
-      "valor": 160.753,
+      "valor": 160.748,
       "unidade": "¥",
       "casas": 2,
-      "var": 0.01,
+      "var": 0.0,
       "var_mes": 1.55,
       "serie": [
        158.292,
@@ -3760,7 +3757,7 @@
        160.578,
        160.935,
        160.74,
-       160.753
+       160.748
       ]
      },
      {
@@ -3832,11 +3829,11 @@
      {
       "nome": "Dólar / peso mexicano",
       "simbolo": "MXN=X",
-      "valor": 19.847,
+      "valor": 19.868,
       "unidade": "MXN",
       "casas": 4,
-      "var": 0.5,
-      "var_mes": 6.49,
+      "var": 0.61,
+      "var_mes": 6.6,
       "serie": [
        18.6374,
        18.5334,
@@ -3859,7 +3856,7 @@
        19.5599,
        19.7033,
        19.748,
-       19.847
+       19.868
       ]
      }
     ]
@@ -3870,11 +3867,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 47403.57,
+      "valor": 47263.94,
       "unidade": "US$",
       "casas": 0,
-      "var": 0.0,
-      "var_mes": -36.44,
+      "var": -0.29,
+      "var_mes": -36.63,
       "serie": [
        74584.6484,
        75223.1484,
@@ -3906,17 +3903,17 @@
        43018.3359,
        46408.9492,
        47403.4336,
-       47403.5703
+       47263.9414
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1429.67,
+      "valor": 1428.14,
       "unidade": "US$",
       "casas": 0,
-      "var": -0.86,
-      "var_mes": -32.59,
+      "var": -0.97,
+      "var_mes": -32.67,
       "serie": [
        2120.9802,
        2131.4985,
@@ -3948,7 +3945,7 @@
        1327.8859,
        1431.2723,
        1442.1001,
-       1429.67
+       1428.14
       ]
      }
     ]
@@ -4839,6 +4836,17 @@
       "2017": 12.79,
       "2016": 11.58
      },
+     "divida": {
+      "2024": 81.86,
+      "2023": 83.03,
+      "2022": 79.1,
+      "2021": 85.01,
+      "2020": 98.71,
+      "2019": 92.57,
+      "2018": 86.61,
+      "2017": 83.67,
+      "2016": 73.42
+     },
      "conta_corrente": {
       "2025": -2.93,
       "2024": -2.99,
@@ -4917,6 +4925,17 @@
       "2018": 3.9,
       "2017": 4.36,
       "2016": 4.87
+     },
+     "divida": {
+      "2024": 115.79,
+      "2023": 114.74,
+      "2022": 112.72,
+      "2021": 118.28,
+      "2020": 124.51,
+      "2019": 100.23,
+      "2018": 98.63,
+      "2017": 97.21,
+      "2016": 98.12
      },
      "conta_corrente": {
       "2025": -3.83,
@@ -4998,6 +5017,7 @@
       "2017": 4.47,
       "2016": 4.56
      },
+     "divida": {},
      "conta_corrente": {
       "2025": 3.77,
       "2024": 2.47,
@@ -5078,6 +5098,7 @@
       "2017": 3.78,
       "2016": 4.1
      },
+     "divida": {},
      "conta_corrente": {
       "2025": 4.45,
       "2024": 5.89,
@@ -5158,6 +5179,7 @@
       "2017": 2.82,
       "2016": 3.13
      },
+     "divida": {},
      "conta_corrente": {
       "2025": 4.86,
       "2024": 4.62,
@@ -5237,6 +5259,17 @@
       "2018": 4.14,
       "2017": 4.5,
       "2016": 4.91
+     },
+     "divida": {
+      "2024": 130.74,
+      "2023": 136.14,
+      "2022": 138.22,
+      "2021": 183.8,
+      "2020": 194.68,
+      "2019": 158.97,
+      "2018": 156.77,
+      "2017": 160.14,
+      "2016": 155.58
      },
      "conta_corrente": {
       "2025": -3.13,
@@ -5318,6 +5351,7 @@
       "2017": 9.41,
       "2016": 10.06
      },
+     "divida": {},
      "conta_corrente": {
       "2025": -0.33,
       "2024": -0.33,
@@ -5398,6 +5432,7 @@
       "2017": 11.21,
       "2016": 11.69
      },
+     "divida": {},
      "conta_corrente": {
       "2025": 1.15,
       "2024": 1.1,
@@ -5477,6 +5512,17 @@
       "2018": 5.84,
       "2017": 6.43,
       "2016": 7.04
+     },
+     "divida": {
+      "2024": 64.13,
+      "2023": 60.46,
+      "2022": 59.43,
+      "2021": 68.76,
+      "2020": 74.55,
+      "2019": 53.36,
+      "2018": 53.14,
+      "2017": 54.46,
+      "2016": 56.02
      },
      "conta_corrente": {
       "2025": -0.96,
@@ -5558,6 +5604,11 @@
       "2017": 7.63,
       "2016": 7.61
      },
+     "divida": {
+      "2018": 46.52,
+      "2017": 47.58,
+      "2016": 47.63
+     },
      "conta_corrente": {
       "2025": -0.51,
       "2024": -0.85,
@@ -5638,6 +5689,14 @@
       "2017": 3.42,
       "2016": 3.85
      },
+     "divida": {
+      "2024": 50.27,
+      "2023": 45.15,
+      "2022": 43.97,
+      "2021": 44.86,
+      "2020": 45.84,
+      "2019": 41.33
+     },
      "conta_corrente": {
       "2025": -0.51,
       "2024": -0.92,
@@ -5715,6 +5774,7 @@
       "2017": 8.35,
       "2016": 8.09
      },
+     "divida": {},
      "conta_corrente": {
       "2025": -1.14,
       "2024": 0.92,
@@ -5795,6 +5855,7 @@
       "2017": 7.26,
       "2016": 6.93
      },
+     "divida": {},
      "conta_corrente": {
       "2025": -1.22,
       "2024": -1.17,
@@ -5874,6 +5935,17 @@
       "2018": 9.36,
       "2017": 9.09,
       "2016": 8.92
+     },
+     "divida": {
+      "2024": 71.2,
+      "2023": 71.21,
+      "2022": 70.26,
+      "2021": 80.43,
+      "2020": 91.16,
+      "2019": 72.7,
+      "2018": 71.65,
+      "2017": 66.73,
+      "2016": 66.91
      },
      "conta_corrente": {
       "2025": -2.41,
@@ -5955,6 +6027,17 @@
       "2017": 3.65,
       "2016": 3.65
      },
+     "divida": {
+      "2024": 47.81,
+      "2023": 48.55,
+      "2022": 47.61,
+      "2021": 45.83,
+      "2020": 43.78,
+      "2019": 37.7,
+      "2018": 35.52,
+      "2017": 35.45,
+      "2016": 36.15
+     },
      "conta_corrente": {
       "2025": 6.57,
       "2024": 5.33,
@@ -6034,6 +6117,17 @@
       "2018": 26.91,
       "2017": 27.04,
       "2016": 26.54
+     },
+     "divida": {
+      "2024": 82.76,
+      "2023": 79.41,
+      "2022": 76.23,
+      "2021": 74.08,
+      "2020": 75.73,
+      "2019": 64.59,
+      "2018": 59.1,
+      "2017": 56.26,
+      "2016": 53.74
      },
      "conta_corrente": {
       "2025": -0.42,
@@ -6302,10 +6396,100 @@
  },
  "noticias": [
   {
-   "titulo": "Ibovespa: desconfiança com fiscal pesa e Ibovespa atinge menor nível desde novembro",
+   "titulo": "Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
-   "data": "2026-12-08T21:39:50+00:00"
+   "link": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/",
+   "data": "2026-12-08T23:52:53+00:00"
+  },
+  {
+   "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+   "data": "2026-12-08T23:43:00+00:00"
+  },
+  {
+   "titulo": "Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
+   "data": "2026-12-08T23:39:39+00:00"
+  },
+  {
+   "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal - Agência Brasil",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFNud0w1RFVTQnpoSmxISnNZRHc2RHNWVW94dkdTT0pyUE92V0VjWlM4ek8yeXJMVTY1TEpMTl9mbVBfOC0yU3VPdklSLUtIYVVJZTA2UWpvZkZUMXQwS2RiNEh1cjd6elNtNVlFUHRsckQ3ZWpOVUMwQzdqSzFNZUVZSVh6YnFFa0RLUzBEVkMxTm5INnZlNXl6UkhaTG1U?oc=5",
+   "data": "2026-12-08T23:29:00+00:00"
+  },
+  {
+   "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+   "data": "2026-12-08T23:29:00+00:00"
+  },
+  {
+   "titulo": "“Dividendos serão os vencedores”: os destaques da 2ª noite do Onde Investir InfoMoney",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
+   "data": "2026-12-08T23:15:13+00:00"
+  },
+  {
+   "titulo": "Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/",
+   "data": "2026-12-08T23:09:25+00:00"
+  },
+  {
+   "titulo": "INSS divulga calendário de pagamentos para 2027",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+   "data": "2026-12-08T22:30:00+00:00"
+  },
+  {
+   "titulo": "Senado aprova urgência de projeto que pune bancos que recusem políticos",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/senado-aprova-urgencia-de-projeto-que-pune-bancos-que-recusem-politicos/",
+   "data": "2026-12-08T22:28:02+00:00"
+  },
+  {
+   "titulo": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
+   "data": "2026-12-08T22:22:00+00:00"
+  },
+  {
+   "titulo": "Diretor de comunicações da Casa Branca deixará governo Trump em 2027",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/diretor-de-comunicacoes-da-casa-branca-deixara-governo-trump-em-2027/",
+   "data": "2026-12-08T22:21:24+00:00"
+  },
+  {
+   "titulo": "Jaques: Tendência é que corte de emendas se concentre apenas em emendas de bancada",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/jaques-tendencia-e-que-corte-de-emendas-se-concentre-apenas-em-emendas-de-bancada/",
+   "data": "2026-12-08T22:16:31+00:00"
+  },
+  {
+   "titulo": "Crédito tributário para bancos no pacote fiscal deve ficar restrito a calotes do agro",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/credito-tributario-para-bancos-no-pacote-fiscal-deve-ficar-restrito-a-calotes-do-agro/",
+   "data": "2026-12-08T22:07:41+00:00"
+  },
+  {
+   "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
+   "data": "2026-12-08T22:07:00+00:00"
+  },
+  {
+   "titulo": "Maioria dos líderes concorda com redução de R$ 11 bilhões de emendas, diz Benevides",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/maioria-dos-lideres-concorda-com-reducao-de-r-11-bilhoes-de-emendas-diz-benevides/",
+   "data": "2026-12-08T22:06:03+00:00"
+  },
+  {
+   "titulo": "Durigan: PEC vai cortar 30% de todas as emendas; definição como caberá ao Congresso",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/durigan-pec-vai-cortar-30-de-todas-as-emendas-definicao-como-cabera-ao-congresso/",
+   "data": "2026-12-08T22:04:57+00:00"
   },
   {
    "titulo": "Diagnóstico de que existe uma crise fiscal no Brasil é ‘mentiroso’, afirma economista - Brasil de Fato",
@@ -6314,82 +6498,16 @@
    "data": "2026-12-08T21:35:00+00:00"
   },
   {
-   "titulo": "Wall Street sobe com recuperação de techs enquanto investidores aguardam Fed",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/wall-street-sobe-com-recuperacao-de-techs-enquanto-investidores-aguardam-fed/",
-   "data": "2026-12-08T21:34:19+00:00"
-  },
-  {
-   "titulo": "Ibovespa cai mais uma vez, ainda na esteira do pacote fiscal; dólar sobe a R$ 5,72",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/",
-   "data": "2026-12-08T21:28:06+00:00"
-  },
-  {
-   "titulo": "Ao vivo: XP e JPMorgan Asset mostram como montar a carteira para 2027",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
-   "data": "2026-12-08T21:16:30+00:00"
-  },
-  {
-   "titulo": "Governo do DF propõe federalização ou privatização do BRB - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWpESlItaXFIb0x2blJrTlk3VS1yWEItbTN1QVprQkp1Z1FoSWpsSHY5MjRsQ1FtMEFUTGZ2VlcwWFBPendaY2ctRFY5M2JiYXVmM3RrVW14dmJZaktJM2RneEpVTVVYMUVzVmFESER2R1BHSHJzR0lvVVVoV1hIa2twY2IxZTVZTUNjOVFSdkNvRWNWbDE3MG5sZWxIRDhzUWF2M3g2NHluY2ZabV8yTV9EQkZiUQ?oc=5",
-   "data": "2026-12-08T21:15:00+00:00"
-  },
-  {
    "titulo": "Governo do DF propõe federalização ou privatização do BRB",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
    "data": "2026-12-08T21:15:00+00:00"
   },
   {
-   "titulo": "Comissão da Câmara aprova texto-base de PEC que reduz maioridade penal para 16 anos",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/comissao-da-camara-aprova-texto-base-de-pec-que-reduz-maioridade-penal-para-16-anos/",
-   "data": "2026-12-08T21:11:48+00:00"
-  },
-  {
-   "titulo": "Rota do Pequi: XP espera postura mais seletiva da Motiva e da EcoRodovias em leilão",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/rota-do-pequi-xp-espera-postura-mais-seletiva-da-motiva-e-da-ecorodovias-em-leilao/",
-   "data": "2026-12-08T21:00:00+00:00"
-  },
-  {
-   "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeTdqdzVWdmhfa1JvQnNwWDNyVGJNWkpTZTlSQ0hzRVkwZ1JFMXJmeTBTOHh0VjQ1QmRvN0dVaXUybWxHLVJaWmZRX05SZUUtOHpyVW45bGJ4Ykl5al84cW5qSXUwLVQzMVN3dmhBdUtEcUV1VmlGd0h4U2lWcjNqUm84QWZyXzBXRU5iVHlrX2lydmdCdkotcWVxeGVTdThkVU56SzVCeVZQNzhIaktwVUZUQmVvMlBHa2M5N0Rn?oc=5",
-   "data": "2026-12-08T20:59:00+00:00"
-  },
-  {
    "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar",
    "data": "2026-12-08T20:59:00+00:00"
-  },
-  {
-   "titulo": "RD Saúde (RADL3): GLP-1 voltam a oferecer potencial de valorização para as ações",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-glp-1-voltam-a-oferecer-potencial-de-valorizacao-para-as-acoes/",
-   "data": "2026-12-08T20:45:00+00:00"
-  },
-  {
-   "titulo": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-08122026/",
-   "data": "2026-12-08T20:44:20+00:00"
-  },
-  {
-   "titulo": "Criptomoedas: bitcoin volta a cair, mas fluxos positivos em ETFs limitam perdas",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-volta-a-cair-mas-fluxos-positivos-em-etfs-limitam-perdas/",
-   "data": "2026-12-08T20:42:21+00:00"
-  },
-  {
-   "titulo": "Taxas dos DIs fecham em alta com desconfiança do mercado sobre pacote fiscal",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-alta-com-desconfianca-do-mercado-sobre-pacote-fiscal/",
-   "data": "2026-12-08T20:33:09+00:00"
   },
   {
    "titulo": "BNDES e Ipea firmam convênio para monitorar ações do Fundo Rio Doce",
@@ -6410,6 +6528,12 @@
    "data": "2026-12-08T17:00:39+00:00"
   },
   {
+   "titulo": "Dólar sobe mais de 1,5% e se aproxima de R$ 5,80 - SBT News",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1ZzcXZfTnZCbFBMVkJBOW5UMkJtMVFkRzFLX1dyOXc5aEVwWHVCUE5IOWRRS21hMWZmZG5UOVR2VkVMU01PTUc1blY3MlZEYnNsa3VoMWNGNGRqM281b20zMWhXcE5ka25oVU5CUWhMaVJMUXpzaWYycmZ5T1hzWkpDeWtvYlc0Y2dUbE1wTEw?oc=5",
+   "data": "2026-12-08T15:29:00+00:00"
+  },
+  {
    "titulo": "Lula deve escolher Rossano Maranhão para presidir Banco do Brasil diante de crise - Folha de S.Paulo",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUmhqb2hYd3ZhZXZZNExfQTZpdXRXWE5QTFpLVnBKQVNyaGZjUGEydFJEV2t2SXNHQUF6QUdvandUZWJGYXpjV3kzUkFXR3RjbHR3ZDh1YmJfMUdWZTNQZEJsaUJnb3VoLWR2UG5TeTRrRnROY3ZXdFRla09KUG1YMS1CLWRDRDV0NFJuMVBCbVlYSGktN1hIUmc2Sy1iZkxFQ2o4ZmdKVEZGbEFvcWpoMkF6Unp4a0wweVF0NmdnWFg5UXAwSXAwdEdIWWdFZw?oc=5",
@@ -6428,16 +6552,10 @@
    "data": "2026-12-08T13:30:00+00:00"
   },
   {
-   "titulo": "Brasil emprega mais jovens inexperientes que países da América Latina",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
-   "data": "2026-12-08T12:36:00+00:00"
-  },
-  {
-   "titulo": "Governo amplia renegociação de dívida rural; entenda",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
-   "data": "2026-12-08T12:11:00+00:00"
+   "titulo": "Brasil é pobre, mas cobra imposto como se fosse rico, diz Marcos Lisboa - Poder360",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN3dJQUhybHNSQmpyREFMRXFPVmdRaTBncEkwLXRRbXJPaE10dW5vdUh6N0cwQU1jVUU3SWUwa2ZiRjBLb1JTOWhXeFhsMGpray04SFg5ekNaRzNyZWlWNVZRbldLUUtHOFpzeXl5REZvMTJxRnpHQVZacXF5U2doc0QtODMtRXh0eDFMbjN2a1FXOGlhM29qYlY5WkF4TFhuVUlJZUZxTG5TZUNBQ0NoV0ItNA?oc=5",
+   "data": "2026-12-08T11:48:02+00:00"
   },
   {
    "titulo": "'Panda bonds': Brasil anuncia primeira emissão de títulos da dívida pública na China; entenda - G1",
@@ -6446,40 +6564,16 @@
    "data": "2026-12-08T11:34:28+00:00"
   },
   {
-   "titulo": "Juros e reforma tributária do Brasil são riscos à aviação, diz Iata - Poder360",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSDlWa1BFS012eWxvamZPZWkteDBuSEhvQzhSQWZvMVFUMVE3ci1odjlleEpaMmxqaEJBbzVCY3NTdTNPR1R0V25aRG9iTmRxVE1BQjFlMnNvNVJjSnZBZzBnekxRcjNUblhhQmRzLXBQZzg4M1RtdFNqODdGMFB0MGRpT3oyV25GU3hwU21uS1BQMEdndnBvOFRNMkxUNlhCUFFtbFktOTQyanBRN3U0?oc=5",
-   "data": "2026-12-08T11:33:02+00:00"
-  },
-  {
    "titulo": "Análise: Feliz 2030 - CNN Brasil",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGtrMmFFZEQtOWNHTXkyNjljeFJBeGFidW5xZmR6SVJQeFNxQWNLMFdocjhGY2JqQkJ4Snllb3hTUE9wamZiSGNiNENwS1hSTzhNRjFtcVVXM2dkbnlHdVlxcDlOSWJycU1XbmZrTDZSVDBfQUloMGl2bkFvX01DdkhXTHVtcW9zLUFhaF92c0RPeXpveTlFTnVMeFpiaFU?oc=5",
    "data": "2026-12-08T08:00:34+00:00"
   },
   {
-   "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
-   "data": "2026-12-07T23:52:00+00:00"
-  },
-  {
    "titulo": "Estreia de Trabuco renova esperança do ‘paloccismo cultural’ - Estadão",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORG42LUlELV9QeWkyWnh1cTB2MThxbVRaMlhZUlE5dlVSNlFwMnRTcUJmc1VUOWRjcjFIUXQyQlJtd0diLWRPYU9SWUtKNVhyOGd0dW4zN202X2FZVU5SeExuTEFmRkdqY3FlTmdEQ3Y5TXFxNjRHWlNRcVpiTkZyM1EweUxIUmVGS2JxbF9jcXhHZEVMTndBcG530gGfAUFVX3lxTFBMTHJ5R3RmeDhMb3hSemZHRFl3ZktWeGx3OHk2SFZlVFQtS2t1YTBpaFplT25qWGNJaUZkdDFNT0xwSC11b1M5ZWZXeGZWSEFMVnVYaTVxVmhJZ2o2Wlp2dEtOMVFUU0RRUmY0aV9kVVRiMnBNckRxSzFjczJYYlZseVphQl9oVDU0RUgtQmtPOFJuU1c0dnpVMVR3a0RDNA?oc=5",
    "data": "2026-12-07T22:57:45+00:00"
-  },
-  {
-   "titulo": "Big techs concentram poder e ameaçam democracia, diz relatório",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
-   "data": "2026-12-07T22:49:00+00:00"
-  },
-  {
-   "titulo": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
-   "data": "2026-12-07T22:34:00+00:00"
   }
  ],
  "noticias_ativos": {
