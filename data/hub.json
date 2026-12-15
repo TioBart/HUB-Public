@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T07:13:18.861208+00:00",
+ "atualizado": "2026-12-15T10:42:36.401554+00:00",
  "juros": {
   "meses": [
    "2025-01",
@@ -2580,24 +2580,24 @@
    },
    {
     "nome": "Petróleo Brent",
-    "valor": 85.01,
+    "valor": 82.29,
     "unidade": "US$",
     "casas": 2,
-    "var": 0.27
+    "var": -2.94
    },
    {
     "nome": "Ouro",
-    "valor": 3720.8,
+    "valor": 3725.0,
     "unidade": "US$",
     "casas": 2,
-    "var": 0.85
+    "var": 0.96
    },
    {
     "nome": "Bitcoin",
-    "valor": 44212.5,
+    "valor": 45336.67,
     "unidade": "US$",
     "casas": 0,
-    "var": -7.09
+    "var": -0.79
    }
   ],
   "acoes": [
@@ -2688,11 +2688,11 @@
      {
       "nome": "Dólar comercial",
       "simbolo": "BRL=X",
-      "valor": 5.7705,
+      "valor": 5.7694,
       "unidade": "R$",
       "casas": 4,
-      "var": 0.46,
-      "var_mes": 1.87,
+      "var": 0.44,
+      "var_mes": 1.85,
       "serie": [
        5.6648,
        5.7826,
@@ -2715,17 +2715,17 @@
        5.6766,
        5.7755,
        5.7439,
-       5.7705
+       5.7694
       ]
      },
      {
       "nome": "Euro",
       "simbolo": "EURBRL=X",
-      "valor": 6.1953,
+      "valor": 6.1981,
       "unidade": "R$",
       "casas": 4,
-      "var": 0.05,
-      "var_mes": -0.69,
+      "var": 0.1,
+      "var_mes": -0.64,
       "serie": [
        6.2383,
        6.3532,
@@ -2748,17 +2748,17 @@
        6.1767,
        6.2073,
        6.1919,
-       6.1953
+       6.1981
       ]
      },
      {
       "nome": "Libra",
       "simbolo": "GBPBRL=X",
-      "valor": 7.4096,
+      "valor": 7.4045,
       "unidade": "R$",
       "casas": 4,
-      "var": -0.25,
-      "var_mes": -0.86,
+      "var": -0.32,
+      "var_mes": -0.93,
       "serie": [
        7.4738,
        7.6246,
@@ -2781,7 +2781,7 @@
        7.4019,
        7.454,
        7.4283,
-       7.4096
+       7.4045
       ]
      }
     ]
@@ -2885,11 +2885,11 @@
      {
       "nome": "VIX (volatilidade)",
       "simbolo": "^VIX",
-      "valor": 24.61,
+      "valor": 23.91,
       "unidade": "pts",
       "casas": 2,
-      "var": 5.85,
-      "var_mes": 7.42,
+      "var": -2.84,
+      "var_mes": 4.36,
       "serie": [
        22.91,
        25.46,
@@ -2911,7 +2911,8 @@
        20.73,
        26.23,
        23.25,
-       24.61
+       24.61,
+       23.91
       ]
      }
     ]
@@ -2922,11 +2923,11 @@
      {
       "nome": "Euro Stoxx 50",
       "simbolo": "^STOXX50E",
-      "valor": 6075.15,
+      "valor": 6037.51,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.0,
-      "var_mes": -4.3,
+      "var": -0.62,
+      "var_mes": -4.9,
       "serie": [
        6348.3501,
        6212.1099,
@@ -2948,17 +2949,18 @@
        6210.2998,
        6120.96,
        6075.4302,
-       6075.1499
+       6075.1499,
+       6037.5098
       ]
      },
      {
       "nome": "DAX (Alemanha)",
       "simbolo": "^GDAXI",
-      "valor": 25358.32,
+      "valor": 25231.36,
       "unidade": "pts",
       "casas": 0,
-      "var": 0.17,
-      "var_mes": -4.66,
+      "var": -0.5,
+      "var_mes": -5.14,
       "serie": [
        26598.6406,
        26045.3691,
@@ -2980,17 +2982,18 @@
        25975.2598,
        25605.0508,
        25315.5996,
-       25358.3203
+       25358.3203,
+       25231.3594
       ]
      },
      {
       "nome": "FTSE 100 (Reino Unido)",
       "simbolo": "^FTSE",
-      "valor": 10757.71,
+      "valor": 10703.84,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.31,
-      "var_mes": -1.14,
+      "var": -0.5,
+      "var_mes": -1.63,
       "serie": [
        10881.5996,
        10689.9004,
@@ -3012,17 +3015,18 @@
        10978.2002,
        10877.2998,
        10790.9004,
-       10757.7002
+       10757.7002,
+       10703.8398
       ]
      },
      {
       "nome": "CAC 40 (França)",
       "simbolo": "^FCHI",
-      "valor": 8216.08,
+      "valor": 8182.33,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.17,
-      "var_mes": -1.63,
+      "var": -0.41,
+      "var_mes": -2.03,
       "serie": [
        8352.0,
        8216.7803,
@@ -3044,7 +3048,8 @@
        8375.7803,
        8260.8096,
        8230.29,
-       8216.0801
+       8216.0801,
+       8182.3301
       ]
      }
     ]
@@ -3087,11 +3092,11 @@
      {
       "nome": "Hang Seng (Hong Kong)",
       "simbolo": "^HSI",
-      "valor": 22103.22,
+      "valor": 22126.36,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.03,
-      "var_mes": -6.95,
+      "var": -0.92,
+      "var_mes": -6.85,
       "serie": [
        23753.8398,
        23508.1699,
@@ -3114,17 +3119,17 @@
        22424.4297,
        22227.4102,
        22332.3691,
-       22103.2207
+       22126.3594
       ]
      },
      {
       "nome": "Xangai (China)",
       "simbolo": "000001.SS",
-      "valor": 3628.471,
+      "valor": 3627.564,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.11,
-      "var_mes": 0.72,
+      "var": -0.14,
+      "var_mes": 0.69,
       "serie": [
        3602.5701,
        3584.5791,
@@ -3147,7 +3152,7 @@
        3652.708,
        3629.0979,
        3632.585,
-       3628.4712
+       3627.5642
       ]
      },
      {
@@ -3366,11 +3371,11 @@
      {
       "nome": "Petróleo Brent (US$/barril)",
       "simbolo": "BZ=F",
-      "valor": 85.01,
+      "valor": 82.29,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.27,
-      "var_mes": -8.04,
+      "var": -2.94,
+      "var_mes": -10.98,
       "serie": [
        92.44,
        93.14,
@@ -3392,17 +3397,17 @@
        90.18,
        84.77,
        84.78,
-       85.01
+       82.29
       ]
      },
      {
       "nome": "Petróleo WTI (US$/barril)",
       "simbolo": "CL=F",
-      "valor": 77.75,
+      "valor": 76.7,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.3,
-      "var_mes": -9.3,
+      "var": -1.06,
+      "var_mes": -10.52,
       "serie": [
        85.72,
        86.01,
@@ -3424,17 +3429,17 @@
        81.91,
        77.2,
        77.52,
-       77.75
+       76.7
       ]
      },
      {
       "nome": "Ouro (US$/onça)",
       "simbolo": "GC=F",
-      "valor": 3720.8,
+      "valor": 3725.0,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.85,
-      "var_mes": -3.43,
+      "var": 0.96,
+      "var_mes": -3.32,
       "serie": [
        3853.0,
        3864.2,
@@ -3456,17 +3461,17 @@
        3745.8,
        3743.7,
        3689.6001,
-       3720.8
+       3725.0
       ]
      },
      {
       "nome": "Prata (US$/onça)",
       "simbolo": "SI=F",
-      "valor": 42.805,
+      "valor": 42.97,
       "unidade": "US$",
       "casas": 2,
-      "var": 2.58,
-      "var_mes": -8.51,
+      "var": 2.97,
+      "var_mes": -8.15,
       "serie": [
        46.785,
        47.288,
@@ -3488,17 +3493,17 @@
        43.903,
        43.292,
        41.73,
-       42.805
+       42.97
       ]
      },
      {
       "nome": "Cobre (US$/libra)",
       "simbolo": "HG=F",
-      "valor": 5.317,
+      "valor": 5.3075,
       "unidade": "US$",
       "casas": 3,
-      "var": 1.57,
-      "var_mes": -11.35,
+      "var": 1.38,
+      "var_mes": -11.5,
       "serie": [
        5.9975,
        5.976,
@@ -3520,7 +3525,7 @@
        5.475,
        5.389,
        5.235,
-       5.317
+       5.3075
       ]
      },
      {
@@ -3557,11 +3562,11 @@
      {
       "nome": "Soja (US¢/bushel)",
       "simbolo": "ZS=F",
-      "valor": 1248.5,
+      "valor": 1243.5,
       "unidade": "US¢",
       "casas": 2,
-      "var": -0.44,
-      "var_mes": 1.59,
+      "var": -0.84,
+      "var_mes": 1.18,
       "serie": [
        1229.0,
        1225.5,
@@ -3583,17 +3588,17 @@
        1272.0,
        1264.25,
        1254.0,
-       1248.5
+       1243.5
       ]
      },
      {
       "nome": "Milho (US¢/bushel)",
       "simbolo": "ZC=F",
-      "valor": 445.75,
+      "valor": 444.75,
       "unidade": "US¢",
       "casas": 2,
-      "var": 4.82,
-      "var_mes": -0.67,
+      "var": 4.59,
+      "var_mes": -0.89,
       "serie": [
        448.75,
        446.75,
@@ -3615,17 +3620,17 @@
        431.75,
        427.25,
        425.25,
-       445.75
+       444.75
       ]
      },
      {
       "nome": "Café arábica (US¢/libra)",
       "simbolo": "KC=F",
-      "valor": 270.7,
+      "valor": 275.0,
       "unidade": "US¢",
       "casas": 2,
-      "var": -2.34,
-      "var_mes": -3.56,
+      "var": -1.33,
+      "var_mes": -2.03,
       "serie": [
        280.7,
        286.6,
@@ -3646,7 +3651,8 @@
        278.75,
        279.55,
        277.2,
-       278.7
+       278.7,
+       275.0
       ]
      }
     ]
@@ -3657,11 +3663,11 @@
      {
       "nome": "Índice do dólar (DXY)",
       "simbolo": "DX-Y.NYB",
-      "valor": 106.031,
+      "valor": 105.962,
       "unidade": "pts",
       "casas": 2,
-      "var": 0.1,
-      "var_mes": 2.4,
+      "var": 0.04,
+      "var_mes": 2.33,
       "serie": [
        103.55,
        103.49,
@@ -3683,17 +3689,17 @@
        105.67,
        105.51,
        105.92,
-       106.031
+       105.962
       ]
      },
      {
       "nome": "Euro / dólar",
       "simbolo": "EURUSD=X",
-      "valor": 1.0735,
+      "valor": 1.0748,
       "unidade": "US$",
       "casas": 4,
-      "var": -0.46,
-      "var_mes": -2.63,
+      "var": -0.34,
+      "var_mes": -2.51,
       "serie": [
        1.1025,
        1.0998,
@@ -3716,17 +3722,17 @@
        1.0892,
        1.0762,
        1.0785,
-       1.0735
+       1.0748
       ]
      },
      {
       "nome": "Dólar / iene",
       "simbolo": "JPY=X",
-      "valor": 161.945,
+      "valor": 161.837,
       "unidade": "¥",
       "casas": 2,
-      "var": 0.33,
-      "var_mes": 1.35,
+      "var": 0.26,
+      "var_mes": 1.29,
       "serie": [
        159.78,
        159.523,
@@ -3749,17 +3755,17 @@
        161.094,
        161.56,
        161.41,
-       161.945
+       161.837
       ]
      },
      {
       "nome": "Dólar / yuan",
       "simbolo": "CNY=X",
-      "valor": 6.6989,
+      "valor": 6.6973,
       "unidade": "CN¥",
       "casas": 4,
-      "var": 0.31,
-      "var_mes": 0.42,
+      "var": 0.29,
+      "var_mes": 0.39,
       "serie": [
        6.671,
        6.6642,
@@ -3782,7 +3788,7 @@
        6.6739,
        6.6781,
        6.6781,
-       6.6989
+       6.6973
       ]
      },
      {
@@ -3821,11 +3827,11 @@
      {
       "nome": "Dólar / peso mexicano",
       "simbolo": "MXN=X",
-      "valor": 19.7851,
+      "valor": 19.7881,
       "unidade": "MXN",
       "casas": 4,
-      "var": -0.26,
-      "var_mes": 6.8,
+      "var": -0.24,
+      "var_mes": 6.81,
       "serie": [
        18.5258,
        18.5178,
@@ -3848,7 +3854,7 @@
        19.7647,
        19.9995,
        19.8359,
-       19.7851
+       19.7881
       ]
      }
     ]
@@ -3859,11 +3865,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 44212.5,
+      "valor": 45336.67,
       "unidade": "US$",
       "casas": 0,
-      "var": -7.09,
-      "var_mes": -32.3,
+      "var": -0.79,
+      "var_mes": -30.58,
       "serie": [
        65305.0625,
        64855.8438,
@@ -3894,17 +3900,18 @@
        46930.4453,
        47602.0625,
        47585.7734,
-       44212.5
+       45696.6406,
+       45336.6719
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1366.59,
+      "valor": 1387.13,
       "unidade": "US$",
       "casas": 0,
-      "var": -7.0,
-      "var_mes": -25.55,
+      "var": 0.27,
+      "var_mes": -24.43,
       "serie": [
        1835.4952,
        1819.2759,
@@ -3935,7 +3942,8 @@
        1448.6273,
        1457.7064,
        1469.5276,
-       1366.59
+       1383.4368,
+       1387.13
       ]
      }
     ]
@@ -4188,587 +4196,587 @@
   ]
  },
  "tesouro": {
-  "data": "2026-12-11",
-  "data_comparacao": "2026-12-04",
+  "data": "2026-12-14",
+  "data_comparacao": "2026-12-08",
   "titulos": [
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2030-12-15",
-    "anos": 4.01,
-    "taxa_compra": 7.01,
-    "taxa_venda": 7.13,
-    "pu_compra": 3429.45,
-    "pu_venda": 3420.01,
-    "var_semana": -0.13
+    "anos": 4.0,
+    "taxa_compra": 7.02,
+    "taxa_venda": 7.14,
+    "pu_compra": 3350.33,
+    "pu_venda": 3421.57,
+    "var_semana": -0.15
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2031-12-15",
-    "anos": 5.01,
-    "taxa_compra": 7.16,
-    "taxa_venda": 7.28,
-    "pu_compra": 4041.93,
-    "pu_venda": 4028.6,
-    "var_semana": -0.1
+    "anos": 5.0,
+    "taxa_compra": 7.17,
+    "taxa_venda": 7.29,
+    "pu_compra": 4042.62,
+    "pu_venda": 4030.27,
+    "var_semana": -0.14
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2032-12-15",
-    "anos": 6.01,
-    "taxa_compra": 7.35,
-    "taxa_venda": 7.47,
-    "pu_compra": 3750.87,
-    "pu_venda": 3734.35,
-    "var_semana": -0.08
+    "anos": 6.0,
+    "taxa_compra": 7.36,
+    "taxa_venda": 7.48,
+    "pu_compra": 3751.19,
+    "pu_venda": 3735.59,
+    "var_semana": -0.13
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2033-12-15",
-    "anos": 7.01,
-    "taxa_compra": 7.44,
-    "taxa_venda": 7.56,
-    "pu_compra": 3482.78,
-    "pu_venda": 3463.61,
-    "var_semana": -0.05
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2034-12-15",
-    "anos": 8.01,
-    "taxa_compra": 7.48,
-    "taxa_venda": 7.6,
-    "pu_compra": 3235.95,
-    "pu_venda": 3214.56,
-    "var_semana": -0.04
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2035-12-15",
-    "anos": 9.01,
-    "taxa_compra": 7.49,
-    "taxa_venda": 7.61,
-    "pu_compra": 3009.87,
-    "pu_venda": 2986.66,
-    "var_semana": -0.04
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2036-12-15",
-    "anos": 10.01,
-    "taxa_compra": 7.47,
-    "taxa_venda": 7.59,
-    "pu_compra": 2805.03,
-    "pu_venda": 2780.3,
-    "var_semana": -0.03
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2037-12-15",
-    "anos": 11.01,
-    "taxa_compra": 7.43,
-    "taxa_venda": 7.55,
-    "pu_compra": 2619.34,
-    "pu_venda": 2593.37,
-    "var_semana": -0.03
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2038-12-15",
-    "anos": 12.01,
-    "taxa_compra": 7.38,
-    "taxa_venda": 7.5,
-    "pu_compra": 2450.32,
-    "pu_venda": 2423.33,
-    "var_semana": -0.04
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2039-12-15",
-    "anos": 13.01,
-    "taxa_compra": 7.32,
-    "taxa_venda": 7.44,
-    "pu_compra": 2296.5,
-    "pu_venda": 2268.67,
-    "var_semana": -0.05
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2040-12-15",
-    "anos": 14.01,
-    "taxa_compra": 7.27,
-    "taxa_venda": 7.39,
-    "pu_compra": 2151.96,
-    "pu_venda": 2123.52,
-    "var_semana": -0.05
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2041-12-15",
-    "anos": 15.01,
-    "taxa_compra": 7.22,
-    "taxa_venda": 7.34,
-    "pu_compra": 2018.33,
-    "pu_venda": 1989.43,
-    "var_semana": -0.07
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2042-12-15",
-    "anos": 16.01,
-    "taxa_compra": 7.18,
-    "taxa_venda": 7.3,
-    "pu_compra": 1892.43,
-    "pu_venda": 1863.25,
-    "var_semana": -0.09
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2043-12-15",
-    "anos": 17.01,
-    "taxa_compra": 7.16,
-    "taxa_venda": 7.28,
-    "pu_compra": 1770.82,
-    "pu_venda": 1741.56,
-    "var_semana": -0.09
-   },
-   {
-    "tipo": "Tesouro Educa+",
-    "vencimento": "2044-12-15",
-    "anos": 18.01,
-    "taxa_compra": 7.14,
-    "taxa_venda": 7.26,
-    "pu_compra": 1657.76,
-    "pu_venda": 1628.54,
+    "anos": 7.0,
+    "taxa_compra": 7.45,
+    "taxa_venda": 7.57,
+    "pu_compra": 3482.77,
+    "pu_venda": 3464.44,
     "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Educa+",
+    "vencimento": "2034-12-15",
+    "anos": 8.0,
+    "taxa_compra": 7.49,
+    "taxa_venda": 7.61,
+    "pu_compra": 3235.65,
+    "pu_venda": 3215.05,
+    "var_semana": -0.11
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2035-12-15",
+    "anos": 9.0,
+    "taxa_compra": 7.51,
+    "taxa_venda": 7.63,
+    "pu_compra": 3007.54,
+    "pu_venda": 2985.08,
+    "var_semana": -0.1
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2036-12-15",
+    "anos": 10.0,
+    "taxa_compra": 7.49,
+    "taxa_venda": 7.61,
+    "pu_compra": 2802.33,
+    "pu_venda": 2778.31,
+    "var_semana": -0.09
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2037-12-15",
+    "anos": 11.0,
+    "taxa_compra": 7.44,
+    "taxa_venda": 7.56,
+    "pu_compra": 2618.37,
+    "pu_venda": 2593.04,
+    "var_semana": -0.1
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2038-12-15",
+    "anos": 12.0,
+    "taxa_compra": 7.39,
+    "taxa_venda": 7.51,
+    "pu_compra": 2449.18,
+    "pu_venda": 2422.79,
+    "var_semana": -0.09
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2039-12-15",
+    "anos": 13.0,
+    "taxa_compra": 7.33,
+    "taxa_venda": 7.45,
+    "pu_compra": 2295.2,
+    "pu_venda": 2267.95,
+    "var_semana": -0.1
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2040-12-15",
+    "anos": 14.0,
+    "taxa_compra": 7.27,
+    "taxa_venda": 7.39,
+    "pu_compra": 2152.82,
+    "pu_venda": 2124.88,
+    "var_semana": -0.1
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2041-12-15",
+    "anos": 15.0,
+    "taxa_compra": 7.22,
+    "taxa_venda": 7.34,
+    "pu_compra": 2019.14,
+    "pu_venda": 1990.7,
+    "var_semana": -0.11
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2042-12-15",
+    "anos": 16.0,
+    "taxa_compra": 7.18,
+    "taxa_venda": 7.3,
+    "pu_compra": 1893.18,
+    "pu_venda": 1864.44,
+    "var_semana": -0.13
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2043-12-15",
+    "anos": 17.0,
+    "taxa_compra": 7.16,
+    "taxa_venda": 7.28,
+    "pu_compra": 1771.52,
+    "pu_venda": 1742.67,
+    "var_semana": -0.13
+   },
+   {
+    "tipo": "Tesouro Educa+",
+    "vencimento": "2044-12-15",
+    "anos": 18.0,
+    "taxa_compra": 7.14,
+    "taxa_venda": 7.26,
+    "pu_compra": 1658.41,
+    "pu_venda": 1629.58,
+    "var_semana": -0.13
+   },
+   {
+    "tipo": "Tesouro Educa+",
     "vencimento": "2045-12-15",
-    "anos": 19.01,
-    "taxa_compra": 7.13,
-    "taxa_venda": 7.25,
-    "pu_compra": 1550.25,
-    "pu_venda": 1521.23,
+    "anos": 19.0,
+    "taxa_compra": 7.14,
+    "taxa_venda": 7.26,
+    "pu_compra": 1548.5,
+    "pu_venda": 1519.89,
     "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2046-12-15",
-    "anos": 20.01,
-    "taxa_compra": 7.12,
-    "taxa_venda": 7.24,
-    "pu_compra": 1450.07,
-    "pu_venda": 1421.35,
+    "anos": 20.0,
+    "taxa_compra": 7.13,
+    "taxa_venda": 7.25,
+    "pu_compra": 1448.3,
+    "pu_venda": 1419.96,
     "var_semana": -0.12
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2047-12-15",
-    "anos": 21.01,
-    "taxa_compra": 7.12,
-    "taxa_venda": 7.24,
-    "pu_compra": 1354.42,
-    "pu_venda": 1326.12,
-    "var_semana": -0.12
+    "anos": 21.0,
+    "taxa_compra": 7.13,
+    "taxa_venda": 7.25,
+    "pu_compra": 1352.64,
+    "pu_venda": 1324.7,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2048-12-15",
-    "anos": 22.01,
-    "taxa_compra": 7.12,
-    "taxa_venda": 7.24,
-    "pu_compra": 1265.08,
-    "pu_venda": 1237.27,
-    "var_semana": -0.12
+    "anos": 22.0,
+    "taxa_compra": 7.13,
+    "taxa_venda": 7.25,
+    "pu_compra": 1263.3,
+    "pu_venda": 1235.83,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IGPM+ com Juros Semestrais",
     "vencimento": "2031-01-01",
-    "anos": 4.06,
+    "anos": 4.05,
     "taxa_compra": 7.61,
     "taxa_venda": 7.73,
-    "pu_compra": 8247.14,
-    "pu_venda": 8207.97,
-    "var_semana": 0.02
+    "pu_compra": 8251.95,
+    "pu_venda": 8217.6,
+    "var_semana": 0.01
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2029-05-15",
-    "anos": 2.43,
-    "taxa_compra": 7.15,
-    "taxa_venda": 7.27,
-    "pu_compra": 4060.06,
-    "pu_venda": 4046.62,
-    "var_semana": -0.17
+    "anos": 2.42,
+    "taxa_compra": 7.14,
+    "taxa_venda": 7.26,
+    "pu_compra": 4062.57,
+    "pu_venda": 4050.11,
+    "var_semana": -0.21
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2032-08-15",
-    "anos": 5.68,
-    "taxa_compra": 7.53,
-    "taxa_venda": 7.65,
-    "pu_compra": 3180.59,
-    "pu_venda": 3158.59,
-    "var_semana": -0.02
+    "anos": 5.67,
+    "taxa_compra": 7.54,
+    "taxa_venda": 7.66,
+    "pu_compra": 3180.22,
+    "pu_venda": 3158.99,
+    "var_semana": -0.09
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2035-05-15",
     "anos": 8.42,
-    "taxa_compra": 7.46,
-    "taxa_venda": 7.58,
-    "pu_compra": 2624.47,
-    "pu_venda": 2598.4,
-    "var_semana": -0.07
+    "taxa_compra": 7.49,
+    "taxa_venda": 7.61,
+    "pu_compra": 2619.41,
+    "pu_venda": 2594.04,
+    "var_semana": -0.13
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2040-08-15",
-    "anos": 13.68,
+    "anos": 13.67,
     "taxa_compra": 7.16,
     "taxa_venda": 7.28,
-    "pu_compra": 1870.67,
-    "pu_venda": 1841.25,
-    "var_semana": -0.09
+    "pu_compra": 1871.41,
+    "pu_venda": 1842.42,
+    "var_semana": -0.14
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2045-05-15",
-    "anos": 18.43,
-    "taxa_compra": 7.11,
-    "taxa_venda": 7.23,
-    "pu_compra": 1362.21,
-    "pu_venda": 1333.72,
-    "var_semana": -0.12
+    "anos": 18.42,
+    "taxa_compra": 7.12,
+    "taxa_venda": 7.24,
+    "pu_compra": 1360.41,
+    "pu_venda": 1332.29,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2050-08-15",
-    "anos": 23.68,
-    "taxa_compra": 7.14,
-    "taxa_venda": 7.26,
-    "pu_compra": 945.63,
-    "pu_venda": 920.47,
-    "var_semana": -0.1
+    "anos": 23.67,
+    "taxa_compra": 7.15,
+    "taxa_venda": 7.27,
+    "pu_compra": 943.93,
+    "pu_venda": 919.04,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2030-08-15",
-    "anos": 3.68,
+    "anos": 3.67,
     "taxa_compra": 7.33,
     "taxa_venda": 7.45,
-    "pu_compra": 4695.69,
-    "pu_venda": 4675.64,
-    "var_semana": -0.09
+    "pu_compra": 4697.57,
+    "pu_venda": 4678.65,
+    "var_semana": -0.13
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2032-08-15",
-    "anos": 5.68,
-    "taxa_compra": 7.48,
-    "taxa_venda": 7.6,
-    "pu_compra": 4577.88,
-    "pu_venda": 4550.76,
-    "var_semana": -0.03
+    "anos": 5.67,
+    "taxa_compra": 7.49,
+    "taxa_venda": 7.61,
+    "pu_compra": 4577.72,
+    "pu_venda": 4551.71,
+    "var_semana": -0.1
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2035-05-15",
     "anos": 8.42,
-    "taxa_compra": 7.44,
-    "taxa_venda": 7.56,
-    "pu_compra": 4412.06,
-    "pu_venda": 4376.93,
-    "var_semana": -0.06
+    "taxa_compra": 7.46,
+    "taxa_venda": 7.58,
+    "pu_compra": 4408.45,
+    "pu_venda": 4374.42,
+    "var_semana": -0.13
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2037-05-15",
-    "anos": 10.43,
-    "taxa_compra": 7.34,
-    "taxa_venda": 7.46,
-    "pu_compra": 4378.22,
-    "pu_venda": 4337.99,
-    "var_semana": -0.03
+    "anos": 10.42,
+    "taxa_compra": 7.35,
+    "taxa_venda": 7.47,
+    "pu_compra": 4376.85,
+    "pu_venda": 4337.69,
+    "var_semana": -0.07
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2040-08-15",
-    "anos": 13.68,
+    "anos": 13.67,
     "taxa_compra": 7.22,
     "taxa_venda": 7.34,
-    "pu_compra": 4408.17,
-    "pu_venda": 4360.96,
-    "var_semana": -0.08
+    "pu_compra": 4409.92,
+    "pu_venda": 4363.76,
+    "var_semana": -0.13
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2045-05-15",
-    "anos": 18.43,
-    "taxa_compra": 7.18,
-    "taxa_venda": 7.3,
-    "pu_compra": 4272.59,
-    "pu_venda": 4218.33,
-    "var_semana": -0.1
+    "anos": 18.42,
+    "taxa_compra": 7.19,
+    "taxa_venda": 7.31,
+    "pu_compra": 4269.94,
+    "pu_venda": 4216.77,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2050-08-15",
-    "anos": 23.68,
-    "taxa_compra": 7.19,
-    "taxa_venda": 7.31,
-    "pu_compra": 4273.57,
-    "pu_venda": 4214.33,
-    "var_semana": -0.09
+    "anos": 23.67,
+    "taxa_compra": 7.2,
+    "taxa_venda": 7.32,
+    "pu_compra": 4270.49,
+    "pu_venda": 4212.37,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2055-05-15",
     "anos": 28.42,
-    "taxa_compra": 7.17,
-    "taxa_venda": 7.29,
-    "pu_compra": 4172.65,
-    "pu_venda": 4110.28,
-    "var_semana": -0.09
+    "taxa_compra": 7.18,
+    "taxa_venda": 7.3,
+    "pu_compra": 4169.27,
+    "pu_venda": 4107.99,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2060-08-15",
-    "anos": 33.68,
-    "taxa_compra": 7.19,
-    "taxa_venda": 7.31,
-    "pu_compra": 4199.69,
-    "pu_venda": 4135.38,
-    "var_semana": -0.1
+    "anos": 33.67,
+    "taxa_compra": 7.2,
+    "taxa_venda": 7.32,
+    "pu_compra": 4196.15,
+    "pu_venda": 4132.96,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2027-01-01",
-    "anos": 0.06,
-    "taxa_compra": 13.53,
-    "taxa_venda": 13.65,
-    "pu_compra": 993.47,
-    "pu_venda": 992.91,
-    "var_semana": 0.0
+    "anos": 0.05,
+    "taxa_compra": 13.54,
+    "taxa_venda": 13.66,
+    "pu_compra": 993.97,
+    "pu_venda": 993.41,
+    "var_semana": 0.01
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2028-01-01",
-    "anos": 1.06,
-    "taxa_compra": 13.65,
-    "taxa_venda": 13.77,
-    "pu_compra": 874.54,
-    "pu_venda": 873.13,
-    "var_semana": -0.12
+    "anos": 1.05,
+    "taxa_compra": 13.67,
+    "taxa_venda": 13.79,
+    "pu_compra": 874.83,
+    "pu_venda": 873.42,
+    "var_semana": -0.17
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2029-01-01",
-    "anos": 2.06,
+    "anos": 2.05,
     "taxa_compra": 13.83,
     "taxa_venda": 13.95,
-    "pu_compra": 768.6,
-    "pu_venda": 766.55,
-    "var_semana": -0.2
+    "pu_compra": 768.99,
+    "pu_venda": 766.95,
+    "var_semana": -0.29
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2031-01-01",
-    "anos": 4.06,
-    "taxa_compra": 14.23,
-    "taxa_venda": 14.35,
-    "pu_compra": 585.77,
-    "pu_venda": 583.0,
-    "var_semana": -0.18
+    "anos": 4.05,
+    "taxa_compra": 14.19,
+    "taxa_venda": 14.31,
+    "pu_compra": 586.91,
+    "pu_venda": 584.13,
+    "var_semana": -0.31
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2032-01-01",
-    "anos": 5.06,
-    "taxa_compra": 14.36,
-    "taxa_venda": 14.48,
-    "pu_compra": 509.88,
-    "pu_venda": 506.93,
-    "var_semana": -0.16
+    "anos": 5.05,
+    "taxa_compra": 14.32,
+    "taxa_venda": 14.44,
+    "pu_compra": 511.05,
+    "pu_venda": 508.09,
+    "var_semana": -0.29
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2027-01-01",
-    "anos": 0.06,
-    "taxa_compra": 13.62,
-    "taxa_venda": 13.74,
-    "pu_compra": 1041.92,
-    "pu_venda": 1041.33,
+    "anos": 0.05,
+    "taxa_compra": 13.63,
+    "taxa_venda": 13.75,
+    "pu_compra": 1042.44,
+    "pu_venda": 1041.86,
     "var_semana": 0.05
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2029-01-01",
-    "anos": 2.06,
-    "taxa_compra": 13.72,
-    "taxa_venda": 13.84,
-    "pu_compra": 984.42,
-    "pu_venda": 982.04,
-    "var_semana": -0.18
+    "anos": 2.05,
+    "taxa_compra": 13.71,
+    "taxa_venda": 13.83,
+    "pu_compra": 985.08,
+    "pu_venda": 982.71,
+    "var_semana": -0.28
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2031-01-01",
-    "anos": 4.06,
-    "taxa_compra": 14.21,
-    "taxa_venda": 14.33,
-    "pu_compra": 926.42,
-    "pu_venda": 922.81,
-    "var_semana": -0.17
+    "anos": 4.05,
+    "taxa_compra": 14.18,
+    "taxa_venda": 14.3,
+    "pu_compra": 927.68,
+    "pu_venda": 924.08,
+    "var_semana": -0.3
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2033-01-01",
-    "anos": 6.06,
-    "taxa_compra": 14.44,
-    "taxa_venda": 14.56,
-    "pu_compra": 879.24,
-    "pu_venda": 874.8,
-    "var_semana": -0.13
+    "anos": 6.05,
+    "taxa_compra": 14.39,
+    "taxa_venda": 14.51,
+    "pu_compra": 881.37,
+    "pu_venda": 876.92,
+    "var_semana": -0.27
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2035-01-01",
-    "anos": 8.06,
-    "taxa_compra": 14.52,
-    "taxa_venda": 14.64,
-    "pu_compra": 845.67,
-    "pu_venda": 840.68,
-    "var_semana": -0.13
+    "anos": 8.05,
+    "taxa_compra": 14.47,
+    "taxa_venda": 14.59,
+    "pu_compra": 848.03,
+    "pu_venda": 843.02,
+    "var_semana": -0.25
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2037-01-01",
-    "anos": 10.06,
-    "taxa_compra": 14.48,
-    "taxa_venda": 14.6,
-    "pu_compra": 823.29,
-    "pu_venda": 817.89,
-    "var_semana": -0.13
+    "anos": 10.05,
+    "taxa_compra": 14.44,
+    "taxa_venda": 14.56,
+    "pu_compra": 825.39,
+    "pu_venda": 819.98,
+    "var_semana": -0.24
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2049-12-15",
-    "anos": 23.01,
-    "taxa_compra": 7.25,
-    "taxa_venda": 7.37,
-    "pu_compra": 2092.56,
-    "pu_venda": 2066.32,
-    "var_semana": -0.08
+    "anos": 23.0,
+    "taxa_compra": 7.26,
+    "taxa_venda": 7.38,
+    "pu_compra": 2091.3,
+    "pu_venda": 2065.58,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2054-12-15",
-    "anos": 28.01,
-    "taxa_compra": 7.18,
-    "taxa_venda": 7.3,
-    "pu_compra": 1493.01,
-    "pu_venda": 1466.07,
-    "var_semana": -0.09
+    "anos": 28.0,
+    "taxa_compra": 7.19,
+    "taxa_venda": 7.31,
+    "pu_compra": 1491.41,
+    "pu_venda": 1464.87,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2059-12-15",
-    "anos": 33.01,
-    "taxa_compra": 7.13,
-    "taxa_venda": 7.25,
-    "pu_compra": 1068.01,
-    "pu_venda": 1042.89,
+    "anos": 33.0,
+    "taxa_compra": 7.14,
+    "taxa_venda": 7.26,
+    "pu_compra": 1066.37,
+    "pu_venda": 1041.55,
     "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2064-12-15",
-    "anos": 38.01,
-    "taxa_compra": 7.13,
-    "taxa_venda": 7.25,
-    "pu_compra": 758.56,
-    "pu_venda": 736.61,
+    "anos": 38.0,
+    "taxa_compra": 7.14,
+    "taxa_venda": 7.26,
+    "pu_compra": 757.04,
+    "pu_venda": 735.32,
     "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2069-12-15",
-    "anos": 43.01,
-    "taxa_compra": 7.14,
-    "taxa_venda": 7.26,
-    "pu_compra": 537.15,
-    "pu_venda": 518.72,
+    "anos": 43.0,
+    "taxa_compra": 7.15,
+    "taxa_venda": 7.27,
+    "pu_compra": 535.83,
+    "pu_venda": 517.57,
     "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2074-12-15",
-    "anos": 48.01,
-    "taxa_compra": 7.15,
-    "taxa_venda": 7.27,
-    "pu_compra": 380.01,
-    "pu_venda": 364.93,
-    "var_semana": -0.12
+    "anos": 48.0,
+    "taxa_compra": 7.16,
+    "taxa_venda": 7.28,
+    "pu_compra": 378.89,
+    "pu_venda": 363.96,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2079-12-15",
-    "anos": 53.01,
-    "taxa_compra": 7.17,
-    "taxa_venda": 7.29,
-    "pu_compra": 267.55,
-    "pu_venda": 255.52,
-    "var_semana": -0.12
+    "anos": 53.0,
+    "taxa_compra": 7.18,
+    "taxa_venda": 7.3,
+    "pu_compra": 266.65,
+    "pu_venda": 254.72,
+    "var_semana": -0.1
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2084-12-15",
-    "anos": 58.01,
-    "taxa_compra": 7.17,
-    "taxa_venda": 7.29,
-    "pu_compra": 189.65,
-    "pu_venda": 180.12,
-    "var_semana": -0.12
+    "anos": 58.0,
+    "taxa_compra": 7.18,
+    "taxa_venda": 7.3,
+    "pu_compra": 188.92,
+    "pu_venda": 179.47,
+    "var_semana": -0.1
    },
    {
     "tipo": "Tesouro Selic",
     "vencimento": "2027-03-01",
-    "anos": 0.22,
+    "anos": 0.21,
     "taxa_compra": 0.06,
     "taxa_venda": 0.07,
-    "pu_compra": 20498.23,
-    "pu_venda": 20487.28,
+    "pu_compra": 20508.72,
+    "pu_venda": 20497.79,
     "var_semana": -0.01
    },
    {
     "tipo": "Tesouro Selic",
     "vencimento": "2028-03-01",
-    "anos": 1.22,
+    "anos": 1.21,
     "taxa_compra": 0.04,
     "taxa_venda": 0.05,
-    "pu_compra": 20489.89,
-    "pu_venda": 20476.89,
+    "pu_compra": 20500.36,
+    "pu_venda": 20487.38,
     "var_semana": -0.01
    },
    {
     "tipo": "Tesouro Selic",
     "vencimento": "2029-03-01",
-    "anos": 2.22,
+    "anos": 2.21,
     "taxa_compra": 0.05,
     "taxa_venda": 0.06,
-    "pu_compra": 20476.77,
-    "pu_venda": 20461.75,
+    "pu_compra": 20487.52,
+    "pu_venda": 20472.51,
     "var_semana": -0.02
    },
    {
     "tipo": "Tesouro Selic",
     "vencimento": "2031-03-01",
-    "anos": 4.22,
+    "anos": 4.21,
     "taxa_compra": 0.11,
     "taxa_venda": 0.12,
-    "pu_compra": 20405.01,
-    "pu_venda": 20385.98,
+    "pu_compra": 20417.59,
+    "pu_venda": 20398.55,
     "var_semana": -0.01
    }
   ]
@@ -5972,8 +5980,8 @@
    {
     "codigo": "KOR",
     "nome": "Coreia do Sul",
-    "juros": 3.0,
-    "juros_data": "2026-10",
+    "juros": 3.25,
+    "juros_data": "2026-11",
     "series": {
      "pib": {
       "2025": 1.01,
@@ -6380,6 +6388,66 @@
  },
  "noticias": [
   {
+   "titulo": "Minidólar (WDOF27) mantém viés de alta, mas fechamento acende alerta para correção",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-15122026/",
+   "data": "2026-12-15T10:08:00+00:00"
+  },
+  {
+   "titulo": "Mini-índice (WINZ26) recua e mantém viés de baixa; confira os suportes",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-15122026/",
+   "data": "2026-12-15T10:03:00+00:00"
+  },
+  {
+   "titulo": "Pré-campanha de Tarcísio para 2030 já está na rua, diz cientista político da FGV",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/pre-campanha-de-tarcisio-a-presidencia-em-2030-ja-esta-nas-ruas-diz-analista/",
+   "data": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "titulo": "Day Trade hoje (15): Ibovespa perde suporte e mercado monitora ata do Copom",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-15122026/",
+   "data": "2026-12-15T09:59:00+00:00"
+  },
+  {
+   "titulo": "Trump e Xi assumem protagonismo no G20 com trégua comercial perto do fim",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/trump-e-xi-assumem-protagonismo-no-g20-com-tregua-comercial-perto-do-fim/",
+   "data": "2026-12-15T09:40:15+00:00"
+  },
+  {
+   "titulo": "Nvidia suspende envios para China de vários chips que atendem regras de exportação",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/nvidia-suspende-envios-para-china-de-varios-chips-que-atendem-regras-de-exportacao/",
+   "data": "2026-12-15T09:35:39+00:00"
+  },
+  {
+   "titulo": "Por que as ações da CSN (CSNA3) não param de cair? Papel já perde 70% em 2026",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/csn-csna3-por-que-as-acoes-da-csn-nao-param-de-cair/",
+   "data": "2026-12-15T09:35:00+00:00"
+  },
+  {
+   "titulo": "Índia e EUA fecham acordo comercial com meta de US$ 500 bi até 2030",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/india-e-eua-fecham-acordo-comercial-com-meta-de-us500-bi-ate-2030/",
+   "data": "2026-12-15T09:33:33+00:00"
+  },
+  {
+   "titulo": "Ata do Copom, inflação nos EUA e outros destaques desta terça-feira",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/",
+   "data": "2026-12-15T09:04:27+00:00"
+  },
+  {
+   "titulo": "Franciny Ehlke diz ter pago R$ 3 mi pela própria marca na China; veja como evitar",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/business/franciny-ehlke-pagou-r-3-mi-por-sua-marca-na-china-como-nao-cair-na-mesma-armadilha/",
+   "data": "2026-12-15T09:00:00+00:00"
+  },
+  {
    "titulo": "'Caminhos do Brasil' discute hoje como o país pode voltar a ser competitivo: acompanhe o debate ao vivo - O GLOBO",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaVRYdFlvbEdFV3UyOVlWczRhZzZpdDM0dkkzWVBGbDh6cC1UVldUU2lBb1hGdGpiU1g3NXVTV3Z3aWZqRzctR1pvcWp1dG1NNmM4cVRUQmJlemloeHl3bG5UdXNpY1BjMWNfdGNZY0FvdFlqYVkwNjR6MGpPMmhkQVRqdjd4VWhUanZBM09BQm9GTzN0cW5zWEMzXzdfa0ppel9fMFBDYWt4T09Ba0JEVjJRaTFYOFAyNFZmdmdrTVpmY01TZnpWUHRTRXlzWlVLcmZFQk9jcUQ3ZWk0UWxXRlBrTDZ6ME11LWdCUDF3dUTSAf8BQVVfeXFMTjQ3Y3dDa2FnSDkwM3lZMm9acGJvdV9sUW5HMVZoQUZXN1NnMWhiVGUyMV9rQmNPLXJiTHAzQVpfT3VibkdXSGg3YWJBamVwVDN5M2dJZmNqNW9kQnMxRDFqeFhlV1NwT2g1LTRFZ0o4WnllVWJpUWlFQ210NGRILW5JOGN5OWxNZ090Q0ZOOU0xMFUtVHhxa1E1Rnh0T09LNW1acnpGejJmNDdGZGVySVRQWEdhMFhPQng3clB6b0poenFOckp1NDJ5MV92TlBObGZMa0pqdjJYVEZFNXdROG5VNF8wZmpZVUFwalBsQ3EzWnNnaTFSMzdVMGQwVGVR?oc=5",
@@ -6392,52 +6460,10 @@
    "data": "2026-12-15T02:00:00+00:00"
   },
   {
-   "titulo": "Dia de Sorte: confira o resultado do concurso 1372 sorteado nesta segunda-feira (14)",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1372-sorteado-nesta-segunda-feira-14/",
-   "data": "2026-12-15T00:25:02+00:00"
-  },
-  {
-   "titulo": "Lotomania: confira o resultado do concurso 3011 sorteado nesta segunda-feira (14)",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3011-sorteado-nesta-segunda-feira-14/",
-   "data": "2026-12-15T00:19:32+00:00"
-  },
-  {
-   "titulo": "Lotofácil hoje, concurso 3854: confira o resultado sorteado nesta segunda-feira (14)",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3854-confira-o-resultado-sorteado-nesta-segunda-feira-14/",
-   "data": "2026-12-15T00:17:18+00:00"
-  },
-  {
-   "titulo": "Quina hoje, concurso 7186: Confira o resultado sorteado nesta segunda (14)",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7186-confira-o-resultado-sorteado-nesta-segunda-14/",
-   "data": "2026-12-15T00:06:11+00:00"
-  },
-  {
    "titulo": "Ipea: tarifa zero em todo o Brasil pode custar R$ 102,4 bi por ano - SBT News",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVFualpwT0kxakxHY0pDOElnUUJmRTM2N3l1cTZkWlpYYko0OTVJN1hiVmx3QVJyN1J4eWVGQXlaRWZYWmVlOG5kTTBvTnZ3MGw1WWttS0hteS1zZWFkbDFROExzQW5DSFgxZVd2LXNBMHlrMmdRUTlycHV3SWNRVk1MSWVSOEZnX3hWdWhSQjQtdDdCcVhTRWh4ZmdJUm9HWGYwX0lZT0RyUzFu?oc=5",
    "data": "2026-12-14T23:48:28+00:00"
-  },
-  {
-   "titulo": "Setor editorial brasileiro gerou 73 mil empregos formais em 2025 - Tribuna do Paraná",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0E5R09hOXB1RXlLN1Yzc0ZVOUlyenNYRVYtdFpKRXZKS1c0UmRjN0JMck5jNF84MTJEU2RVY2NrMzRTWTZGZE5UU0RGbjlfZmVud0h5bFA1akJXNzVBMHIxcEozTWF6M2ZpQUJGMThwVUtFNUR2eE81SjRaUmJMVF9oMnd2NkFob2NsbnRPRHM5SF9QZ2lDU2RqN0t3UWVVa3hvTjlJNWhGY1gyam1uSHEwbVM4MEYt0gG-AUFVX3lxTFB2aG5OWEFTV2ZHdGxhRU1ab2p5X0ZpcGFheG4zamtwY3B2dXViS0RYZnJVOHNLa0FaNXVEUXFXUUJ4QXhIRFlIOFI1TzBxQlFZS1RuZWg4aWsyeWc5Ykp4V0NtYWRkRGxqREVEbk51aUloM1kyVDRMRFFSOU1uNTUydzRnUmxGMnFVd052Rl9TZ01sbUZzMURhc1BkWktWOXh4NDZmOVBtUFIxaWQxejlHWTVMaC1HcTVFZzBNckE?oc=5",
-   "data": "2026-12-14T23:07:00+00:00"
-  },
-  {
-   "titulo": "Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
-   "data": "2026-12-14T23:03:16+00:00"
-  },
-  {
-   "titulo": "Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/economia-e-seguranca-sao-areas-mais-mal-avaliadas-do-governo-lula-diz-pesquisa/",
-   "data": "2026-12-14T23:00:55+00:00"
   },
   {
    "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
@@ -6450,30 +6476,6 @@
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
    "data": "2026-12-14T22:07:00+00:00"
-  },
-  {
-   "titulo": "Oracle divulga balanço e supera projeção de receita com demanda por serviços em nuvem",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/oracle-divulga-balanco-e-supera-projecao-de-receita-com-demanda-por-servicos-em-nuvem/",
-   "data": "2026-12-14T22:04:24+00:00"
-  },
-  {
-   "titulo": "Após reunião com Durigan e Trabuco, Celina Leão vai encaminhar ‘solução’ para BRB",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/apos-reuniao-com-durigan-e-trabuco-celina-leao-vai-encaminhar-solucao-para-brb/",
-   "data": "2026-12-14T21:54:09+00:00"
-  },
-  {
-   "titulo": "O que é o grande disco de madeira que Raoni usava no lábio? Conheça o significado",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/o-que-e-o-grande-disco-de-madeira-que-raoni-usava-no-labio-conheca-o-significado/",
-   "data": "2026-12-14T21:46:49+00:00"
-  },
-  {
-   "titulo": "Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
-   "data": "2026-12-14T21:43:50+00:00"
   },
   {
    "titulo": "Solução definitiva para BRB sai em poucos dias, diz governadora do DF",
@@ -6500,6 +6502,12 @@
    "data": "2026-12-14T18:28:51+00:00"
   },
   {
+   "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife - Agência Brasil",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbENPTHJvSUFMLW94TThqQXMyVnBIVGxuMmZQTTdLaXJvOWlQckprZ0FjUVJyejd4OTNNTnZXNWJCQnpZb095MGlqVTgxVVBSOFdZZnEwY0hrN25mT0t2RTFEbXYyNGNaOVR4VWdYdFBoNVoyZzAydWdhZWw4bGlVZFQyOEtuVjVxWV9ydXhOdW4ybGlTTGFRdm8xVkE1d0lXbmFpSjF5NGhsbjNEZnhOVjJnWExRVHFDUHRnRw?oc=5",
+   "data": "2026-12-14T18:01:00+00:00"
+  },
+  {
    "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife",
@@ -6518,16 +6526,16 @@
    "data": "2026-12-14T16:59:00+00:00"
   },
   {
-   "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
-   "data": "2026-12-14T15:05:00+00:00"
-  },
-  {
    "titulo": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano",
    "data": "2026-12-14T15:05:00+00:00"
+  },
+  {
+   "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027 e reduz estimativas do PIB - Jornal do Comércio",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWksyRU5LVXFfLVc1YVRNUXNobzZjT2U2M3NTUm5lTHZzSVZuVXY2dVVMc2ZROEwwZjgtNWxMXzBDYkU5ZlB3ZnQ0S1pBdkZ6SF94ZkZ5MEVobzZ2YW5yUTdGX0xBRS1WYUZQNmF6R1JpdFpxbzRuVjRpaFJUVnpuWHNQSVd3MFRfTWdiUDdMUm1fS3otdmNtVEREU1dRNlVBcUNOZmVLSGpLdFliT2tYWU01SXQwd1E2b0p1eXZkaXU4N0pZeUFRZUNZSl85RHlfbXVOVzJtc2huZ2hIRDgxN0VVRWo0Y1JX?oc=5",
+   "data": "2026-12-14T14:47:13+00:00"
   },
   {
    "titulo": "China habilita mais sete frigoríficos brasileiros para exportação",
@@ -6561,7 +6569,7 @@
   }
  ],
  "noticias_ativos": {
-  "em": "2026-12-15T07:17:40.081781+00:00",
+  "em": "2026-12-15T10:43:30.066314+00:00",
   "itens": {
    "^BVSP": [
     {
@@ -6571,10 +6579,10 @@
      "data": "2026-12-10T12:42:39+00:00"
     },
     {
-     "titulo": "Ibovespa dispara 6% com convite a Trabuco para a Fazenda e tem segunda maior alta desde 2021",
-     "fonte": "G1",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEtyMHQwcHZZWWR4RUhXVHE3R3BsVGFvOWVBX19BbXVuTUlJWG5SZFZmbHJHejZnWmdVX2tKZjNXQ25HZmlnOEpsaFZUUC1nMHNUdkZXOS10N2RQVXpJemFscGoxQ0NLOFp5ZW92VFBSemtGc2xkcE9GTWtVaVJYUVdSU1Z6X1BvQ0FOamdn0gGcAUFVX3lxTFBKd3NpX3h6Sk5icjFYMjUwQlpfMnQxSi1ZcnBkU2tTbk9pMDRPZ2lpclZiUzN6XzJBcUtRM2tTdldQSGE4OElWSlM5SFotMkRCSWd2TUFyZEdZT1h6Sy1fRWtDU2NFSVhNREVmZ0oycThpdDlWdGNLaXhpcTFpalhSSW5jeHhWQjNPQ0diTUo5Y2xkUXp4aVBvYjZQTQ?oc=5",
-     "data": "2026-11-26T08:00:00+00:00"
+     "titulo": "Ibovespa tem 4ª queda seguida com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70",
+     "fonte": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5",
+     "data": "2026-12-04T07:28:00+00:00"
     },
     {
      "titulo": "Dólar fecha novamente em queda, cotado a R$ 5,91; Ibovespa recua",
@@ -6583,34 +6591,10 @@
      "data": "2026-11-24T08:00:00+00:00"
     },
     {
-     "titulo": "Ibovespa tem 4ª queda seguida com receio fiscal e piora em NY; dólar sobe e fecha semana a R$ 5,70",
-     "fonte": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOGxscHdZaklFSS1nOVo1S3RnNjZxOVRuRERCSkx6bDJQUEhZdnZLUFhsQUpqMlIzUUdBVU56VTR0RUFEVHh3WTZFS2hpVm12Q3BOSnBtcm9UNDdOdm9BVTFvUlFiT2ZxSnhWWklWUWpXUDBLeDAzOFZSTlNMbTBjdFVXcS1ENzFqZzhwLUlFdHhyU3Z2T0o2OElOeWJBVWdfUUZvOW1JZk9CT1A3NFU5LTFQbUUxaWgyc05FelFucnIwdG1LZUpwVWF5Q1FyYWtyanZoMzNiZUxKcTBmcVHSAeMBQVVfeXFMTnk1c1hTMGRja05uRGluVjRsWVZzXzdsRndlS1lSb3duOEhEd0tfVnJKSWlDVzJqQV9pNDBkaFhhYkRIbjRmRllJZTBES0kzQXdyU0Q4NHp6YzNlRHpBbjFDNWU3T3FuTXNLYW9lUlFWMTBadXF3aEFjS3VUbUw1S3dPa253XzZKVm1sVWpQYTFqdGFMNGQzUGg4VWZTT1RiUE02ZlNBWlRyZDByT2JaQUtQaHkwOU9VQnZiWDZ4YmVIN1VJY1NtQm1xandpcC13NHh0OHJKNlFlVWFkTHdsNE93VVU?oc=5",
-     "data": "2026-12-04T07:28:00+00:00"
-    },
-    {
-     "titulo": "Ibovespa tenta reverter maré vermelha de olho no G20; Ibovespa em dólar sobe nesta segunda-feira (14)",
-     "fonte": "Money Times",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVENQcjdXY2ctUXI4VUxSN2llMDRpQm9keE02UTdURXVYU1ZodXRIN0s0R1NIdFRlY0J0aERWU21aM2tzWlp5aVd1YmFuVVlFVmNWck80RngxUS11OGRiVEtuelBxWjNpSFJRMld5M2F0T3pTc28xM09Dam9uYnFQTkJab2R5WGg4ZUlYWnliT3pkNERMcG1oMFd0VzZSUG5BWUhKcjc1dkpJYmtXS2czcTZRMlVFdzdOVTBXOGhjc215aWVBd2tkdUM3eXQ4RjQ?oc=5",
-     "data": "2026-12-14T10:39:00+00:00"
-    },
-    {
-     "titulo": "Dólar despenca 4%, Magalu (MGLU3) dispara e Ibovespa tem melhor semana desde o primeiro turno - Suno - Investimentos Inteligentes",
-     "fonte": "Suno - Investimentos Inteligentes",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0FKTjdmM19Pa0FyTnBEN3BGQ1RTVV8zR3UwQ3VQSTVPdjYzekl0T0c2TUp1b1JHMndkX0s0RnB2em1wSlR5bzdEdnMtR0lTZVg0N1JqcTg4WTZuaEVtdVBuNUNHVi1JZjlmMEtHREgzNnNscjRlTWJKR3RXY3l3UlNmekRQUdIBiwFBVV95cUxPMzFxYmQ0UXBrRFVvQXpYeVdnOS0yRE5ER3RNS2htSS1aQ2tudUd6akh4RmJqMUp5dERXRzhTMXNvWWgwYm9iRE5pa1h6dVRkUlhSRVlDRUVRQW1DYnZjd28zVHFXTHc2WTNVU29oS0NRc083Z3lTTS1iWmg1eWl6Y1lFT2QtX1NhdmlN?oc=5",
-     "data": "2026-11-27T08:00:00+00:00"
-    },
-    {
-     "titulo": "Bolsa já cai 21% desde o auge eleitoral; por que os 164 mil pontos preocupam?",
-     "fonte": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTE5GM19CU0l0LTB5d3lFWmcyZjNEdWxJVW1OUVhhOXVkdFN6ZTUwS2tvYXkxWUtnZFFzU2wwQzZLU2lDSlBpOHJlc2loNExjeVR1NlY3OHR2Y1dheE9PRVFfXzl5Ymh4azJoalJQX0U1c1VzOVJIOXk1dTZjQVVvRkVERVI3NkhzanZ4YlpSZ1dpcXJ6TWRF0gGcAUFVX3lxTE1fQ3Z5X1VSS2Etd1V4NEZDYlFfdDFPUUVSQURmRV8yci1DMnBjV21oUjZWMjVoSWdWX25OcWZvNmFGbngxcFRmSVBHLWprOWRzeXZ0c016M19HcTFiMl9NMHR4QmpSUDZrQjU4T202YVItVTJlcElKQmc0VnUtQ3NUVlkwWVlRQWRXQ0sydHBBY1VXY1hWY1p1Z1FmMg?oc=5",
-     "data": "2026-12-10T17:03:04+00:00"
-    },
-    {
-     "titulo": "Ibovespa dispara 6% e dólar cai a R$ 5,74, com expectativa de Trabuco como ministro da Fazenda",
-     "fonte": "G1",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zLVZXc0pudEp4bXg4MTR0d1h3VzREcktYSVVWVE9OSk9GQlVuQ1poNjVOLXR6UWotMk9WMkJrTzM2WXA5U29NOU5oTVpSc1NwMTViamNsaEZobmRQSEh4ODk4dEpMTTNCM0pKVGNlMDdJb3NVSE5tWdIBhwFBVV95cUxNTl9YZDMwWjdXbVJ0OFoxLTVNR3ZsU1NMdWZ1Zi1Zb0tkbk0wMUsyOGZQRkg2cDFXUzJHZE9rUVVhRjZKYWg0WDY3Q1hLdEJWSzd5ak1zcWVqc2hueWgtdW0yOEpYTXZWVHBPblBvNTZuYng5U3ltRjVDV29jZUlldTNVMndyeFE?oc=5",
-     "data": "2026-11-26T08:00:00+00:00"
+     "titulo": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
+     "fonte": "Bora Investir",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDBPb1BCVFRwSWh2VUhHTklSMUZxcWczeENTNFhxLTdsWVk1Umh1R0FjWlJ6aXptbUdqQ0RldmVuVkI1TGFIdUw3bWp4LUY5TFdlT1phdjQ5M1lQX19qTy00RVpTVTZLbXk2QmVSSnNMbFFwbzhRQVZENThZX2dnb1gtdmR0eFVjMGJCS0dRTUUybjhvcGRzQkhIZVpLTFY2ekN6XzNod2YwVERNT0p6dG1TM2h0MDhzbVE?oc=5",
+     "data": "2026-12-11T22:02:00+00:00"
     },
     {
      "titulo": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
@@ -6619,10 +6603,34 @@
      "data": "2026-12-01T08:00:00+00:00"
     },
     {
+     "titulo": "Bancos pesam e Ibovespa fecha em queda com novo pacote fiscal do governo; dólar recua a R$ 5,69",
+     "fonte": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdzFVLUZnS3FBZEpCMlQyYldVS2ViNUJjY3JycGhRaHRmaWxEQ3JKR0FPSWo0MFVyOGZNMmJXZmFZM0dXVzRCa0ptVWVtbUJuUlZoWkVFT3RLTDJuOFlxM0hUbjRqOU5NV0tlNzBGb0ZXNGQzRU9DVjhQUXBkQXlsa0pqdXdpUHRhRlBkRnhqeVp2Qmo1cG04Y2hDWnlHYzVDc3JMMkktMkFwQnRpLUo0UjhwcTd2NWkyTTRublFmNGNrX0lKb1UzZExpU284WjFBQS10WGdfRFVZM0JQcWdsaDRn0gHnAUFVX3lxTE54djVsQTY1UG45NHVMQndGc0ZmODgzTXNvNjg5eWprblZweFhuamhnbVNNeVQ3cWlCSE1tenFFdzduNUl1dHNQNEJYNElYb0kzM3gySUdtRzU4dWpZOHJvWlBFMTZra1U1MnVJVEFBbmZDY1paeURvZjdic2d3MHhseGFDQnAxNWlVLUFHNDBtakRqNEdybEZyNUpxNEFaLV9DTDBmemR2YVVTMDFJa2FPMWZLS3UzWVp1VndFWE1ObzRTWExqcnctYlpucU9tY1lhOFBDLXh4UVAwaUdvSlUxb0lCZHpsNA?oc=5",
+     "data": "2026-12-07T07:30:00+00:00"
+    },
+    {
+     "titulo": "Bolsa já cai 21% desde o auge eleitoral; por que os 164 mil pontos preocupam?",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTE5GM19CU0l0LTB5d3lFWmcyZjNEdWxJVW1OUVhhOXVkdFN6ZTUwS2tvYXkxWUtnZFFzU2wwQzZLU2lDSlBpOHJlc2loNExjeVR1NlY3OHR2Y1dheE9PRVFfXzl5Ymh4azJoalJQX0U1c1VzOVJIOXk1dTZjQVVvRkVERVI3NkhzanZ4YlpSZ1dpcXJ6TWRF0gGcAUFVX3lxTE1fQ3Z5X1VSS2Etd1V4NEZDYlFfdDFPUUVSQURmRV8yci1DMnBjV21oUjZWMjVoSWdWX25OcWZvNmFGbngxcFRmSVBHLWprOWRzeXZ0c016M19HcTFiMl9NMHR4QmpSUDZrQjU4T202YVItVTJlcElKQmc0VnUtQ3NUVlkwWVlRQWRXQ0sydHBBY1VXY1hWY1p1Z1FmMg?oc=5",
+     "data": "2026-12-10T17:03:04+00:00"
+    },
+    {
      "titulo": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
      "fonte": "InfoMoney",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTZmbEwwZFpMMDdPdnZZc0NBZ2hpS0JHSVdHbFBraDlqbEp3YVVSRUQtcGN5OWdrVTlkVE9DcHVHSFltajhwZm1IQWRIOUJGMmt4eU5BVkpmTE5wS2pnc2RLaGxQVjV3MTQ4bHZOQ2Zvd2ZNOG5QdEJJVGJSMlNyRGFnSVA4cDVCZm5aTmQ0Zw?oc=5",
      "data": "2026-12-10T21:30:49+00:00"
+    },
+    {
+     "titulo": "Ibovespa vira no final e acaba negativo, com fiscal e indicadores; dólar cai R$ 5,75",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdm1DZ2pFWWJqUjk5dkFSQjhJSjQ0LXlQUGtQMHFqZW8zWTZ4Z2RqNGhOREZpYjZWLWxRVV81M3gyS1NuX1JxZEtNdFk2WGlrcWVZT3Fod2tKaE54QzNQbXEwUXhWelBVOTZQb05DWHFTenNka1dVWUNNYTFJMTFzR1kyUmZxdkNldE1LekVEYw?oc=5",
+     "data": "2026-12-11T21:28:24+00:00"
+    },
+    {
+     "titulo": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
+     "data": "2026-12-09T21:27:43+00:00"
     }
    ],
    "BRL=X": [
@@ -6639,10 +6647,34 @@
      "data": "2026-12-11T16:09:20+00:00"
     },
     {
+     "titulo": "Até onde o dólar pode subir? Por que o real é a moeda que mais perdeu valor desde a reeleição de Lula",
+     "fonte": "G1",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOF96ZWI2RjN3MHlDaUdhSzZKNXZwaGZxUmVLQmRFbTBkcC1iRHJzdkdEQ1R4dUtZbHh0MHJYX056TDN5YVZGalFkMW5ySlJ2bUFoU0ZuWmlqV3hudVByQWN1OUhXY1F0SWIyaDNqazZnRzNpSkVERmJmaTdiMGJxREgzMXhyaGw1TzRxd1VKTExqbVNCemFsYzZsMDJFQ1V4OU5hbDlnMXdJUUFOVEtEVDNkWmR1UUppZkdVeFJLdGNoSHhQanVsUjM0TEZwQ2NOY1p1NjE5dE5Udi1XODByOWQzQU9oaDBFSmZ30gH6AUFVX3lxTFBTX0hGSUNXeGlOY1Y1LXk5Z2RRRHRIWHJJWDJSX1kyN1VTTzJiZy1BWno4YlJvVFpHWTdTNWl2T01XeHVQQlVFQlRpUUpvT0ZpYS1MbVBsM1U5V2s5elZrbFFTU3VmR1JXeWR4QmJORzY4QXlWaHRXdnEyc3gtdlNKbHVUYmFGTXgwZGlxSDV1Rkc0V18tZ0VWZmhKamd4TWhTQm9zb2w0Yzg1SW5qNFVRanhxZ01iS3JYUDR6eXA4N0haZnlUaHB1UGsxYVZVeU9ZdXRrQzg3M0k2Z3UxTG5kZV9IWjhfTE1EQ2hZWlVTUkh1Yk43RHNnVnc?oc=5",
+     "data": "2026-11-17T08:00:00+00:00"
+    },
+    {
      "titulo": "A variação das principais moedas ante o dólar em 2026",
      "fonte": "Nexo Jornal",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRlBwQ0hCd1VNank2S3NuZ0RqRTZtM0F5SU5UX2VSV09qU0FIVENxRU9zTS1sb2d0TGNObk12c3RRWXFvNzZPNERjSVYyMjZuTVVYMUlKT3B3R2t4Y3RFTmxTOGRGdzNCd0N5enpFdHJDVV9XeEtFRjI1bThPZ1VZSE1ZTVZ3Z0drZlNJb3VObG4?oc=5",
      "data": "2026-11-23T08:00:00+00:00"
+    },
+    {
+     "titulo": "Dólar rompe os R$ 5,84 hoje: até onde a moeda ainda pode subir?",
+     "fonte": "Money Times",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXhQS2ZXOGV2a1I5a0VKNnlPdDhxcmxUaFZIV2NHS2JoUGxucG1WZGlya0dhdG1lLVNDMXJYOGpvWHY5MWpBekVGMFRVbi13MUhsZ29GWE15SDNja1JNbFJNSVdjSFdUQ2I4WW1ZWVVJZVg3bUNBTk50ZWJGVDBVWnQ3emdvbWlQTnZBN1hrNzF5RmtiRGVUSTNmQQ?oc=5",
+     "data": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "titulo": "Disparada do dólar divide economistas sobre exagero do mercado",
+     "fonte": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMjVxOXYtNG91dlgtbDlZaVFtVnc3YThtb05KX2JXM2JUa2wtcGI4cVpfOHQybl9oemV0ZkJGeDRHeFF2dWZuc3gwcEVVTmFya0k0dzhhenp3dGxwalI3YU1mNzRDbFNMN2FucERROF9GU0tiWEMtemlTSy1MTjlLRDVMZ3l3WVpQOUhLNWJSLWRqOE9fdjNIanQ1VzJNWExzRDdEUzBsLWJ4TG5OWHZGeXlQTzcwWi1DUmVQOU5YRQ?oc=5",
+     "data": "2026-11-25T08:00:00+00:00"
+    },
+    {
+     "titulo": "Real frente ao dólar: por que Goldman projeta retorno acima de 20% em 12 meses?",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3BfYS10QWRadTZKT1QwZ2tUelg3VkdDel9LRzV4V3E4N1JGY2lNTGVKdS1EMGlrNTB3VkVweU5CdnRYWGxiU0tqUVhpNzMwVTFoQVVCX1dlTWxPRExTWUpIN3IwX2syS204TUxJaGJldkZsdXltT3BYZDRMa3JaLUgxSkfSAYoBQVVfeXFMTUNrM0xBZWVFal9VQnl2dWNJWkhHdl9CZV9rMS1YUlA0OXR4VzV6UGstOHVKZ1I2RjFFRXpNeW5seDNtcFRLQ0poalRGbFRIOXVCUkJVSjM3QjdzYVBkNURDcUVVT2p4eWc4Z2NtQXY1UGVPeTRhYVM1RF91T3B4d0oyd1hvTUtuX0p3?oc=5",
+     "data": "2026-11-26T08:00:00+00:00"
     },
     {
      "titulo": "Cotação do dólar: A tempestade perfeita (dentro e fora do Brasil) que levou preço a R$ 6",
@@ -6651,40 +6683,16 @@
      "data": "2026-11-23T08:00:00+00:00"
     },
     {
-     "titulo": "Até onde o dólar pode subir? Por que o real é a moeda que mais perdeu valor desde a reeleição de Lula",
-     "fonte": "G1",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOF96ZWI2RjN3MHlDaUdhSzZKNXZwaGZxUmVLQmRFbTBkcC1iRHJzdkdEQ1R4dUtZbHh0MHJYX056TDN5YVZGalFkMW5ySlJ2bUFoU0ZuWmlqV3hudVByQWN1OUhXY1F0SWIyaDNqazZnRzNpSkVERmJmaTdiMGJxREgzMXhyaGw1TzRxd1VKTExqbVNCemFsYzZsMDJFQ1V4OU5hbDlnMXdJUUFOVEtEVDNkWmR1UUppZkdVeFJLdGNoSHhQanVsUjM0TEZwQ2NOY1p1NjE5dE5Udi1XODByOWQzQU9oaDBFSmZ30gH6AUFVX3lxTFBTX0hGSUNXeGlOY1Y1LXk5Z2RRRHRIWHJJWDJSX1kyN1VTTzJiZy1BWno4YlJvVFpHWTdTNWl2T01XeHVQQlVFQlRpUUpvT0ZpYS1MbVBsM1U5V2s5elZrbFFTU3VmR1JXeWR4QmJORzY4QXlWaHRXdnEyc3gtdlNKbHVUYmFGTXgwZGlxSDV1Rkc0V18tZ0VWZmhKamd4TWhTQm9zb2w0Yzg1SW5qNFVRanhxZ01iS3JYUDR6eXA4N0haZnlUaHB1UGsxYVZVeU9ZdXRrQzg3M0k2Z3UxTG5kZV9IWjhfTE1EQ2hZWlVTUkh1Yk43RHNnVnc?oc=5",
-     "data": "2026-11-17T08:00:00+00:00"
-    },
-    {
      "titulo": "Dólar a R$ 6 ficou para trás? Veja que esperar do câmbio em 2027",
      "fonte": "InvesTalk",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTkdGbm94QTRpTG1XOEE2cFhSdUtLSG8wU1d5c0ZuLXFiSjZjTldCb3VoV3JSLUkyOUI5NTlFVGR3TXRuNWpGY0hlZkk1cFlDa1JWOU1nTl9oc0RvS1JsSmVmU0tzYzluM1JlNjM5T1lINEloVl95cTNZYy1JaDlNbVJ0RG91dWJFbnFXSHc0UTRCVF9qcHRLQ2h1TnQwZmpzWHZVNHE1ZlhrUF9Q?oc=5",
      "data": "2026-12-07T15:01:00+00:00"
     },
     {
-     "titulo": "Real se desvaloriza mais de 17% desde vitória de Lula e impulsiona ativos de proteção",
-     "fonte": "Folha de S.Paulo",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQkRzdllTSnl2S3JNYTFKaGZZX09lMWljYWlFcDdQNzFyVHdfcDc3dkxUWWNwNG9Za1dYdmVfbzNod0VuV25SdF9RZF8tNDE4OHRoTUk4aENWSXNnMDk3ZHN4b19lMWFkN0p0SVYwdE1HUVpidFU2b0l1OFlqa0ZCT01ERmhYVW03Q1NQRjAtVHRLem91aTVGeS1udC0yYzJrZnBOTkRSaFhja2E5bHBzTDJETV80YnlDUFdrdkVnT2lWM2pqLU5vRXQwMTdoMERBMUE?oc=5",
-     "data": "2026-11-22T08:00:00+00:00"
-    },
-    {
-     "titulo": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28%",
-     "fonte": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd0Ftek1YRFhmc2o2bDNtd3h2Sm9rZFdkU1lFaTV5WFVUZjhPSnIxbnhkWURVVFNJRGo1S2xheWpSSVRkYWtjOTFWS2EtS2pjdnJPX0NfNGdheDQ1UE1BMUsxd3VzLUROQnI2R1BQSzZfZVBvR0dkNkpNc0NHSmdHQ1daTndOcUQ1RzNkV0lJVzdxVXRLSnp0Rm1zT3DSAaIBQVVfeXFMTVRNbGF4Sm1yUUJXS01xaXhYS3hXVDF6blFiMDk5VEM3cXZvalNySXl3dllFVEJYN2FyUXRsUmJOZWVpWGlMcmZ1U1JtYVBLUkxsVno1T3pMQnJCZl9fLWgtT0c4bFotWlJPYW96eDEwNUVJWjloeS15WVJZUzk5dXJCX29BX0tCdFNiR3d5b1lCRUkyZ2dVckowYUVnRGtWaTlB?oc=5",
-     "data": "2026-11-30T08:00:00+00:00"
-    },
-    {
-     "titulo": "Dólar sustenta alta e ultrapassa os R$ 6,00 com cautela fiscal",
-     "fonte": "Money Times",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONmNBT2E3M0N2QVNsQjhZamdoQ1hiUTBKQVJ6X1M5Skx4dkRmVGdwdWNES3RPMi1lSmJvR2lTWXkwUjA4REJBblNZUndQQzAtNVRpMVBMTEtOX2JMR0lWQnU4UVp1MFRvZ3pGSUpMNWdqdkgwbzhpNmdQZVMtVG8zdG9FN19fa0JfOFhoSjcySUJPUDF6N1F0RmdBejZmVHlYcHc?oc=5",
-     "data": "2026-11-23T08:00:00+00:00"
-    },
-    {
-     "titulo": "Dólar hoje supera R$ 5,80 e pressiona o real com pacote fiscal, leilões do Banco Central e juros dos EUA no radar",
-     "fonte": "Portal do Agronegócio",
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPX25nSXdKSjdyR1U3MWUwX3duY0Y1czFQTzZRb2JjVGtBVnBoaFgxUnk5cUFHNS1kOE9TWm5pb3RBSnRSX0pGSlF5Smc5Z0dkNXZKcEJScFJrY1hZRHBKY3M5dEhkSDN4Y0ZLMU1sa1BSeEJhb0lScnJCdVJoMm4yYlVLamVubVp1WlZoUS1pQzRrSTdsdUwzS3JsbXlmSW9LUXZLM2VWcHZQQXJ0OGk5MVJ6cC1NY2ZUSHFVMlNvdW9xMzFhSldHWlh2X0l6MFV1RGdlWjhLc1ptb2ktTDE2X0Y1OW53cWpWbnhXYU5XT192ZXNiTTBiakJ0Wi1mUFpOcUVfUjdMX19tV1dMa010RHlCbHlrZw?oc=5",
-     "data": "2026-11-18T08:00:00+00:00"
+     "titulo": "Dólar já subiu mais de 15% desde a reeleição de Lula: o que está pesando contra o real no Brasil e lá fora?",
+     "fonte": "O GLOBO",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQ1BhdzdCUVpFSmtTQzRndmxHSVV5R1ZsWEV4RHhaZlRyTnhzOHJKc3A4MmpJSnhQM1BveHdadEtaT3puUXc0S1dFb0l0S1BkYlp6OWNUR2JoOHJMdXBMT3VLS1FRaXR1NlBBR2JmeEdkajI2VXlwajRxVlYyZ01uR01vaXAtRHdvOVZJejlUZXpuRFdtY3RQYmNYQ2dVTEk2b3BCRm5NcmdCNmhaNXB3b1hfXzl3MkVjSy00YllRVURDcDZfTnBQV09WYUQ3UFE4UlNma3BBZkNfR0pRcjN2U3M1dFdIbExCZ3AwNkVuWU1PdTlfdXVKSm8zRXRtVFBQbmZ0aFMycWlHYknSAZoCQVVfeXFMTXVvNXc1bTR4V3JKZDBzam9Rc1Ffd3BpREhoVUdxejRwNWVnUFF0RnFURVE2S3dydjcxb05DWnA5VUxWQS1OWm9NV1QyY0MwdTQtYUh0N3hwTmZ5SElkVHF5STFSR2NNZWlZcEhFaklJM3BzczgzSjhpNzJCdlpSY01jZUw5cEdUdlRrenA5eGtBaENXcGNaUjQwU0NrUkNrd0lkNFQxMWdza2FheGdRZVYyb0ViLWRqWlRvMjFjZ01fSFBldDdsanQ5b3p5dmltMFdYSDNfRzdEMGJzM3FxNzJIUUpybDYzaG1LdTlFQVhSRlV3VTRwaWZwT2RQbkwtOVVQUXpKcEJmWHVJek5WQTVHel9wTGRKUVpn?oc=5",
+     "data": "2026-11-17T08:00:00+00:00"
     }
    ],
    "EURBRL=X": [
@@ -6693,6 +6701,12 @@
      "fonte": "Remessa Online",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjQ2ZFLUFBRVlWb1l4X00wYVdPcVVKdkdZTmNHYWpBZjdLU3pJYjF0cXJxQnlPMFdLVjNQMmhyX18walJnYUZPcFp2MDlyM1ZybHBGand3SUtMT2JuVWx2dGxaTQ?oc=5",
      "data": "2026-12-11T19:29:28+00:00"
+    },
+    {
+     "titulo": "O câmbio não pede passaporte: desvalorização do real cai na conta de todos os brasileiros",
+     "fonte": "Gazeta do Povo",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQjU2azBlWkRIQjdLTWhDczY3dFRaazluVTR4VGpDMUZHWTBYNjNwMi1oQmkxY3d4b0pWNGMtQWFWd1daczEtLTZIbnZkcXM4N0xDSkRlRDR6bXo4T2o5dmtuQXRmdThhZ1hTVV9RajBNMWsyeS1KZWV2N3BnMWJkSmtET0pFV2lYNnpUWXBhNU9uaEVIOVpUYzhBNEpWdk0xUnEzbUd2X2lyTEpkYzQ1LS03YlhXSEdHRWF1cjZjZkU3XzBXMW9NNDc5ZUxXUWxFRlhN?oc=5",
+     "data": "2026-11-29T08:00:00+00:00"
     },
     {
      "titulo": "Euro hoje sobe frente ao real com tensão fiscal e votação na Câmara no radar",
@@ -6737,19 +6751,19 @@
      "data": "2026-12-08T00:08:17+00:00"
     },
     {
-     "titulo": "Euro hoje sobe a R$ 6,52 com votação do ajuste fiscal na Câmara no radar",
-     "fonte": "BPMoney",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT0l6NHZTU0N6M2dLelVlNkxNS1k4Q2VOeEk4LWU2MDR5VmJOWGhLXzBwbDVqb3g3bVZRU3IyRUhfSUdWZDRVWE9JcURjRjB3a01BZjhUTzFPbGd2dU1nOGxCZzF3SVROVGV5bkhBbzNSclZtRTEyR2h1VVZBZXFJMTBkaXRlcUpWdnhSS3RqcXNSVkhi?oc=5",
-     "data": "2026-11-23T08:00:00+00:00"
-    },
-    {
-     "titulo": "Expandir operação do câmbio é tendência global, diz B3",
-     "fonte": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2Q2ZGphR0dyTjVUS25zQXpBZktldnI3OUV2OXdHNWhvVEl0Y1NlSndONUdnMjdUcjFTenpFc0k1NWtOUTlmMEhYT3Zrc29HMEE0VzNpSVlCLW8weTdiazlPX0JlNjk4d3RnNjhfMGFRZXphMUxYTjVfLXpxRVdVSG1xdGk3X3VERjNCc2wzOG0yekZiZkF2QnJGLWIwMFpXcHpTRWdGSjZHM1BKSnZzM3d3dm7SAcMBQVVfeXFMTVd3VEtNalAybjBzZHNqR0FJQzkxc1dTNmRGSElHdl9PcGNwOFlDREhUelducTFPN3NhcmlldWpaYndNRmw1TG50OGlaQl9fYzZyTXJjYkNzVVM5eEU2NGpMYUdhTnoySURIOE5lc3hqRkZ1QzRndkIwamU2VHppUFl2eWNhdE1qejJoMWVwaDZPQy1PY0pNQlhkRjU4dkd5LUlUUDh4QzhzejFuMjJvUi16R0hnSWNoWjA5cG9yWjM4MGxF?oc=5",
-     "data": "2026-12-02T08:00:00+00:00"
+     "titulo": "Por que o real caiu mais que outras moedas? Commodities explicam só parte",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFpFeWlxTkRBZzl3THAwT0s4VGQ0a2pLXy1OeDdKbHBndEhiOHBzNGlnb3ctVk1DVjFLNkFIX3FoVVpqQnlYaU8wQlZES21TQlRTMTZIdlU0ZHdpbjY0ZXdrMWhMaDZkRVcteWYySVRTRGR0ZWFnX29GYTVDQVltdjhLUk5lOENrR0UyU9IBkgFBVV95cUxNQzZzRVl2c3R4NGtCZGM1QmJ3eFRBMHdaQUFHa3lOSjNvbGRORjhEeEtGVGJxTEhpT1BYWU12MHpWLTd0enA1b1RQa2NGUDlodVVZRG1DMlYybFNZa05Hd2dFRTl1b2p3cV9NMTNXLWVDNnBHWU5JNjBRWDNSODBGRVFwWXFROFJuZWlFMmx2ak11QQ?oc=5",
+     "data": "2026-11-18T08:00:00+00:00"
     }
    ],
    "^GSPC": [
+    {
+     "titulo": "SPXI11 ou SPXR11: qual o melhor ETF de S&P 500 da Itaú Asset? - Suno - Investimentos Inteligentes",
+     "fonte": "Suno - Investimentos Inteligentes",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CSDVQM1BrWFdiUExxTUxDdUs0V1ZQcC1lQXNudFhHZE9MaVRfdEtlelowR2xBYzRrdFE0YW94MmlkMkRMeDJWV3JvWEloenNJeThDNFNiRm0xVGRoZ1NUWTUwZEF1ejQ1cEw40gFwQVVfeXFMTWN4S3NiLWdDeFJlNjlKS2RCT0MtM0VFTHp6cl9SaDBGeVZpSU5meGMwbjN1VEFYeVNnSTJEUlNJeGJ0OWJrbmZ5Z1RSZWZKcUdPTjh2eDd0NGNFYzBMbG42OFh1WWlqOTBkZ01sNGpOSQ?oc=5",
+     "data": "2026-11-18T08:00:00+00:00"
+    },
     {
      "titulo": "XP reduz preço-alvo do S&P 500 após balanços do 3º tri, mas vê alta de quase 18%",
      "fonte": "InfoMoney",
@@ -6769,16 +6783,10 @@
      "data": "2026-12-03T08:00:00+00:00"
     },
     {
-     "titulo": "SPXI11 ou SPXR11: qual o melhor ETF de S&P 500 da Itaú Asset? - Suno - Investimentos Inteligentes",
-     "fonte": "Suno - Investimentos Inteligentes",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CSDVQM1BrWFdiUExxTUxDdUs0V1ZQcC1lQXNudFhHZE9MaVRfdEtlelowR2xBYzRrdFE0YW94MmlkMkRMeDJWV3JvWEloenNJeThDNFNiRm0xVGRoZ1NUWTUwZEF1ejQ1cEw40gFwQVVfeXFMTWN4S3NiLWdDeFJlNjlKS2RCT0MtM0VFTHp6cl9SaDBGeVZpSU5meGMwbjN1VEFYeVNnSTJEUlNJeGJ0OWJrbmZ5Z1RSZWZKcUdPTjh2eDd0NGNFYzBMbG42OFh1WWlqOTBkZ01sNGpOSQ?oc=5",
-     "data": "2026-11-18T08:00:00+00:00"
-    },
-    {
-     "titulo": "S&P 500 fecha praticamente estável após Fed elevar juros e sinalizar mais altas",
+     "titulo": "Nasdaq e S&P 500 abrem em baixa com queda da Nvidia após notícia de atraso de relatório trimestral",
      "fonte": "UOL Economia",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONXJIMWpweExwcFRicFppNjM3dDNCUnRrQTE5MUR0U25Ibk4ya2JRdEJoVG1WWDYzUmpTdFVDSV9DLWVQa19FcEJlMXV5bnoydFZqdUhwMFBBT2hKcGpRR3lCYkVZRzJ1MWZ5QWx3Tm5mQ3pmVjk5b19wTXZkeGtGNDBiNjJEbGFBQmR0aWx2WHZKcmlzYWY3NU00aGxZMDlBcVpGN2lDN3ZuRVhhWFRlQXg5ejcwUzJiTl9Eb2RWSkQ0NHRGeUd6XzVUNjZfWTd6UDMw?oc=5",
-     "data": "2026-12-09T21:19:10+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPblItanY3cUVac3AxbnpYOVhTRGNxWENVNHJneDIyMmRmb0plX3AwcFNSd1BDWHJua2JmQjEybWVQa1pCTlhmMHZkTDN5WnNMWUlMTEJPZHZqT3VNeEtLcXF3QW04ckZ6WU1pOWNQRllsVjBJMWxvTU1HOWhSSDREUDZ0MlVjVVhNTjRZc1VFcmxTRk5JUjcxRjdicFpsOTVLcXBNLTFFS2RjUTRiVnhLTGJRYmVVU3F2c2V2X2hqN2thb2k2SzBxcWZhelRackNWRzZjN2xnVXZrZ0xCbUJQSF9IRG9hb3ZFQUliQWdB?oc=5",
+     "data": "2026-12-04T14:37:32+00:00"
     },
     {
      "titulo": "Quanto o S&P 500 precisa ‘afundar’ para fazer o Fed mudar o rumo da política monetária",
@@ -6787,53 +6795,47 @@
      "data": "2026-12-13T12:07:00+00:00"
     },
     {
-     "titulo": "Qual é a exposição do S&P 500 a uma bolha de IA? - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0FGaV9fM2I5STgtUnNvdm9TWFBTQmtBa1V6WFFSTmQ5WWtFOWV1NFhZXzMtczdNU0FnRVBTWndVSTJ3N1g4empPMlcydDV2R3g1a0ktVDZCYlJvVDRkTTlXRmVmVlFBalhydEU4SHNsMzR0dDJyS2dIQzlhZ253dklqVzZSTjdqajNtMklBT0hjTl8wZ3kyRnpDUUYxYW5mZmVVS0l4WGd3bGVLbU9fYQ?oc=5",
-     "data": "2026-11-22T08:00:00+00:00"
-    },
-    {
      "titulo": "Investo Gp Etf S&p 500 Fundo De Índice (GPUS11)",
      "fonte": "trademap.com.br",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SUmN5a2p5RUVoOXdPVzR5X1JBYU43Z0F1ZUVkZEtFZTdhbF9LZzlnZHMwZDJVdFVPakVXY2pUb1JHTEYtMXNpaFN2Qlo1QQ?oc=5",
      "data": "2026-12-11T21:15:00+00:00"
     },
     {
+     "titulo": "Um oásis na crise da Nvidia? O S&P ‘equal-weight’",
+     "fonte": "Brazil Journal",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUtkanRhRS1rV203eC01VlNwSTFiVTFCbHlhdXprUFJiaVFMTndQdnBLOFpxOVdYTjZlTGRBMWNmZ2RkRUhXazhNSUFZNXNsWm9oeDlNOTBuY3U3bE5qZEVmRnozWW1KRmdPYWo3dTdpbl9BUmhiQTh6UnZsbWQwYnZR?oc=5",
+     "data": "2026-11-16T08:00:00+00:00"
+    },
+    {
+     "titulo": "Qual é a exposição do S&P 500 a uma bolha de IA? - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0FGaV9fM2I5STgtUnNvdm9TWFBTQmtBa1V6WFFSTmQ5WWtFOWV1NFhZXzMtczdNU0FnRVBTWndVSTJ3N1g4empPMlcydDV2R3g1a0ktVDZCYlJvVDRkTTlXRmVmVlFBalhydEU4SHNsMzR0dDJyS2dIQzlhZ253dklqVzZSTjdqajNtMklBT0hjTl8wZ3kyRnpDUUYxYW5mZmVVS0l4WGd3bGVLbU9fYQ?oc=5",
+     "data": "2026-11-22T08:00:00+00:00"
+    },
+    {
      "titulo": "S&P 500 pode subir quase 18% até o fim de 2027, projeta XP",
      "fonte": "VEJA",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWdDNUVtSUpfOF91Z2prbXZhdUU3MkpXLUV5Q1lSTkQzeXBOUzRmZWF2bjh4NzlwU2F2eTNRYXFPZW81YnFTOUxCT2xhMWRiVnRwWUgzZVdVQkp0enFxSzlYLXJKMTdOcS03WUx2SmEtSnN5dVNsbG51WUIzMURGdlNhMjJxMHFDLVRnWGVwY3lYSGtQdS0xaGx5MU5hUzlSS0xTd1g3LXBYdjVY?oc=5",
      "data": "2026-12-03T08:00:00+00:00"
-    },
-    {
-     "titulo": "4 motivos para o S&P 500 e ETFs (VOO, SPY, IVV) se recuperarem",
-     "fonte": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5leDFvdmdfMkZ1eWt3azFCZTk2NzNHYWtGdHRSbzlZcEFqcFB3S2w3dEdsZEpZcVIzZ0Z4bXFmRW1ZZk9YSXdyTXdxeHV6dHk2NDFWd0hkYUFvT3ZERkJvdTVONGZldw?oc=5",
-     "data": "2026-11-25T08:00:00+00:00"
     }
    ],
    "^IXIC": [
     {
-     "titulo": "Nasdaq e S&P 500 sobem, mas encerram a semana no negativo após o ‘sell-off’ da véspera",
-     "fonte": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZE1BWFhFbW1fM3hjbGxIei1DRElTbGRKN01OcDR4ODBUZm5iWmd0NmZsQU5HMXIwc3MyUnZiQl9MZ09nRjdMSWFoSms1SWFwVWt5ZlBfREI4Q2d5a3o5eFhndmR5aFRnc2NBOTdUQXRFQ2pjU19kYnEwTVFzdmltcjZDX0ZjYUhNUElXTGo3VEk2VXFLZDUyRlVnYTc5cWdjRlozRGxqaktYRnVhZEtLekVTTEVEV0xKVEswbUlNUWp2cEtxMjhPVnlUb09pZGFQV29YUTVsb3V5VE3SAeoBQVVfeXFMUEUxOElZdFhsVHlfaWtyeUNsV3Z3bWowaWFoeFM0T2JIalhob2RPZ0JyLWRvTnZPYXk2Y21HZS10aGFJbTVqeHlCNzVsVnRERjhJOFl5bkRBR3ZsZTRRZno4QWtHY0poVmlfSnlCWmt3NUlKTnFleDJ6VE9HWmE0cU0yZExCbGhYNURoblhkWXM4SEk2T3Izc1pFUW9FVlVCWk5TbTB2SFNyd1N6VnpEV2ZqWXRvQXlFcDZmdXhwVVExWEhNMTJvcUNOelFqZXhTSlVBNExZelh3bl9vTThvV2R0UHJNN2pTdVRn?oc=5",
-     "data": "2026-12-11T21:16:11+00:00"
+     "titulo": "A bolha da IA furou? Nasdaq cai 10% na pior semana em mais de um ano e apaga ganhos de 2026",
+     "fonte": "Valor Investe",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMTBuY2s2RjM0aEx6Yl9zQ1o3M3hueklOdmhVenV6OHd4R1dDdGN5RGI4SG1kel94c3BveGVwUTFaQXBONjZRakdYaG1YZXVjNjQtclJaWGZHeG53RUZlRTU4ZWtOeG51aFhyOHNGdjF5SnlhdEV1bmFVTWsxeXNoejdBSmZsT2NRQ1lZZFVra0NmdTZHbzA1ZlBseGctaW03cllaOXNBTGx6NzVXcWhLM2k2bHMtTHZFeGZBS2h2OVRMcFpwY0k1bGc4cjc5MHI4S25UZ0RadHNnUEVUd3VCdG9zaWliOHRJN09XRGJ4WUxGS1ZXVXBxaTZzTGVXVzN6VmhibXA0Mndia0pTLV9DZUpGUdIBogJBVV95cUxQZTdWNjI4N1V0U3VyMGNaLXpOb0hRYXBkcml6dC14bjdKRlJ1UkxlWTl5elNIVkRZLTNlZGgyVWJPSVh2M1E0S2h5SzRmWl9sdUhGbmVTQW5COXZtVmNlemNJbkRXQUpsSUFaRzhOWklCMTlHcVFiaW4ycnI1YlFTNFIxRXRMeVMzbXQwVEppZUw4U2RJN2dkU3VWUzlhbXpKM1hFdkxGWEJ3cjBfLWlWNmVJLThMT3QxallHQzJaZGp4WDU3dHNvRzZjNURRX0NBV2tGLXhSRnpaQXJSN1JTczRNMDNjRXFnREdIeUduakpXWEVpcEktbkQ3dXJaSUNMSDRjcEk4bHpuTG1wNXdud2NJbE55Zi1xVk4tQ1BsUnp2UQ?oc=5",
+     "data": "2026-11-20T08:00:00+00:00"
+    },
+    {
+     "titulo": "Anthropic passa no teste do IPO e ações disparam na estreia na Nasdaq",
+     "fonte": "NeoFeed",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcy1NcnNOR0lrQjBNbVVMdjJtV3VPYkg4aHFSY0lxLUZ5RW5FODREUm1Gbk5jOURsY2p2R2gzWms3NWJRQWx3QkhJWFRhQ0NaRUxVLVR1a09fNklzSi1jVS15SnNmUmN3ZE1QTXJUUzd5WG9EQlJkNlJ2UGlpQVF2YlluRmoySnRQbHFpTzVoamlHdUtTNXV6blpJdjU3T1MwVVZ0aQ?oc=5",
+     "data": "2026-11-19T08:00:00+00:00"
     },
     {
      "titulo": "Tombo das ações de IA derruba Nasdaq em 5,28% e provoca onda de perdas em Wall Street",
      "fonte": "Exame",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNzRFYnJaeHNCcTBHYlJneWxidzg0QW5IOTM2Z2tfVVZWaU9scjRxeXBDM0FPNXp5eTBXZVhFSTEwTGtSNS1HNjQ4b0I0SEtOd3RPZTBhdHUxanYtSjRvMTNHeVluMkR0ZEFzNFgyMndwSTJUdFNMX1hVeW5nQzNhbVFXM1h5MDJkZngtOWFFTVNfY0JvMmlzQXpnNTl1akdHT1RDTzE2MFprNnBlcDliQlZ3TzY2LXB3MHc?oc=5",
-     "data": "2026-11-20T08:00:00+00:00"
-    },
-    {
-     "titulo": "S&P 500 recupera perdas e Nasdaq 100 sobe após executivo da Nvidia concluir depoimento",
-     "fonte": "Bloomberg Línea Brasil",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0dySjZXZUxpU1ZoUU1Pc253YlRkT1ZPWGxBU0tTbnhUYkFIcEliM2pweVc2dTFEcnk0RE5PX0x2eFpDdWVZVjFWVGNqMzVBdHZaWDZwQXpyd2g1SV9lOXM5cTFqNDdhM1RPcERTMUQ3QUM3ZWQwdHVGQW9nWnFfN1VYamJtR04xZmp6eTE5Mk45QTNkMHZONHlGeENkTDBaLTZQWTBJTVVKeVhEMjVIZ1huVHgzaHE4Z1phSzdzODRWQnRZNTBVNtIB3AFBVV95cUxOME1ZZDBGM3QwSjZrQ3pqRUFRTGxzVWdIT1h1NG54ZnVlSS01VG92a1NwdUZVYWhQWkgxQnJ6R2picktGR05UUlpMeE91WDExcUlzLVFsY3pZMjB0cTNMdFpjdENBVTBBY1pud0pHbDM2TnJwQXY1T3A3VW1FaF9HMEVidXVjaGZ3dHZ6MDVKTGJ5YjVJWjd2Ym05S2VMZTc3VmlnMWRxVHVEVXJOX0pUcmZLdEl4WG1venZscDc4LWJicU54YVFmMzdXNi1TLXpLbnkxUXZ0UUtjTnc4?oc=5",
-     "data": "2026-12-03T08:00:00+00:00"
-    },
-    {
-     "titulo": "Nasdaq desaba 5% com febre de IA virando medo; S&P e Dow Jones entram em correção",
-     "fonte": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZElpMzZ2ajAycWd0QTQ4dmR3b3loZVZnc3BLVXBIRjY1WHZIRWF4WDFaUFBDeFlDZGJMcEFfYUxBUlY4YWdUcnh2MURiU0JpT19NRzNRSjR4a21LMjdQQ2pueEozWWFVQW5WeFVtdFUxTTE5eWRfYko2LXFZMk1WYTc1QnJLQjZvLUhIR1RiZ01QWEFWdjU3T1dRVlE1Z9IBowFBVV95cUxObzJxUXJIZWVwb09YRkhHR2Z4UVR5MFE1QUZicTQxZXE4aEZJc0ZCWDctYlBjUlJtUlBCN2xzRHZkWV9BWUVWQmRSbXkzYWVBcVpQNGExSGV1VGhhcV9idDZnR1pJZkZwSkQ5VExlMExCdGlKd3pZV0d2endWVXZFUm5ucTZLSTRyY3hacnVEeGdsU1o1SFo2M3RVcF81WWc5OV9J?oc=5",
      "data": "2026-11-20T08:00:00+00:00"
     },
     {
@@ -6843,37 +6845,49 @@
      "data": "2026-11-21T08:00:00+00:00"
     },
     {
-     "titulo": "Nasdaq cai 3% na abertura com perdas em ações de IA",
-     "fonte": "UOL Economia",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ1B3Y1RCZFpGRlFESGpMdTJXUGdjTUprejhhUWNsUHVxRzE2MVdWLVlvY2dEb3pFNEJNUnRJU1I3MWZpN2tSVXFkTUFSYkhPVnRCWVROSVhtdTE2YWdmSldwY2ZUY3Utd2NmcnA5aW9oQkU0SmpGeUx3T2gzTUZPR3d5N3BiV051WlhjWHNYcmpsRU4zdmgzd3k3QV9CX21IRVJkTGQxQnl5TjZFTmRJ?oc=5",
+     "titulo": "Nasdaq ameniza após cair até 4% e entrar em bear market, mas fecha em baixa de 0,62%",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFB5T2hNbzQ4TEk3VkNfdnNLTVRXaDE1MU5IU3hRSEVkdnkyUkpEdUVTRTdhbWd2amZ4T044aHFuaFpYUTBKZ1BvUGtSb0VKcEhwZHhRXzZDRnRFREdDUjYxRklaYXhjVjRubFhDaElMM0ZROFBFSG1MZkxqVWgzS0trVE1tVkxjUjRwcDZ1bDBJLU1IdFNPbnZNUmYtcFpaUW1veG5WRWIzTVNHZjg0NzVjS2fSAboBQVVfeXFMUHI1bWJGclJYZXRRWkhwV183enc5cWU2M05Hb3dEeEdIb3YyYV9QTXdPRDEwTDhrd0ZFWm96NnJIOEtVNWlFZFlKbFBubVFROS1wQThRTVdvWE9EQ01vVnY1WjhZNFgtYkdwaXZxa0QzaVFaQnFaaDVKYlI0VHNRNEFzaDNicktqbEJFbUVRdW5Dc1lWc0ZEaV9oZUhIbUt0MVBTMURySWgwS0JzTHgtVDlOS3dCdmV0MnBR?oc=5",
      "data": "2026-11-25T08:00:00+00:00"
     },
     {
-     "titulo": "Mercado do urso: Nasdaq tem forte correção e despenca 5%; índice do medo salta até 31% com liquidação de techs",
-     "fonte": "Money Times",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlRsT0oxT0hwZ3NSR1lEazFPYW1OSjJIWWNUQmFCdVZscjZwZHhPM0pjWDVvNmZoMmNtdW91S1ZDcTdFRGh5UW92blJrR1JiZ29MV0QyWklCTVlQVGZzNl9mUTZ0SEhBclRkUW9JdHZwSUdSMHZEenZRMzZWT1RUOHB5RU5qaHlDVk5QRklZaGFxYm5zaVBRR0pLTC1Qb3VIUkpqRjJ0bzYyLVh4M1FhaW1leXA4V0hFOE8tRFh1a2RMUW9YQ2NBUmdZUDVqN0o2endR?oc=5",
+     "titulo": "S&P 500 recupera perdas e Nasdaq 100 sobe após executivo da Nvidia concluir depoimento",
+     "fonte": "Bloomberg Línea Brasil",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0dySjZXZUxpU1ZoUU1Pc253YlRkT1ZPWGxBU0tTbnhUYkFIcEliM2pweVc2dTFEcnk0RE5PX0x2eFpDdWVZVjFWVGNqMzVBdHZaWDZwQXpyd2g1SV9lOXM5cTFqNDdhM1RPcERTMUQ3QUM3ZWQwdHVGQW9nWnFfN1VYamJtR04xZmp6eTE5Mk45QTNkMHZONHlGeENkTDBaLTZQWTBJTVVKeVhEMjVIZ1huVHgzaHE4Z1phSzdzODRWQnRZNTBVNtIB3AFBVV95cUxOME1ZZDBGM3QwSjZrQ3pqRUFRTGxzVWdIT1h1NG54ZnVlSS01VG92a1NwdUZVYWhQWkgxQnJ6R2picktGR05UUlpMeE91WDExcUlzLVFsY3pZMjB0cTNMdFpjdENBVTBBY1pud0pHbDM2TnJwQXY1T3A3VW1FaF9HMEVidXVjaGZ3dHZ6MDVKTGJ5YjVJWjd2Ym05S2VMZTc3VmlnMWRxVHVEVXJOX0pUcmZLdEl4WG1venZscDc4LWJicU54YVFmMzdXNi1TLXpLbnkxUXZ0UUtjTnc4?oc=5",
+     "data": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "titulo": "Bolsas dos EUA abrem mistas com tombo da Anthropic pressionando Nasdaq",
+     "fonte": "ADVFN",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFc3eWlTbmNQWnpBZmhMX1VaV1FhamFoYS1HdXBwNGttS1A3a2tUbjhWanl1NUQySVZkOVQyaHRTZW5UQUowOXV6Q1pGWG1ESG1aQmlBZTlXVDM3OEVueWlUOVlVSnk1YWlQRjB2eGlKNmgteVZsWF9VcVhVc3Z6bVc4Mm5vTkRLd1ZvUWFLcGxuR1U?oc=5",
      "data": "2026-11-20T08:00:00+00:00"
     },
     {
-     "titulo": "A bolha da IA furou? Nasdaq cai 10% na pior semana em mais de um ano e apaga ganhos de 2026",
-     "fonte": "Valor Investe",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMTBuY2s2RjM0aEx6Yl9zQ1o3M3hueklOdmhVenV6OHd4R1dDdGN5RGI4SG1kel94c3BveGVwUTFaQXBONjZRakdYaG1YZXVjNjQtclJaWGZHeG53RUZlRTU4ZWtOeG51aFhyOHNGdjF5SnlhdEV1bmFVTWsxeXNoejdBSmZsT2NRQ1lZZFVra0NmdTZHbzA1ZlBseGctaW03cllaOXNBTGx6NzVXcWhLM2k2bHMtTHZFeGZBS2h2OVRMcFpwY0k1bGc4cjc5MHI4S25UZ0RadHNnUEVUd3VCdG9zaWliOHRJN09XRGJ4WUxGS1ZXVXBxaTZzTGVXVzN6VmhibXA0Mndia0pTLV9DZUpGUdIBogJBVV95cUxQZTdWNjI4N1V0U3VyMGNaLXpOb0hRYXBkcml6dC14bjdKRlJ1UkxlWTl5elNIVkRZLTNlZGgyVWJPSVh2M1E0S2h5SzRmWl9sdUhGbmVTQW5COXZtVmNlemNJbkRXQUpsSUFaRzhOWklCMTlHcVFiaW4ycnI1YlFTNFIxRXRMeVMzbXQwVEppZUw4U2RJN2dkU3VWUzlhbXpKM1hFdkxGWEJ3cjBfLWlWNmVJLThMT3QxallHQzJaZGp4WDU3dHNvRzZjNURRX0NBV2tGLXhSRnpaQXJSN1JTczRNMDNjRXFnREdIeUduakpXWEVpcEktbkQ3dXJaSUNMSDRjcEk4bHpuTG1wNXdud2NJbE55Zi1xVk4tQ1BsUnp2UQ?oc=5",
+     "titulo": "Nasdaq desaba 5% com venda de ações de tecnologia e possível investigação contra a Nvidia",
+     "fonte": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMHJRVTFvN3J5d3FpTkVBVTZpMXlwNkxCUnhqTm9nRUs0enA1QVhmQ0dDc1dlQVdGOUVFNEtleXVkMXRURzJNV0V0YTdzOFRobWRzTjhfRVotX3BiM0JWMkpYTGZPdjd4bC02QWtHdWdWMjFEU1dwWWZLTjNTdWdKeFBPVlczYzBhZksxTXpyeEVTaWRmX0h0V2prcE9lSjhfUkl5aWpJX0M3RGxtaWpWRXZES1VKSm5tOXlCYmhhQkVRZlU2cVhDRtIBzgFBVV95cUxQSFVoa3F6aXhYQ09FRXZad0NzUi1YTnBkV1hfcDJaMUt0U2pGaW1QS2FqMkxETm5ac2lVNjAwRkVfLWNBQjlPUm1kSEFjNlRVa2JnLVdBR1JwZURScnRKOEtCR2lDNnBScERWWWVsb0xaeVdPRlZXZU16dEZ0bzQybUVyNjZNSjhnX2NnZ1BudHlELWJrVmQzZ2VZR2dEcnFfWHFoVnkxTmdEZmpkUnVWV0o1OHU4Rm9pM0NkQ2x1OE9kNjd6Vmw2VkU3VG4zZw?oc=5",
      "data": "2026-11-20T08:00:00+00:00"
     },
     {
-     "titulo": "Nasdaq tem pior semana desde 2020, e nem IPO da Anthropic segurou o setor de tecnologia",
-     "fonte": "Exame",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUW9QQkxmSnlNUVVDczdlUmMwWGZVNHo4emVxa2FhWDBYRUlLMDdHNm5YSjIzdHpPTHJWb1JmNDd1REVhN2dZSnpBYjFWNlBLWS0yUWZTZ1dYNDNIMU8zS1RreFpRdnZ5d2J4NFpYMEZsOGxJTTdUR1ZOWThydmM4LXNZOElRTE9LSE91bmVtTE82TS1sQVJrWDFSREx4NXB4Vm1JZVcxQVlFTlJRRjZ1aUhndU83R0ZGTS1BUUNB?oc=5",
-     "data": "2026-11-21T08:00:00+00:00"
+     "titulo": "Ações da Anthropic estreiam com alta de mais de 30% na Nasdaq",
+     "fonte": "DComercio",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXpLOGtaM0JSXzctclUxdGFkclIwLXhIZkxkeVl1UkJPVmE5eWtvN0ZMeXdLd1pWSnk0MXNPbVVQSlFRN1M5OHBsUFpDZGhEVWNhcE43RURHTVUyMU9sYmR4WkVSZ085SC1iZTNZUW5lSmdybDVGWTNIRUJpYlpmYVdFVDU1VFV3cjNRUlZ5eXVzNWtFRTY1SFA4Nm04UmM?oc=5",
+     "data": "2026-11-19T08:00:00+00:00"
     },
     {
-     "titulo": "Anthropic entra no Nasdaq-100 e CoreWeave deixa o índice em 21 de dezembro",
-     "fonte": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekhpbFNoZUdhQ3VPaWw1bEJYMkF6Ql9UMnFFS0VhTklZV2NSYzZpZUo3RkI4SHZZWktsVVFwdTNiNHc5Vk94Yld2em9JdWFqcHFTMkZjT3RmMWdUU2Y0TVNfSzhLWUlITUtOUG40SkpRclQ0bENtR1ZjY1ZfXzluUWdTdWp1dGlPT2ZYRm41TmxLX3NweEFpVmdnNDRMcHFjWTI4dHRydTJ6ZGtPMGtKUGdDZw?oc=5",
-     "data": "2026-12-14T13:57:26+00:00"
+     "titulo": "Anthropic sobe mais de 30% na estreia e bate US$ 2 tri em valor de mercado",
+     "fonte": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN2dUMU5yVlRLY3RRTjFvS1NHekhBQWpIMGpjRWZwcjh4WW9VZGUycl9uQWxLV0h4OTNJR1FuOTB1VG9DU0J6ODlaMFIzeGx0Ukg3UkNBMUlxQVZqZVFJTkdzNFZnMGpVcXVMczBKS013UzBhYzh6dnh3MEM1Z1NuSTNETk9DTnJVVkZSak1XTnBwU1lDSFVRV3VCaEIyZVdzd0lXOWxCWDZ6MTY4cDlRb2RWejNHTUZCTEMtdk15NHh6SDNtVzU1RURTRHBDdjg4YkE?oc=5",
+     "data": "2026-11-19T08:00:00+00:00"
     }
    ],
    "^DJI": [
+    {
+     "titulo": "Bolsas de NY caem com pressão das ações de tecnologia; dólar bate maior valor desde abril de 2025",
+     "fonte": "Estadão",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN2dua1VUNG9pWU9mNjg2S3duTFgyVzJ6MFVuT19yX0hKeG1xTFpSTXQwU0hjV1A2QzlrRzZqQkhVT1RLQ2hGRlVTRU94QjRLN0R3b1pRSjNjMGFCRTBrMFQxbVFvZXhnVXNHZDNGX2dBb3dRNmxUZUVpMXJKM2c5Wk95cmE2aHAyUzFHcDdCTzgtbXZLTklMaVFWYWtSOTZBNlViX3FSTXN5VF9QSHhJTDV2d3EtWUpQTWhtMFQtWjlzZWIwUEpERklBenFZRG5kbmpxLXNOZmFuMEhSNmRrWjk4VFh4UdIB6wFBVV95cUxPVk8zc1RxbEtZVF9WSXJYejhqU0o1enMwTmJlRHFMajBqc0RNZElNU3pNaFVkeFJ6RlVFUXR2SGZqdXlEV1RfaHl5MVI5enk4MGlFalNHR0wyenhMaklid2tiUVNUYTBWQ0gzUmtUWHRyVVRSc3FJSVB5a0M3OS1hQkdCeXZvV0xIaDZHeGhnMGdibi1kNlA3S3djOE5uRXEyTGhhRTlfSnV0cnA0czJZMmxGRVB2QkZxTjRXc2JCS3B2NTVDRDhpbzhBOFl6QVhTemhDVDZRNFBuY0pqWm0xM2xUYTExM0ZldnlF?oc=5",
+     "data": "2026-11-16T08:00:00+00:00"
+    },
     {
      "titulo": "Dow Jones futuro cai antes de inflação dos EUA e em meio a temor de novas tarifas",
      "fonte": "InfoMoney",
@@ -6887,16 +6901,10 @@
      "data": "2026-11-27T08:00:00+00:00"
     },
     {
-     "titulo": "Dow Jones hoje sobe 3% e Nasdaq dispara mais de 6% com volta de Jensen Huang à Nvidia",
-     "fonte": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUE5XWGhlZi1BZ1pOeTJhcll1WWo1Q1hDalAzdWxsUVVxZVVxemQtN2Y5RHJsLW9uX1JjcE80R1RfUnIzQ3ZvQjY5UFRXTGU5R0ZMU0hrVmFmNHk3a1JDcVNkaV84dklXWlU4THR6Z21OUkRGcTdOT3QtenRRa2pNWXdBVWdMUlI3ZWhVYi0wS0NjOGFaSkRFMTI3RUloLVRQdHhRUW0yT1pzWTg5aHpDV3F6OWI2c3RnaTdMTmNCXzRIdXhDUVFIZ0FB0gHPAUFVX3lxTE5ZRzV5TURoYlYwRnRDZTJrUThCaHFWYnBVdWw4eV9aQXB1eVV2NVpHMjhzdDlSMTh2b25CZTd3czJ1X0JBUDFqVmI2Sy1KbENOVzlNTVJzelZLbERFMDU3aXVkcWRiZk1QdHh3U0NWbWd4ODV2YnA0dGo3UmpPRTVFbjF2dFlOSjI1YVBEMmpHR3loV085X1NWV2ZvbW5ONFdaeHBhV2J3ZnZieFZWNURTM0o5REFxUGprbTQwOEthWXQ3WmVmQ0lhbVNtTWtsbw?oc=5",
-     "data": "2026-11-23T08:00:00+00:00"
-    },
-    {
-     "titulo": "Dow Jones cai e Nasdaq sobe leve com varejo dos EUA e espera pela Nvidia",
+     "titulo": "Dow Jones avança pelo 7º dia seguido; Nvidia e MongoDB tombam em NY",
      "fonte": "ADVFN",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTC1hYjQ0Q1VWSmlNaFBKajVTWVFJVHc1UHRPWG9SdEw4TTdvZWw2bFdRdmNkemtVMEc2X3J5R3ZyLU5ZcTJ1TVhhS0NRVlJsUnJEYjNUMFVTeDdCYWxkd1VjTWZDTExoYmVCWS1OTUJLU2IwSkFmSzJRUXRKYS1PZjY5VVNxcEFxUE1lbzFCV3Uxb2RlYXFxTmN5YzUyZE9NdlE?oc=5",
-     "data": "2026-11-17T08:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkRxR29kb3c3SEx5aEdhVWVfRjk5UDlGalJRSnc4ZFJaLUc0WVVFRTZNQTFKcHNzWFBucEZnQ2NjM0M1V0Rzd3U1eHNRU2J2MlhaVHlWUGxoZnp2QkhZRkRZbm1xOUZ6UWJ5SHd4bGRoZlRKaEpjUERhQXZCWW1hUDdLOUY?oc=5",
+     "data": "2026-12-02T22:16:38+00:00"
     },
     {
      "titulo": "Dow Jones Futuro sobe mais de 1% no retorno do feriado de Ação de Graças",
@@ -6911,22 +6919,22 @@
      "data": "2026-12-07T09:21:27+00:00"
     },
     {
-     "titulo": "Dow Jones avança pelo 7º dia seguido; Nvidia e MongoDB tombam em NY",
-     "fonte": "ADVFN",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkRxR29kb3c3SEx5aEdhVWVfRjk5UDlGalJRSnc4ZFJaLUc0WVVFRTZNQTFKcHNzWFBucEZnQ2NjM0M1V0Rzd3U1eHNRU2J2MlhaVHlWUGxoZnp2QkhZRkRZbm1xOUZ6UWJ5SHd4bGRoZlRKaEpjUERhQXZCWW1hUDdLOUY?oc=5",
-     "data": "2026-12-02T22:16:38+00:00"
-    },
-    {
-     "titulo": "Bolsas de NY ampliam perdas, com S&P 500 e Dow Jones em território de correção",
+     "titulo": "Nasdaq recua em NY com rotação de investimentos; Dow Jones sobe",
      "fonte": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaV9xUllsMTlmYm1va00tOFlzZVp1MXY1TDBZQ0dIUG1rZmpEczB5M3YtVDM2THJDci1ZQmJKZllPbWhCRVBSVmlFdUZma3dRN3Ayak54VkswZVhkLU90Y2JXbHMtODhQZ2sxd3Z1ZjhSOE1LQ3BYdVhvWXpxN21UU0VIVTYyUXFRc2pQSTRvUXZhMXZmWXJxYnNVWXFnbkJmV2Vza0xiU3ZOdmVFZ1IxUXhlT3ZmaTQwNjJheThJeG5yR2pPVnpabVhaQWlUTXY5bTI3MkZFbjZ5bVh0WVB5bzU3bFpPZ2JwNWdWbdIB-wFBVV95cUxON180R3VBWUxvYjFTV1dmSHNJcndRLW5wMXJja0U0UmVTREloSXVpbEkyZmFFZ0NabTRmeHFFbXV5ay1YQk9LMXI3MC1rR0VkQVpjSGgxWGNBT1pvMXlWUWpLZlZfbmVBLUlFd19YNUpTWndTYkpwakVmb2VnN0QwTDAtQmlZLU4zNlVTVEtPSUJaZ3dXY2xMcGRJdTZaQ1hIQUptM0VtXzVKbmxmVTg3NGlEcGYtZkxzSnFNaGN6TnZ2SHNhZHV0MXN6UWpYcmNHMFRZekY5b2lKX2luNTZOUFVSTTZ6XzhYV24xcWZfYloydjFVT0JnZVphQQ?oc=5",
-     "data": "2026-11-20T08:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZFlPSzlvcm5JVXZZYzY3cVNyWlpKSjFFeDN6aWVwV1hxT1RuYkFiZHVNRHc3Z2N6NXBZelF6MGM0c2NzUk1LSDBmU004MUhMcWF2bWw4Z3hQMlk1ZnNBOWNLY1VVTTBfcXh1S0hNVkFjTzVrTy1DVUt2YWZVZ2xreUlBQ0lZd3Y4bDcwWnFWSTFrNzE2b214NHJQOFYzM2loN3dQSlhVd2tOQmlfcm5tR1pGSGg0Rm1La01WSllmQWxsMEM4Z1FTbmlBUmxXVUpFb3N30gHiAUFVX3lxTE5IT0p0N1NaaVQxLTVuTjlMblpDWVFsSzljZG5jUUFkTmVKMDR4dzdCOF9iWlZXbTBNVTR5amlFZV9XYXMxMEoyX2dodE0tanNfNlZIVS1seldKbXlxS1QtT2o5MWx6QlF4RWtfcEtGcVowbVprT20tNmc2Q3dPT0hRN3hYdW9WMWU4cVZETVJFWFhXNTgtY080bVQ0dk1xRjE3clZ4YTFRd2pwbnhRODhEZERQX1JRNkUwQV9TczZybFNWeUVNM09faG9VOUNwdzExVnZlVFZDYWJOTFRwTllocnc?oc=5",
+     "data": "2026-12-02T08:00:00+00:00"
     },
     {
-     "titulo": "Dow Jones Futuro cai em semana decisiva para Nvidia e mercado de IA",
+     "titulo": "Dow Jones cai 1% na abertura após dados de inflação e emprego nos EUA",
+     "fonte": "ADVFN",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdExid1Q2V1ZwVEZjRE9XYmVmN3pYZC1NakI1eEp5cjd4WE5CZjRKSzdZTUxPSDd0elJvUC00c292amtMemRFY3dYTVNEak9QQVpSMGM3MUNDbFVkM1VGNXNCNU45cUtVS25lc3RqMkJDRVl5N1Nwb1UyZzltXzRhUkZ4SXZycWtZeGR4NUpkaWxibmo1aGc?oc=5",
+     "data": "2026-12-10T14:34:12+00:00"
+    },
+    {
+     "titulo": "Dow Jones Futuro recua às vésperas do relatório de emprego nos EUA; Bitcoin cai 6%",
      "fonte": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHdSS2pyQkdoNkFJUmlPNUU2Wm5rczNyN0gxMlB6eDdHT1lucVNLRlpCRDJxOVlQUExVaklKZjBYTGtrbTBHdHBSblg1ZWJzWVpTTlBqREdwTGo5XzJHNl9DNFJyeWtFeHEzcHJrd05zR1ZLOUxYdnltMGI3S3Z0RkltdmtRT2txa3BPbzl1QkY2bFNQNkR5ak9rVlh6enFjSHZGQ0ZwU2xnQdIBrwFBVV95cUxPVlBzd1pLTm1ZT2tOVDJQT3ZEWFBvR0NlOUZ1ZzQtZVhrTVRtdjBlSWJvcldxUlZCQ2xWb18zaDNUb010aFVWWlhvdlRmajhYVWRjY1l4cG1DZTVHM2RPX2FkazFMNkZPQVlEamhqUU1pTUZKdDhSN2lVZFNTRkdTRWJTeXlPa1FfSktQX0dZRXd2a0l5cUlxTUNUM1A2VEt3Mk5VMklESVJmY2s5b21R?oc=5",
-     "data": "2026-11-16T08:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3psWGY3Tm1fblVhdThDT0FhVTZEbjh5a2QzalE5TzVYTnBIWGFzMm5vanlFWWlxTEZhRWhaVEdac2F2RnpMdEZtQjBPaTg3N0xhOTIyVUJ5c3pNcWV1aHVmSGk1aFdIbV80RXE3SG02ZHUyUXVwNEpTbUJsbUNIV3h1RGhlTVBhVmFGQzlVaHFqWVZESlpLN2V0S1JGQ2hCWW45MUwxa0JwRFFxRmUzSHM2SXhGWTJlQU9B0gHAAUFVX3lxTE1WRXpiNG94dGZGVXo3X09VUW1FV2txWnRLYUg4LUxqYV9yYW9SZkhnMlctRGd0alRkclBNTUk3WHJGTzVGb2w3NktkczRpLVAzMTR2LVJKU0pVeUoyUGJBSEtycHBzTG1uRE96R1FHb1lkMjhXYmhCUGlWcWVyR0Jxeks2enNOcUlveWFrd2g5U2VHWHgzeTRfZm5qX25nQkJTYmtSU2JoQmlIWmR6NmlPWkZoekZXd090YlhYX1B6Sg?oc=5",
+     "data": "2026-12-04T09:14:10+00:00"
     },
     {
      "titulo": "Dow Jones hoje fecha em queda com alerta sobre criptografia; cibersegurança dispara e Nvidia recua",
@@ -6943,10 +6951,16 @@
      "data": "2026-12-02T08:00:00+00:00"
     },
     {
-     "titulo": "Bolsas europeias recuam com incertezas políticas na França, vitória da AfD na Saxônia-Anhalt e BCE no radar",
+     "titulo": "Bolsas europeias fecham em alta com avanço dos setores de turismo e bancário, à espera da decisão do Fed.",
      "fonte": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qdnZkZE5rWkVrZXVpRHR6b0xqMnNTTlBqQWZ0QVRGVnBaS01rdDZULVJmR09fNHhIR0pXcmhZT0Z1SW1Bc210eW5yOEVuSjVMcEs5X1hSSjg?oc=5",
-     "data": "2026-12-08T17:13:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NSzdIV2pRS2d3N0dON1pMRDE1YVY2RUlmY3AzcWl4a3AyaHRMUnpWRTl5Rmk4MUpTczFsd0tQZUI1R0NudHRoS2tYR1lYSDVna04tTGh0WUk?oc=5",
+     "data": "2026-12-09T17:24:00+00:00"
+    },
+    {
+     "titulo": "Bolsas da Europa operam sem direção única após rali de tecnologia perder força",
+     "fonte": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQWREdW0tZXBPdHZaYUJVMEo3dkttU0ppTlFDNXd0LTd4UFlxZHNrRHpka1ZoUlozUHh0SUxtVHFldGdJVTFGUEwyRElnUE5lbkhwSFBCZHYycEtHcnpWMnE2YUpNWERacDkzZzU2anVYUURtQ3phUmZJZV9xdTJSOU5hTXFLbDE3MWlfZmtOeG95ckxvbVdyT2NtSy03cWsySEFkYUdMR2tzcFBodkhKZmpWbXgwSHZZeFZLRExyX0ctaGJlbElCNWhIS2pXaGR5U1IybVNJYlhKb2JjU2ZiMQ?oc=5",
+     "data": "2026-11-24T08:00:00+00:00"
     },
     {
      "titulo": "Bolsas europeias caem com inflação na Europa e ata do Fed no radar",
@@ -6979,12 +6993,6 @@
      "data": "2026-11-26T08:00:00+00:00"
     },
     {
-     "titulo": "Bolsas europeias fecham em alta com avanço dos setores de turismo e bancário, à espera da decisão do Fed.",
-     "fonte": "TradeMap",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NSzdIV2pRS2d3N0dON1pMRDE1YVY2RUlmY3AzcWl4a3AyaHRMUnpWRTl5Rmk4MUpTczFsd0tQZUI1R0NudHRoS2tYR1lYSDVna04tTGh0WUk?oc=5",
-     "data": "2026-12-09T17:24:00+00:00"
-    },
-    {
      "titulo": "Bolsas da Europa têm sessão mista à espera de decisões de juros",
      "fonte": "Money Times",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mZjk0bUxGOEpJc3Nid0x4SUJQTHN0TVlPLW9FU0Q5eWZqLVBGdEtfV3doWUNXOUlLUEtuSUl4MFBBN0hrcmRaTmdVTVFzYWlqY21SeXVCTGRIelg2bnMxeg?oc=5",
@@ -7011,10 +7019,16 @@
      "data": "2026-12-10T07:18:35+00:00"
     },
     {
-     "titulo": "Por que a bolsa de valores do Japão caiu? A resposta começa nos EUA",
-     "fonte": "BeInCrypto",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Kc3VqNlF0LUdVVkNxTzRBQ2lkd29DdEFXeFpsWW12SklpNTlabDE3Z09INi1kSk5VdVZfWjlIMDkzMnZ2RWhVVk9xSkJoUC1oaUFubzFVNmVGRmt2b0xjNE5UOUZjQTFXM04zUg?oc=5",
-     "data": "2026-12-11T07:57:38+00:00"
+     "titulo": "Bolsas asiáticas recuam com pressão sobre ações de IA nos EUA",
+     "fonte": "Times Brasil | CNBC",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmZ5RkJROFR2S0k1amYyQk1YX0pNMXg4MGNsUWc1RlppdWtMd051WDljOHB6YXJ2VFU4a0JtR3pBV1BDZXY3XzVJZjl6MldKMzhfRUFoejM0TEw4UHA1ME1Ma0xudWxHZHA1NUwwWGdtUVVPVEI1RFptUkdhVnAxM2hHWVJJb3RSem4wck1LNmxPakJu?oc=5",
+     "data": "2026-12-15T09:30:00+00:00"
+    },
+    {
+     "titulo": "Bolsas da Ásia fecham sem direção única, com ganhos em Tóquio e Seul",
+     "fonte": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkRxMC1FeG56NTNuOFpRWFNoLXNaQzE5Tk5zWkdiZVRFcnUzai03cE1jSE5wbDVhQmZqd2ltejZtYWxxRkJtYTktLTZxeEFNQTJ5SkVRREFFVlFHX19CY05EdW9xSXB2WmxUdmI3Z0hkcUlaaGRFN01naFcza2phcGs2TmM5QXRheGJocjk3dmo1M18taUhXTFY5dk1VcXZOcjlWLXVfQWpydEdWZUZ4T0RwRS1wU181SXNJeVItbzk5alVxTXRNekExRks3dkNvTVE?oc=5",
+     "data": "2026-12-03T08:00:00+00:00"
     },
     {
      "titulo": "Banco Central do Japão planeja elevar juros a 1,5% ao ano",
@@ -7035,22 +7049,16 @@
      "data": "2026-12-11T10:31:02+00:00"
     },
     {
-     "titulo": "Bolsas da Ásia fecham sem direção única, com ganhos em Tóquio e Seul",
-     "fonte": "UOL Economia",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkRxMC1FeG56NTNuOFpRWFNoLXNaQzE5Tk5zWkdiZVRFcnUzai03cE1jSE5wbDVhQmZqd2ltejZtYWxxRkJtYTktLTZxeEFNQTJ5SkVRREFFVlFHX19CY05EdW9xSXB2WmxUdmI3Z0hkcUlaaGRFN01naFcza2phcGs2TmM5QXRheGJocjk3dmo1M18taUhXTFY5dk1VcXZOcjlWLXVfQWpydEdWZUZ4T0RwRS1wU181SXNJeVItbzk5alVxTXRNekExRks3dkNvTVE?oc=5",
-     "data": "2026-12-03T08:00:00+00:00"
+     "titulo": "Por que a bolsa de valores do Japão caiu? A resposta começa nos EUA",
+     "fonte": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Kc3VqNlF0LUdVVkNxTzRBQ2lkd29DdEFXeFpsWW12SklpNTlabDE3Z09INi1kSk5VdVZfWjlIMDkzMnZ2RWhVVk9xSkJoUC1oaUFubzFVNmVGRmt2b0xjNE5UOUZjQTFXM04zUg?oc=5",
+     "data": "2026-12-11T07:57:38+00:00"
     },
     {
      "titulo": "Bolsas da Ásia fecham sem direção única após balanço e projeções da Nvidia",
      "fonte": "Estadão",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkZPMzR1Ym1QNGZaV2tsOGllTmltcXlfajh4azRiUFZWYWNTWDVlTGYzcHNfdkd5S29KVTFTZlIyTWJqamJXdy1vTnQ0Q3M4TFg1Z2JoYWhKVVp2aGFwZXhLLTBZbWY4LUp0MHZNUTRGYlctR3ptVVQzM2VVYW5fQmM0VW14b0VBSEJ1NktOOEtuRTFMemlha0VuRXhqdTFZTVM2Y0NRZ3QtTWN1WlVwQTBqREJ6RU1NZjY3a3NZUUh5WnN3Z2FCTEg3T3JLQdIB0wFBVV95cUxQSmc0c2prVnBnQjdVUGdlalpRVXRiYkhXRWlJd2FZSVRqeUo5UndhaXpZaS1SUzNkSUxaN0J6UUtRaEJHUGZoR2lGSVFGXzNhczQ1cWJfZXFoNDdfaEtEZWEyYUU0ZURiUHRaNU01NGtGZWhVSWVSQTN5d0plQ0dYeks1ZjFvUFFLSXY2aXlkbkJEc2NKTGhtUUs2SGhKRlJtNkljOGpYWHo2eXdJOWNJS0xqeEhnek5NaVQyMUxGaklBTVFhMGkxR1RGYjZka2FJaGlF?oc=5",
      "data": "2026-11-18T08:00:00+00:00"
-    },
-    {
-     "titulo": "Bolsas asiáticas fecham em queda com vendas de ações de tecnologia",
-     "fonte": "Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdXlQU1JLLWdvYWNBX2FVY1V0WmtLNEM2cldPUFkzQllEQmRPX3FqQUk3M3lkWDByMThwZXVIa3VHTGJxX2sweFhXQWJtRjFDd21nOVdDZm1XdWdONkFKb2cxelRzSnJBNjJUZGlZWnQySEVabHhONDM2STd3MWo5MzQyc3pHa1BZV3FlbGxqQ3RlaklJY29jbktGYWhOaUJBOEFqbExGLVVieTNV?oc=5",
-     "data": "2026-11-16T08:00:00+00:00"
     },
     {
      "titulo": "Bolsas da Ásia fecham sem direção única após recuperação de ações de tech",
@@ -7129,27 +7137,15 @@
      "data": "2026-11-25T10:58:32+00:00"
     },
     {
-     "titulo": "China reduz exigências para estimular mercado de ações após forte queda",
-     "fonte": "brazileconomy.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWk5xRU4xZTNSLWZsdEMyNUdKNDVpLThvNnZCaS04YXU5bUdkQnVNMVZvLVZ3S0YyLUFWUkgtbFU4QUpkNzd1TE1lekg1MWJ3RUFTdDRJZlhmdy1YNUh3YWJTdThwMXNpQ0VuU0FCbUhTRTJoSE54bmJjdHZqTjFNRElTbkF3SDZ0VTYtbm1jMV9hc05DS1BGMEcwSC1vV1JfRDVvV3RJVUVVSGFwRXZfYXA5NTJxRnFvV0E?oc=5",
-     "data": "2026-11-22T08:00:00+00:00"
-    },
-    {
      "titulo": "Bolsas chinesas anunciam medidas para apoiar os mercados acionários",
      "fonte": "Valor Econômico",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTFVUEVKSTNqZE9BZ2hudDZ3OVlBWUdzVVIxRjRhRDRfVElYRENfWFZEYlhfb3lvMV8yaEFGTlBMYXBYam03R0xfUGFGX0pTTjRkTDVEX082N0VnZEJVdmhqSmhEZGxuZ3dEaTR0QU4tRTZydmFYZC1Za3Fsb2VScFIyQktOSEZkWTFtOUVEWEFXR0dLbGN1el9VOHJ3c0NlMkxmZzFhRG4yNHE0cU5qZEgtLXhQRUpFeV9OakNHeHAxd9IB0AFBVV95cUxQeVZUc3NsbktPZWpNcVdtZEhZTWwwQnI4SEE2bTFoNnp2VUUtUE5uTG00RXZoQzNRRUZkOUNMLWhFSUtNenRUcS13Y2h5WERpeXVEVHdOQllIbFJhSmNMVzV3Y244WDl4eGx6SXFqNVc0N1VKeVg1MDdDVElhZnFZWWJWUDJwS3FVaEY5SldVM1FnMllEWmxrakhCcy1BQTkycTRleGpwX08yc0ZBQjN0aS1YTVZoVDRrbktVZ3lPMUFiUnNJT0dVbzlzd1JGZDdT?oc=5",
      "data": "2026-11-22T08:00:00+00:00"
     },
     {
-     "titulo": "Governos intervêm e reduzem perdas nas Bolsas de Valores asiáticas",
-     "fonte": "Monitor Mercantil",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaF9XbVRiUE5xWWJzMGFtQXZWcVZuOU1yMDlNaExrWlloSmkwdFFEeGFUbndSeDVEcGJDaFJucTB0WVdmcS00NFFSSUF6Ym1RMXJpbXlHTmlFdk9IaHNOSVNqM0FKMC1tNFNMMG9kemhhYi0xc1JRcWpvakZmVDB3RnFYcVVDZDliSVFXdzg3UVBPS08tdXhfYlFWeDFKX09t?oc=5",
-     "data": "2026-11-23T08:00:00+00:00"
-    },
-    {
-     "titulo": "Bolsas chinesas flexibilizam regras para impulsionar mercado de ações",
-     "fonte": "CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaS1aODdPaTV1ekNaTHUzcHBlVzc3dm5HcDFsQUNFanc0UWUwa2NlYmhxTkFUMGxoak1Wdkp1RV9fbFhwQUNmT0ZRQjVLVEx5WFpIenRTcmJZWTBYcGY5NTN5SzNINjFDdDRPdnF3cnJQeEZyeWRUZUtVd1BwSUIxTmJ0M0dNbzNBdmpBd2RfSGpkZ09NejZrR0dzTDY2TlNiTUtZWEI2ZWlEd0dTTjBFQXZ3b1l5R3ZZMEZlYzkzaw?oc=5",
+     "titulo": "China reduz exigências para estimular mercado de ações após forte queda",
+     "fonte": "brazileconomy.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWk5xRU4xZTNSLWZsdEMyNUdKNDVpLThvNnZCaS04YXU5bUdkQnVNMVZvLVZ3S0YyLUFWUkgtbFU4QUpkNzd1TE1lekg1MWJ3RUFTdDRJZlhmdy1YNUh3YWJTdThwMXNpQ0VuU0FCbUhTRTJoSE54bmJjdHZqTjFNRElTbkF3SDZ0VTYtbm1jMV9hc05DS1BGMEcwSC1vV1JfRDVvV3RJVUVVSGFwRXZfYXA5NTJxRnFvV0E?oc=5",
      "data": "2026-11-22T08:00:00+00:00"
     },
     {
@@ -7159,16 +7155,28 @@
      "data": "2026-12-14T09:15:00+00:00"
     },
     {
-     "titulo": "DeepSeek planeja IPO em Xangai e pode passar na frente da OpenAI",
-     "fonte": "Startups",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rcU9iNENNZ3JsSWRxdWROTExUcC1LUUZVejhEYjh5OGFjQUhJWDVEbUwyR2JuWWJJdWJFYy1nY3U2bVpzbC1OWg?oc=5",
-     "data": "2026-12-10T16:00:00+00:00"
+     "titulo": "Governos intervêm e reduzem perdas nas Bolsas de Valores asiáticas",
+     "fonte": "Monitor Mercantil",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaF9XbVRiUE5xWWJzMGFtQXZWcVZuOU1yMDlNaExrWlloSmkwdFFEeGFUbndSeDVEcGJDaFJucTB0WVdmcS00NFFSSUF6Ym1RMXJpbXlHTmlFdk9IaHNOSVNqM0FKMC1tNFNMMG9kemhhYi0xc1JRcWpvakZmVDB3RnFYcVVDZDliSVFXdzg3UVBPS08tdXhfYlFWeDFKX09t?oc=5",
+     "data": "2026-11-23T08:00:00+00:00"
     },
     {
      "titulo": "Investidores globais querem aumentar aplicações na China",
      "fonte": "Poder360",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmd0X1p6dnVaekg5RFRydGo2Y2s3OGwwLUdOeW1Kei1NRVg3VWJ3RGNsallMZmZ4S2VXRlNLV3lhUmRJU1N0aVBZb2dKNm1vRmJaTmkweF94M1FiNDY1MXgzZDhDTXdqV28xcEJ4Y0pHNkR4UFdwWHkyLTBEemVSam1yN0Yzd0NLWWNFemhrXzZ1TVduVnR3aGJKQl9scmZydlE?oc=5",
      "data": "2026-11-22T08:00:00+00:00"
+    },
+    {
+     "titulo": "Bolsas chinesas flexibilizam regras para impulsionar mercado de ações",
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaS1aODdPaTV1ekNaTHUzcHBlVzc3dm5HcDFsQUNFanc0UWUwa2NlYmhxTkFUMGxoak1Wdkp1RV9fbFhwQUNmT0ZRQjVLVEx5WFpIenRTcmJZWTBYcGY5NTN5SzNINjFDdDRPdnF3cnJQeEZyeWRUZUtVd1BwSUIxTmJ0M0dNbzNBdmpBd2RfSGpkZ09NejZrR0dzTDY2TlNiTUtZWEI2ZWlEd0dTTjBFQXZ3b1l5R3ZZMEZlYzkzaw?oc=5",
+     "data": "2026-11-22T08:00:00+00:00"
+    },
+    {
+     "titulo": "DeepSeek planeja IPO em Xangai e pode passar na frente da OpenAI",
+     "fonte": "Startups",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rcU9iNENNZ3JsSWRxdWROTExUcC1LUUZVejhEYjh5OGFjQUhJWDVEbUwyR2JuWWJJdWJFYy1nY3U2bVpzbC1OWg?oc=5",
+     "data": "2026-12-10T16:00:00+00:00"
     },
     {
      "titulo": "DeepSeek planeja IPO em Xangai e mira avaliação de US$ 250 bilhões",
@@ -7215,16 +7223,16 @@
      "data": "2026-12-09T12:56:00+00:00"
     },
     {
-     "titulo": "Enfoque - Informações Financeiras - Enfoque - Informações Financeiras",
-     "fonte": "Enfoque - Informações Financeiras",
-     "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOSFQxMHdpdDhVYWxTZWZ2bGwxbWQybk9OLTVMM3dtUDczQnMyeGM5andyWE0ycjRPNk1QUXdvR0ZIeGNIMmxrZEc1Wk1JZzlTTUJIb1MxSjFVZjJrNGVUSzFmM2c4QmNQUU9odFBRME9VX1dTZjV1czdYQ2VHSGdVY2UzWUsybWdMWk9sbTg5QUN4QlE1YW8yXzhGM1E5VWthZHRzdGN5X2M0cEo4aWFjbkl3QWVlSlZJZ1A1N2s2cHFVY085bllZd1BnREFWQjFST0hqUkFMZnhNUjRob1E1UHkwLU5qNktuNDRVRF82YWYxTUpuQUMzZUVXTTNOMnhlS0RKMXY3ejZRV1pMcEc5aVNQVWI3LW83R2wwVFhDd2I1d0gwLWM1cEZoNVZBOU9MTEtwcl9zMTdrRm1jMEF0VHF3cElvVUF3eGtlRzNqVUdNdWdxSkc3NFJMQzlReFpnTlhfQ3FJTUtnQkhrQWpSTlVDOVBtdEpNbnA2SUVCek80cGUyellCdFI5cHhJUVV1TlZkN3diUU8tTFNrNUkwNHRDX3g5RFVLVUQ5Vmd1SFYzVkhjVk1SQWZleDdqcXRHdnVsRGF2TERsdUFLR3c3YzVQUW9vZHVKbkNza1VSUGs0ZjRtQmVlbjNyUGxVUlgwSUNBYkR3ODJldw?oc=5",
-     "data": "2026-12-14T19:01:42+00:00"
-    },
-    {
      "titulo": "Por que os Treasuries caem? Preço, yield e duration explicados",
      "fonte": "Nord Investimentos",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xejNuZ1podlJNQm0xa1Ytel9pQXJZeHFtSzREOTRLbDV2Ml9SZUJPblNQMjFkTGk5U1pBbFY0b01Da1R6alNYVk1xX3dSSXpHVzBrWFFHM2N5ZFFYbkVBY2lEVHZFNDNrZElTeVpaYllDOG5l0gF6QVVfeXFMTV82T3V1M3pnTm1qa0lsTzJqaEh0OVRNVjhCNmpnZ1pEX3VBNG55dDI1WnEtZjRUQUZnRUU1S3NUUG5zS2F4dE9tVzU3OWt4OEszdXlZR3NlaWtzeVpYTjZPbHVGbUFkbnZNTEpZcWxaRjY5cExOYXRYQXc?oc=5",
      "data": "2026-12-08T11:07:39+00:00"
+    },
+    {
+     "titulo": "Enfoque - Informações Financeiras - Enfoque - Informações Financeiras",
+     "fonte": "Enfoque - Informações Financeiras",
+     "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNbXhVRjB4WFN2TXBxUFhDS1UtWDlLR0pNUkc4TWpsZEwyZk53Nnhub2x1aWdTR1l1VUdPSHNMZzZVRUhmV3c0TTVYRlNwam1VcHFvX0hVdjFMRzEtRXNJYU14U1FwZE1NQXEtc0JKODRvcWx0MkNqRTltYXNlVlBmX3hjc240UXdYZkR0UGYtVUlMckt3eGxNRlNYZE42T1J4cENZLVFzQUdCYkZGS0tMRWN0WFN3UjdlLVI5VnYyUU1VY19WcENRSzQyOXQzZzZVOEdPc3VjOGZsc3hHRHhyUXRieFpvYzZ1cGpQV3o1d0dxR20zTHFxbUxSVU82Mml1QjE0cjA4OUpWX3JySzVsUUlFdVBPcnZzTFlmendaa3RwZjllVjhPNTFVLXFMeVFJdlpONndiTmQ1ZVpUTFJkZUdsWjJETUc2UUFKUy1lZDRONTlKWDVhU1pVcU9Gc3BuUGF6bmFQWlVvLWtjc3hITElleDBXSjBFdWJ4OFVNRl83eVFPMUdxODczZHJkSWRhNy0ySzFjMklFcDBaZ2g4aldMUXVpMmVxc0c4cU5fQjFvZXBQdlhZZFpWdTFZTXJkdnVab0ZILXQwc3QyaldZdTR5VjZfbFg1R3REZC1qSTFybHFwN3QtTDRDZXllZzJYdEMtaEMwUGR1VXlRd2lmeFJfVGJNbC0yd29CQkRmdnI2WVY5NXJrR3I5V1Z4WlNDZVFwdjk5MlVjQXZnb3JDeTFpRTE4S3lSTXFZVUNVTXRrWU05YmI5QXlfRXNRRTA?oc=5",
+     "data": "2026-12-14T21:12:59+00:00"
     },
     {
      "titulo": "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
@@ -7239,10 +7247,10 @@
      "data": "2026-12-10T21:52:44+00:00"
     },
     {
-     "titulo": "Juros dos Treasuries recuam antes do Fed com demanda por segurança em meio aos riscos da IA",
+     "titulo": "Taxa de Treasuries volta a superar 5% e deve seguir elevada com Fed no radar",
      "fonte": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT0JrNmU0QndHTTFsdnphOWk2ckoxeDZfaGlmcUlQNF9wT1JEcUV4NDg1Nl92dzd2R1JRS201enVpcFNOTVZyVzZUNkMxWmE2TDg5M29JbFAzU0VzZDNkU2hPMWdqSG9qMkd5bGpCUWdlZE1wRGFoRmREbTRlVUhGSm9KcnRlNXgyX0h3dkZaNkdOd0V6aktBY3JsTTRyZ0V4dVR3YmVSZ0tfMGtvNVQ0MV9WdVE2RXFTX3I5LUdFXy1hRTc5dE5mUU9GS0RjOFdYdjVfY2dBcXZ1TlJOejlpMmhR0gHwAUFVX3lxTE04bThBMGhOd0ZCcDVkU18wS1BrMmxaNWlZNWFMZVFGUy1HVEV6aFdFc0ZiMlEzbUVFVHg3VGR5NWtLV0tNamFGTmE1ZGRBbXBYMGtpbHN5RmtLRnRRcmUyS005bVlJM0dOSVJBUWN4US0tWlQzekdaWHV1cEtrOGQtZEVQbGs2ZWpvMmlpbkNQRUlHamJCM2N4RzREN1VCNjh1UE9jLXFVbHZFOW1IeW93UVJvbjJHeDY1Zi0wVzBDMHdnX2J6YjhpTjJ0QnpILWNTa0V4NGx0cHVpTlpabUwxTkloRUMyYkFqQmE2TUpybw?oc=5",
-     "data": "2026-12-09T13:07:20+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMmRscXI2UHM3ZHVtT2ZSN0pVZ0djZVpCdkpwYW43UDREblJvQ1p4Vm5rNkJoUTJRaVZxNS1xQTNGUVlyb0lNb3Y3YTFOUnhDdngtLU8zWGNieVN2U3BoTHNKWHpKRHJWMUZqWEhlV2hFM0oyMmVVbmtuUC1KMDVzY0s3TnZ5RkNzRlBUUW50QW41ckFQQ0pURDZMOWpQcEFqcEtlX1hLSE5QWTYzbldIV0d6dW1YQjRYTWN3dWRUako3YTRsNzQ3UjVOV1lHUdIB3AFBVV95cUxPSU8tQjhOTWt4RTU0QUt2UmxsZ3VyZnc3Sl9nNUg0SDByLVpuZDMtcU5fWG9YVHczY1Q0blR0SC1xeVYzUTBPNDRzX1hFbG5UclBCRnVOUUlOVWZiYW5kbFFvVHBtLTN3M2M1S1pLbWVLZnpOdzBWSWJaZDVoLXRZamdjSERXd1lJbkstNHFvd25ZMXhMTW9DVEYyc1pIVEUwRk5tSEVHVTloZ2Fnd1pUa3pNLW9PSnZSYVcyN1BLVVFGQ1ZubW5POTVjVVc5NW1ScjZTRHdfa1dCends?oc=5",
+     "data": "2026-12-02T08:00:00+00:00"
     }
    ],
    "BZ=F": [
@@ -7259,16 +7267,22 @@
      "data": "2026-12-10T20:35:00+00:00"
     },
     {
+     "titulo": "Goldman Sachs divulga previsão para o petróleo Brent em 2027 - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2tEaDNuOTI3a3NobTZnbXpTOUlMNVN0SE9nTXkzd0JWUGdtbVZEZEZpUW0zWnRtZ3NXaFg2dXZvTDBSMGo2Y2tTWXB1UzdsTDg0STEwd2ExRzdaNkRiVTQ5MkRuMk15R0t0eXUwOHA5XzVmSnQ1b1AwUlhjQmhGUTRqU2tOa0ppcG53Tm14MVRKUk5YalMyOFphZUl3Q0pBdXN1MkZTb09VMENjZ09zUlFILU1DUQ?oc=5",
+     "data": "2026-11-21T08:00:00+00:00"
+    },
+    {
      "titulo": "Petróleo Brent volta a US$ 90 com tensões geopolíticas e foco na oferta",
      "fonte": "ADVFN",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN2VOVU9XOVZod18yaEFJaS1udFZfTzNOVExUbU5NTERhVDFVdlpjbS0wSjFjUW1yNmdNX1FLWWpUQzBURkd4dm9mYy1TWUNVeDZ6ZWlpMlkzYTVqY2hTaS0zNmV5S0JUQWZHc0J3LUx3S2FEWFdHc3BtcGk4S2hGZWJzZVBXUDZXcEozZzMxZndhWDRycFlUdlFNRQ?oc=5",
      "data": "2026-12-10T11:00:38+00:00"
     },
     {
-     "titulo": "Goldman Sachs divulga previsão para o petróleo Brent em 2027 - Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2tEaDNuOTI3a3NobTZnbXpTOUlMNVN0SE9nTXkzd0JWUGdtbVZEZEZpUW0zWnRtZ3NXaFg2dXZvTDBSMGo2Y2tTWXB1UzdsTDg0STEwd2ExRzdaNkRiVTQ5MkRuMk15R0t0eXUwOHA5XzVmSnQ1b1AwUlhjQmhGUTRqU2tOa0ppcG53Tm14MVRKUk5YalMyOFphZUl3Q0pBdXN1MkZTb09VMENjZ09zUlFILU1DUQ?oc=5",
-     "data": "2026-11-21T08:00:00+00:00"
+     "titulo": "Petróleo: Brent recua 1,27% com oferta em alta",
+     "fonte": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlFlM09YWWVLX0RUc0FCS19pcVFoOTRqT2dreE53SEw3Z3YxbjFwTnZqelB4b1Z2dWxHbjZ3RlpkNndhNnYzN1FVZEdWNzNuMllUb3V4SmN2T0c5anNSM1NrTVlWdTRmT29idndta2RNejk4WXhRb3NmWHBYMUd5VldJRjhTNEQ0aDdSSjlZa0tzU0c3?oc=5",
+     "data": "2026-11-18T08:00:00+00:00"
     },
     {
      "titulo": "Previsão do preço do petróleo: Brent pode cair para a casa dos $70 apesar do conflito com o Irã?",
@@ -7277,37 +7291,37 @@
      "data": "2026-12-10T06:27:00+00:00"
     },
     {
-     "titulo": "Petróleo: por que o Brent se diferencia do preço do WTI?",
-     "fonte": "InfoMoney",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak42eURkdC11LWs1T1RWTjM1Y1l2TWlFNnF5eHZ1UVhfV21jRlhsajZReW1FOFpfenVfb0JWejZhbmUwRDdkYmxPWUtfVjBlejNHU1dURGhpUm80T0FnVDVOZFRnTFdlZVB0QVpQWjRHWmFIMkNWQlRNUkhqa2tRUkV1cUNZVE51Mm53TVU2cUgyZzFlbExwdtIBngFBVV95cUxOSzFNSTA0YWI0UjlTRVJ4QXBzUnBPUW9Bb1U2VVUwRlJvNWlxLUNnREcwU2R1VGhTN1p5czljUTRWdHRwUER2VlhPRnFucWRQWUI1TURyUGozN3RDUy1aZGVFTDFuXzBYYWhtcDVRTlNSYzFMbEdzSU41Rk5qYmE3azlaUjBMSTFSSEs2WWpWYW1aSWtmUC1TVGl5b24tQQ?oc=5",
-     "data": "2026-11-28T08:00:00+00:00"
-    },
-    {
      "titulo": "Petróleo fecha em alta, com traders monitorando fluxo no Estreito de Ormuz",
      "fonte": "UOL Economia",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZ204eHM4cDVrOVlLNDZJcjdLcEFxU1poSkNwejNHYkpEQnQwVFZubDVWWThaQzZUQWh3TzI5WHowVk82NEFrZWF6Qm5Xa0JUYWVJU21keDhWNzh5MVF0Uk9iM1JKVXRCN0FIUmJmZFp3ZlAxNGdyb0d3QzZvM0JOQlo4TE8zWk1rRjZ3MGV3NkJxTlQ1MW05MVB0ZDBRMzhDMTRUQ1drenJTY0FPalNkZFd4OUg0d01vQ1ZmcEFVMWhZWUlJdHVzcTR3UWFqWGtJN1JSdjBoT0pSdnpINEtndXdPa0JjOTFoWXVSOG8ycXZIUQ?oc=5",
      "data": "2026-11-20T08:00:00+00:00"
     },
     {
+     "titulo": "Petróleo: por que o Brent se diferencia do preço do WTI?",
+     "fonte": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak42eURkdC11LWs1T1RWTjM1Y1l2TWlFNnF5eHZ1UVhfV21jRlhsajZReW1FOFpfenVfb0JWejZhbmUwRDdkYmxPWUtfVjBlejNHU1dURGhpUm80T0FnVDVOZFRnTFdlZVB0QVpQWjRHWmFIMkNWQlRNUkhqa2tRUkV1cUNZVE51Mm53TVU2cUgyZzFlbExwdtIBngFBVV95cUxOSzFNSTA0YWI0UjlTRVJ4QXBzUnBPUW9Bb1U2VVUwRlJvNWlxLUNnREcwU2R1VGhTN1p5czljUTRWdHRwUER2VlhPRnFucWRQWUI1TURyUGozN3RDUy1aZGVFTDFuXzBYYWhtcDVRTlNSYzFMbEdzSU41Rk5qYmE3azlaUjBMSTFSSEs2WWpWYW1aSWtmUC1TVGl5b24tQQ?oc=5",
+     "data": "2026-11-28T08:00:00+00:00"
+    },
+    {
+     "titulo": "Petróleo fecha em queda de 3% com aumento da oferta no Oriente Médio e demanda mais fraca",
+     "fonte": "agência eixos",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMklpWXV0U3V3M3NFS2FzN1E5dW5fTTlud043QmFzSV9SYVE0c1NmMlo0R245NDZPcnlaTkd3bERjU2JTbVYtVkdsXzQ3OGtTY0kwc2prTFJhT3FQMUdPYnFQbmtRR2Zrc0ZFWksyMEFBREQyNE5nX2hSVWlJMGlPeW1JVDBNNEs1ZEh4cURPbDFBRWhsdkRYZGkzaHVJajdtUUxNbDBlLW9QblFJOFhJdkN1c3JmdFN6MDlfQnN1QUpoZw?oc=5",
+     "data": "2026-11-16T08:00:00+00:00"
+    },
+    {
      "titulo": "Petróleo fecha em alta com aumento de riscos no estreito de Ormuz",
      "fonte": "Poder360",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFdpOWRSQXQ3S1J3alUzUFVGeHJQOVBXbzlKVTgzOEh4RU1COHhWdjA0Y3JhNkpJbnFEX2I1MFNyZEhFYktPOXp2ZldhM01BSW95QVBwektPbEpoUk5CelFVbjVIcktZcnJpVDZla2NBTWg4OFE4RXliejZfd2I2bk5kc2NGVS1nekJsNUJGYkRiV0k4aHZGN0NXZThkanZfQlBIWGxrdW5KbnU1?oc=5",
      "data": "2026-11-24T08:00:00+00:00"
-    },
-    {
-     "titulo": "Petróleo brent cai 6% e atinge menor valor desde agosto",
-     "fonte": "Tribuna do Paraná",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTVTN1pWSTJ3NlNyaXpTejZoaFhRdUttQ3J2MU1UZ216TmJvdU94cWdWLVhiQkFjMmozTFZUTHhCTG0zNTFFLUJyZ2FpRVdtckI2VE1TaFNiOVc3ckp2VU1YbWtCVzB4NDFaT0NiMlZsOU9TOUN1eDg4V1JzT05qaHJzU1VJUVJxT3AzYkVEZW1aanlHRFhodzdpTUhvaFk1SkJua9IBqgFBVV95cUxQYU8wczYtUXc1Z21LLTdrWFBnNXlvZ19hYl85anNnRXRaWkVCS21QQ2tKeEJjREtRbmJYeklQaXBmQ1Vid2k4TE5YeU1KN1hWUXlzUFkzaUZPVW5YaDJyaFFGcm4zaTJtTnV1OERqVkFPSEgyQWpYSDN5ZVZPYTFNN29tbE5mT3JkMjlBaDRLXzV1d3J0Z3JuTE12VEpGakhQMXVYLXE2YzlOQQ?oc=5",
-     "data": "2026-12-11T21:07:00+00:00"
-    },
-    {
-     "titulo": "Petróleo: Brent recua 1,27% com oferta em alta",
-     "fonte": "ativovirtual.com.br",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSlFlM09YWWVLX0RUc0FCS19pcVFoOTRqT2dreE53SEw3Z3YxbjFwTnZqelB4b1Z2dWxHbjZ3RlpkNndhNnYzN1FVZEdWNzNuMllUb3V4SmN2T0c5anNSM1NrTVlWdTRmT29idndta2RNejk4WXhRb3NmWHBYMUd5VldJRjhTNEQ0aDdSSjlZa0tzU0c3?oc=5",
-     "data": "2026-11-18T08:00:00+00:00"
     }
    ],
    "CL=F": [
+    {
+     "titulo": "Petróleo Brent sobe e WTI cai com tensões geopolíticas e perspectivas de oferta",
+     "fonte": "Money Times",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOazgxNGJmYndTMWI3dE5UTG1zekZQb3I5eWJYMnpyRk1LSE8yZFJzQlhLUkNjYmxXOXpUNEhGSG81NGFzOS1rektkTjBkak5OUXpXbVZZQW0tUzc4Vk5hY0ZSSENRd1FiNVNEQVdMLVg0eERtN3I5QkdaMHRQbDVqRk5qT19td0RjYzRsTzZpYmg1Q29Zc2luT0JSY29WOF9OYTR2R3hUOHNTZGZtTEJ0VU51Z3U5blJaS0E?oc=5",
+     "data": "2026-12-10T20:35:00+00:00"
+    },
     {
      "titulo": "Petróleo WTI cai 5,14% e tem o menor preço desde agosto após eleição de Eisenkot em Israel",
      "fonte": "Gazeta do Povo",
@@ -7333,12 +7347,6 @@
      "data": "2026-12-14T16:07:00+00:00"
     },
     {
-     "titulo": "Petróleo fecha em alta com tensão no Oriente Médio. Brent e WTI recuperam parte das perdas",
-     "fonte": "ADVFN",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFFuMVp0dmMwZVNPZGF3Y0E0QXRjc1FCXzRtaUNCV0o5SU1DR0loX1RUV01OTDJTb2ViaG5tcUdjZWFTY00yRDJEM3NkY1pndXcxV2FsNzZMODM3RVdvQmx1RklqZE9URUgzUW1xNDNROFM3N3NxR1BZOHN6R0x3a29ObDM2eS1EQUQ4cUxUcHVSNGxxMTQ2MkVhVzl2dlg1RHBTMmVwR2VOWmRlT3JCUWRkay1iUmdWRm9zcWlmcVV5ZEk?oc=5",
-     "data": "2026-12-14T20:20:00+00:00"
-    },
-    {
      "titulo": "Petróleo fecha em queda de 3% com aumento da oferta no Oriente Médio e demanda mais fraca",
      "fonte": "agência eixos",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMklpWXV0U3V3M3NFS2FzN1E5dW5fTTlud043QmFzSV9SYVE0c1NmMlo0R245NDZPcnlaTkd3bERjU2JTbVYtVkdsXzQ3OGtTY0kwc2prTFJhT3FQMUdPYnFQbmtRR2Zrc0ZFWksyMEFBREQyNE5nX2hSVWlJMGlPeW1JVDBNNEs1ZEh4cURPbDFBRWhsdkRYZGkzaHVJajdtUUxNbDBlLW9QblFJOFhJdkN1c3JmdFN6MDlfQnN1QUpoZw?oc=5",
@@ -7351,10 +7359,10 @@
      "data": "2026-11-24T08:00:00+00:00"
     },
     {
-     "titulo": "Petróleo fecha em queda de mais de 3% com aumento da oferta no Oriente Médio",
-     "fonte": "Money Times",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWE5sYXBnRXc2YmdudHZ6MW5HVm5jUUVlT3ZCUjJqX25HSld1TWd3UEIwUU9OaXJDbndZNU1FZUtKcUJzQWM4UkdHb1pBZjEzQ3FGSU9kXzJCU2pqbmFodEM1NzFCWHNoV1loYTVXQXd2UzdzdFo0djdPVFhLUkdjeFJDaDdkaVQ4SXRzazByZER3Z1AyMEEzODZBV1RYWUtYaUJOeWNfNnloNmVPR3prMQ?oc=5",
-     "data": "2026-11-16T08:00:00+00:00"
+     "titulo": "Petróleo fecha em alta com tensão no Oriente Médio. Brent e WTI recuperam parte das perdas",
+     "fonte": "ADVFN",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUEp5VlF6bEJtWmJpM3VnWnlxRlVzVkNPc0l2dllIYVBrTzNhWkRpYy1yY3JLak9seV9oZms0eU4yNGRMcU12S1FlVEgzVVVfVkJJcUJ5RDBleHMzS3J4cHZ0eXMzNWxYdUdWSDk4cVBtbnVVQ3Z4WlVYMmFDMVV5UjBiQ2JpOTFIVGpWQVFvTzdsaEd2RG9Qckh5VGpIb2hFaFFVRkJ5di1MQ0l4bXByWjdaMHFMUVZhWnRNNzVkWUxMYUJw?oc=5",
+     "data": "2026-12-14T20:20:00+00:00"
     },
     {
      "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
@@ -7385,8 +7393,8 @@
     {
      "titulo": "Ouro hoje: siga ao vivo o valor da cotação",
      "fonte": "GZH",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUHdocWlDMy15YTh2bDc2dkVNSUd1MHRnaEM2Sk1yRy1pcmlhVFlhcXdTNlpZYUtRRnlzaERqaGFKOUQ3ZjdPcnNLTzQtQV9ZN0E1UjJRcm0wenBQQ0owYUt3NjIxY2t5UEtVX3pqbDdBNmFpWUl4eHliSVlJQjhLS2REbW5GbENkRHJ2MjlOZUFEQzR1UExHTGNFMFAxLXI1WFllSVVuSmpSRUJQVElCYmVaTzdoYVVpQTF2RkpPODdMSGJr?oc=5",
-     "data": "2026-12-12T09:43:13+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYW1hb1plSTVpeGJCeG9KOGNlenNjdTNYVEo5N1FDQlYwbkVxSFJab3NRc2cxaVluMkNOTnVQcFFlZldaLXNoYnk1OHRhTV9lQTBvOTFrLWFkT1hMZ2MyRU5lSVVpVGV1NnBRRjlsN2t3QlFQTnlPeEpPekh6MU83LV8yZmswTmRUdVFJc0c2X25TdU9CaUlSQUx5aFpuMmhjSDNLZWx0S0x2a21RMF9neFNIUTZ3WnJwZElyZFE5T2h5bHB5?oc=5",
+     "data": "2026-12-15T09:11:15+00:00"
     },
     {
      "titulo": "Ouro fecha em queda com perspectiva de alta nos juros pelo Fed",
@@ -7451,22 +7459,16 @@
      "data": "2026-11-23T08:00:00+00:00"
     },
     {
-     "titulo": "Fim do ‘ciclo de ouro’ do minério de ferro afeta mineradoras com menor competitividade no Brasil",
-     "fonte": "Estadão",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXRnZk94cDZiVVJxa0s1bGFhdlVsa2xtdTg4dUdzaDEzX1dScEN6TFJGWS01d01UQk5TQ3ZkTXlrMnhzZHRIeVJlaDFoX1VvaUtQVTVFTUxIdzZzLUdTcENJOU95bmYxaXExS2JVQjdTWFdsV3NMZDc1Qm5OMkdJZWVFTmlZOGhBbDgxSlNuTm4yUXJHOWRQNlJ0TTRrZy03RzJENTFLRWFLQkNaU2JZdktzUFc3SE02VV9mMGg3aWtLMGJwYjlmN29scFdDWGhsVmN3M19JZ9IB3AFBVV95cUxOdTlQbDhFcENKZ0JjWGc0Rmg4VUFlcXBNOGk2dU9Tc29aMVlPTkR4UzNIb1k2ZG9wNWdVQUVpcmtKOHJ0VnRXUlZtZzE4dnhwd3pGSnR2VlFVQi15WlBkd25rbERTUmE4aTBOWTl0aVdPc0FOV0tkZ2tsOGhnbHJRNWJJOXlkbDJ4dFI1emxtb3hiZXhsRjNYd1ZYbHBQdGpyNmNhTlkxSjdHZ1lBcERFWlFrTE1RZTJIVTAybWRIX0ZTeFluZWdGSGYwbWdfVENyUlpIenFyRmZ1djhy?oc=5",
-     "data": "2026-11-15T08:00:00+00:00"
+     "titulo": "Estoques de concentrado de ferro brasileiro triplicam em portos chineses",
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3pLY2MzTEl1M0xXRmpObVVLZTBfdkJTbTZsSG5wZFZZUEJNMUJjenQza2VqWVZWUkxSUjl0dVg4MDFhT21YdHROUjJISWFWQmlkaXpFNEpkN191c1VSSEFia3hXWEtDdnNTYnp2Nzc5S1FQTENxWVZWWE51aXprek5TUTZlcHBZUEstWHFfc1dfZGhoMktMUFV0MlFRMGtUVjZoQWFnazc1azZL?oc=5",
+     "data": "2026-11-25T08:00:00+00:00"
     },
     {
      "titulo": "Operação prende suspeitos de extração ilegal de minério de ferro em MG",
      "fonte": "Agência Brasil",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEp2dmF1Z202S3cwLTZoZ0xHOFZ4algzei1kRUN6LW1tZW5VZ0xmWDU3SDJBZlF0QTZMVVk2d3pkLTcxTW9QaVNTcWo2NGZpVlliZ3JsQkFTQkJId2NzNk5pSlhNaUhyS3JRMVVCVXFiNHlTaXRveGVIQnBtMXZSbm11dy1UcFN1R0t5RzR2eEZiYTE1TjRzU1ZaRW1fWTlLallmNWNkdkY2eWZtRzdWWW9RbHAwZnQzR3BlMTJoaGRUOTJzOXAtcU1QUmI2Nm9MZ0FIWlFMTE9KTVRSZ2c?oc=5",
      "data": "2026-11-25T08:00:00+00:00"
-    },
-    {
-     "titulo": "Frete do minério de ferro brasileiro para a China sobe 43% em um ano",
-     "fonte": "CNN Brasil",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOTFLYmNLT0RKajdPUWtfaVpwU21mb1M4SDNmRUtkcEJUZUZFTFI1UFZmempzNkI4NlUycEhkTGppRE1MeVQ0LVBCTFZSV09FSXlMZ0hhWE1BYlFjYm53djV1Y3FITVNmS2tLb1F6S3dOY2xRbFY0UWlaVGdJTkMxSlRsZ2dnTVUwTF80aTltQVlXT1hfb01hUVBDQTJyYVE1TGRpQl9R?oc=5",
-     "data": "2026-11-27T08:00:00+00:00"
     },
     {
      "titulo": "Minério de ferro sobe na sessão, mas caminha para 3ª queda mensal",
@@ -7479,6 +7481,12 @@
      "fonte": "Valor Econômico",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNUtrdEUzcHRuLWlwQ1JzYVlEVnFDN2dwV0M5dHpxZVV6VEtmOXQwWHd4eHBNei1rdlZ6dEZScVQzSkdNcmV3LU8zTlhvdnVEZEtlWlpEQ3ZnRklDNjdTQW1jZFdELWU4T25QcHQ5VGZTeVZURzZ2ZngwSDhubUlyT18teUtPRERETVJJZnRkaFB1bEVLTUxWWjZBMzdiRFoyOVlYakIzNDFSd0pBRDg3UU1YTnpnQnItQXBvd2RVRXZockhxZTJHU1dFMWFGaDVHc3Y0SDhSY3YySjVWVXYyUmZhckRoRzZMRmxyQnBmcUHSAf8BQVVfeXFMUFF0eDRRV0JCckdNWTVKMmFscEtBdGYwX2tnNVdFRzF6UlFFeGljVEdIWTRDckctZHc3RC1PN0lUNU1NdnJobC1CWFU1OExja24td2NkaTFuMFJVVnNzb2dEcnJ6VXcyUmVmQ3ExcklwTEZWcHUtOTN1Nl9KRXhBc0l6OGhiVG1iM2FJUFVRdFFwdVdwSk13WXBRUDllWlJESDlwaXN3VktoUVRSZ0xSNFdyV1lZaEpiVkFnSVctVmNVTDhjcm1KQzBMRnkyOHRaVGJ6bjJLVVA3Y3ZTdDZuVXFxdDlIS2JXN3BhMjhyOEpLYnhqVVFwb1BzUTEweU1R?oc=5",
      "data": "2026-11-17T08:00:00+00:00"
+    },
+    {
+     "titulo": "Frete do minério de ferro brasileiro para a China sobe 43% em um ano",
+     "fonte": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOTFLYmNLT0RKajdPUWtfaVpwU21mb1M4SDNmRUtkcEJUZUZFTFI1UFZmempzNkI4NlUycEhkTGppRE1MeVQ0LVBCTFZSV09FSXlMZ0hhWE1BYlFjYm53djV1Y3FITVNmS2tLb1F6S3dOY2xRbFY0UWlaVGdJTkMxSlRsZ2dnTVUwTF80aTltQVlXT1hfb01hUVBDQTJyYVE1TGRpQl9R?oc=5",
+     "data": "2026-11-27T08:00:00+00:00"
     },
     {
      "titulo": "Preço do minério de ferro sobe com melhora do apetite a risco",
@@ -7507,16 +7515,16 @@
      "data": "2026-12-01T08:00:00+00:00"
     },
     {
-     "titulo": "Preço da soja cai em grande parte do Brasil, apesar da alta em Chicago",
-     "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTmhrRmNNeElWYlVSZGdydFc4dWlUWUtnaHhtU3JBOXYxUjROZ3JiT0NILTY1UEp6enZhWVJHNUptUkVnSGhRRGZGMzlzbW95Y1ZMUklJLVpiNWlzZXNjb25Uak9rOGdPWVlBc3Q4MnFaZFpfREpScmRyUGhtUDhEbjBfbU1ORDBxYnY2TGdLNEptQmU3LWxzTVJZdldQVWNucUUxN1JWbnhYaG5rcGxxdnhqTWJyVnc4U2tYWFYtcnBfOEhnZ0g5WNIB1wFBVV95cUxNcU5SMENSbFptTGNQYjFOcTdLRExZMzZUWVdvazB6aVhJZlNaemJ1RzFXaDNjNE5PVkZ6cmp0MlE5SEYzVEpkc05NaWt5UjNxelRuMXV2SzhsVS1naC16UngyMi0tVDI1RUpWN0kteUVrN3FfQ3BHNGkxOFU4eFhCcUJHVDc5Y3pOUFVZY09FOHBad2xIYlFmYTdRSDhtMlBQWFB3Rk44R2dVSzgzcUZINUZqVVE4cF9LUWhoRF93aEZLRUR4WEdseFZkWlc0MkZTVEJnY0stMA?oc=5",
-     "data": "2026-11-26T08:00:00+00:00"
-    },
-    {
      "titulo": "Soja: Março e abril podem ter os piores preços de 2027, com pressão de até R$ 10 por saca, alerta Brandalizze",
      "fonte": "Notícias Agrícolas",
      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ0tlY2tZUkJDVU5BeXRLc0hHR1hzay0tU0hyeXhvT0hGY0lsYU1xY0twcmJibEM3cXB2VEZLcXI1NldvWU4tT2VvYmhHSFpnVVJ6RG4tbE44VjE1cGF5QTJ6NVppd3c0eV93ZVUyUzFoMTRfY2xsNnEtNkEwZzVTUkozZFUzeW9XTDdmU0tsMFVuaEdTMWtLTDZidFYyQmhJWXpSNExyODE4dUI2dmFrcWFsZHIxTFNzTmR3NVo5Tmdrc0tpZ0VsZjBWekg2b1pUNEEyVE5VeTk2XzZVMFpDSDI1Qy1QXzVGQk9iVVhXWDRxeXFFVHc4UUttdznSAYICQVVfeXFMTU5YUmRhOGtnM2p6OGRENEE4NEluaHdlYzMxdG40Y1JSU2ticzFseTl4cGFfZVE1LVI1eDRkSjZKYTYzSVJKbS14SXpFOXlkd1R4RlF0OGtJdGg4ZXVUQ2RaNGhLLXFfNTF0bVJRUGNmalcxT1BNVnk1dDIwLXRLZDRlUzR6ZWRkNUtqYUQ0QXc3cXNPXzYtajhPNUFsLTVtM0hyMDJaczA1anRibWVWaUpzMnpfSzM5RUh6ZUZPTzZpM1dZNkdYbkszQndUc0xUa2h6R0M0c0ktdnpjXy1RcnlOcExMZXpyNTBKQ0xpeHRFUVktdV9LclFlWlp2Y21NWEpn?oc=5",
      "data": "2026-12-09T09:53:20+00:00"
+    },
+    {
+     "titulo": "Preço da soja opera em baixa na bolsa de Chicago",
+     "fonte": "Globo Rural",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlpBeWVGR0xWc29JVlBYTWN1TGFEeFIyeDZqYnpFWEZyazU2WUZrZG5RNEItSW4tdHNmMmJjaGp3Ykw1QmdvaDI4WWJRRkZ4eElpam1vMk5jWXRhdmRaVHpVYzR6NkYwMjM0N3c3YkxpN1NaODlycXpUOXljSHVOZ3lUTzZySmFFZGZDY1ZHWFRaX0o1Q25nNzVOYlN5UzlpdmhrSXdDTEgzbHdn0gG7AUFVX3lxTFBGOU5SZHlpYm1VSmlyMHQzZTc2VFlhTkZkWEMyTHF4MU5GRE15akpJb1VDMXF1NXI0RWpaRXI4RlB6a01jYjczX0Q2ZjVkSDlnUFJkd2RHQmlLMDEzRWVfVldOa0dvRGthZUVBelJPU1hQX0FfV3R5bVhFZm14YW10Z3psY3lqb1NiOE5vU3NQN2FjMnBLckY4ZU1IRXpabW5jSFpuS3pFUlcwRGRPeURYaUszd0I3TVdHeEU?oc=5",
+     "data": "2026-12-03T08:00:00+00:00"
     },
     {
      "titulo": "Soja chega a R$ 170 por saca em Paranaguá e vendas da safra nova ganham ritmo em novembro",
@@ -7537,10 +7545,10 @@
      "data": "2026-11-24T08:00:00+00:00"
     },
     {
-     "titulo": "Preço da soja opera em baixa na bolsa de Chicago",
+     "titulo": "Preço da soja cai em Paranaguá mesmo com alta do dólar",
      "fonte": "Globo Rural",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNlpBeWVGR0xWc29JVlBYTWN1TGFEeFIyeDZqYnpFWEZyazU2WUZrZG5RNEItSW4tdHNmMmJjaGp3Ykw1QmdvaDI4WWJRRkZ4eElpam1vMk5jWXRhdmRaVHpVYzR6NkYwMjM0N3c3YkxpN1NaODlycXpUOXljSHVOZ3lUTzZySmFFZGZDY1ZHWFRaX0o1Q25nNzVOYlN5UzlpdmhrSXdDTEgzbHdn0gG7AUFVX3lxTFBGOU5SZHlpYm1VSmlyMHQzZTc2VFlhTkZkWEMyTHF4MU5GRE15akpJb1VDMXF1NXI0RWpaRXI4RlB6a01jYjczX0Q2ZjVkSDlnUFJkd2RHQmlLMDEzRWVfVldOa0dvRGthZUVBelJPU1hQX0FfV3R5bVhFZm14YW10Z3psY3lqb1NiOE5vU3NQN2FjMnBLckY4ZU1IRXpabW5jSFpuS3pFUlcwRGRPeURYaUszd0I3TVdHeEU?oc=5",
-     "data": "2026-12-03T08:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmtqUUFEXzZHRVl0Um90YnlGNlJxYW9jSjVUbE9JZFhlRXREZ1U5aVBkbDg4S0NpbWgybHhuczNmQTByOXdISENuYUY4VHBOeS1pS3pMTmFTbW13a3pZYnpVMjA4WkdRZkRmdUZ0UlBVcHFhWEpyX0FXb19kQ0dKX1VfMFNlVmRZVW5VUHc4ZHVmekJGMXJqa2hjS1FWaFFXeDQzcnFtLXY2Q2xrd0hWejF2QXrSAcMBQVVfeXFMT1RpUzJ5dk1EUE1DQU04c2VyUm9ZRE9EaDNYc3BzUUVWcFdoSFJfU3FzZGxneUZZUWl4bnRmWWlRSXRBOVcyWDlGdHlGMTBzUDBfVUIyMW91NFV4bmlVUXRQbnUwOVU0ZmV6RUhHNkR4X1JFbXpVRVowTWNaSG5xQklGaXpzSXpaN2VVcHhhb3JDdWZvM01hb2F0eFU0M2FDR09YalhJUWNwSHQ4MGJic0NIdTZ6NlpwSDFic3VEb0dvS3pz?oc=5",
+     "data": "2026-12-04T09:14:00+00:00"
     },
     {
      "titulo": "Preço da soja recupera patamar perdido no início de 2023",
@@ -7581,16 +7589,28 @@
      "data": "2026-12-09T14:48:02+00:00"
     },
     {
+     "titulo": "Dólar em alta favorece preços do caffé arábica",
+     "fonte": "Agrolink",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVJxbmJtQUtXVmhXUkJydjlBYTNXSEloRWk5ZGNIN2l2YlRHd1V5d3NKWEc3dTF4SmZiUjB3UmdRSE5oeDFFVGtXSGJkcVo3b2R1bDF6S24zS0x0a2tKRmxEOW43SDZtLVFUdUk5Mkdzc0VQYkk1eGJXdEdWdmVoMWdaeVFWUVd1YVJCV0NzdkM3TDk2WFZOczZKUzJRNFZWdGVveFpoYmhMdGNJRlkyMS1PYWl1clNwcXViWEVYbGNydG8?oc=5",
+     "data": "2026-11-25T08:00:00+00:00"
+    },
+    {
      "titulo": "Boletim Carvalhaes: Dólar em alta e rolagem de contratos pressionam preço do café",
      "fonte": "CaféPoint",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON3UwN3k5M2dEZ2lQMDdmUHlBSTNGakJSU3NOU25lQ3ZWQTdSem05TlQ1Tno5Y0ZZSGVZWGtkVmZXeXhoV2kwUzBEM0t4LWpVWlU5UE9KQTNVMEQ4c3Baa055M2tmN09yX3RQWHRzZmdPRU5JMU9WUUdrVjdJSGU5TDhETHFMWTEybXkyRXRTX3pWODBieHJoZDdkN0ZqRzU2ZjRVLTk4al9uZXFWdDVhSjRDOVhsY3VwT1R6cGFmOFZKaEMtMW9DZnhNQXh6NG1WYXFBQkF4d201cnM?oc=5",
      "data": "2026-11-24T08:00:00+00:00"
     },
     {
-     "titulo": "Dólar em alta favorece preços do caffé arábica",
-     "fonte": "Agrolink",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVJxbmJtQUtXVmhXUkJydjlBYTNXSEloRWk5ZGNIN2l2YlRHd1V5d3NKWEc3dTF4SmZiUjB3UmdRSE5oeDFFVGtXSGJkcVo3b2R1bDF6S24zS0x0a2tKRmxEOW43SDZtLVFUdUk5Mkdzc0VQYkk1eGJXdEdWdmVoMWdaeVFWUVd1YVJCV0NzdkM3TDk2WFZOczZKUzJRNFZWdGVveFpoYmhMdGNJRlkyMS1PYWl1clNwcXViWEVYbGNydG8?oc=5",
-     "data": "2026-11-25T08:00:00+00:00"
+     "titulo": "Café arábica sobe 1,55% e saca chega a R$ 1.709,06 em São Paulo",
+     "fonte": "Brasil 61",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkdfb1R4cUJ4UWF6MDhuNGxjR0lLeVQ2U3hOQWU3MnZzcHVKZmYxc2pJdmpHd2o3UktxNDhxNk1mVk1RUHVBTXBpVUNodEY4NTlOdEp1MTRUS0dOa2ZTNVBWSllDUTg4cjYyLTFlZWdNRGkzcG81emdiekRjdGVWM2xDRkttRmUyeHp2MTJYa3VwR1JPbDJDczB0d9IBoAFBVV95cUxNWE9yYUEzQWdhMkhZNUYxVVNzS2lDY1dHRDNmaXJFcDg3MDVvTTJiZjM5Wi1JUWE3a0ZPSGtDZ3pfRm1PRHBpdE0tbHVDUFdFUXFCWEpQWWtMdWFfdW9kRFNjLWZhUC1vQUxiUnZkdHpISmZOTG5JYnZ4QjcyZV83LUJiN2JQc2dOT1MwZHFiVWVXMWIycE5waFRqd3U1M25w?oc=5",
+     "data": "2026-11-23T08:00:00+00:00"
+    },
+    {
+     "titulo": "Como as mudanças climáticas podem fazer com que sua xícara de café tenha um gosto pior",
+     "fonte": "Exame",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUZoODl5ejhCN2FtWWpVNzBXVEUzWVJ4SVdXdjNYaXM0aXNGV0I0bjlFQ3FabXg1M3ktYlVKMzk0UGdNcFY4NThKVVpwajdRRC1UcGl6SEFUaVR5NElYTm40Nlp2U1VJVDJOQ1NEV0dYZEJSZzBERnVrdWpOR0V2THNOekhvUlNXZm54NzVtNGJVWktTZlRvejlhRFZGdkwyUjZNV2tBMXY4Qm5rNC1hNURwOA?oc=5",
+     "data": "2026-12-02T14:13:41+00:00"
     },
     {
      "titulo": "Produtor de café vê safra e renda menores em 2027",
@@ -7599,22 +7619,10 @@
      "data": "2026-11-25T08:00:00+00:00"
     },
     {
-     "titulo": "Preço do açúcar sobe a R$ 135,46 e café e milho recuam",
-     "fonte": "Brasil 61",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanhucGNmY2c0cTBsVGh4dmpzdHRTNXRIRzNSaGlaWkpDcDdMWks3djlveGx5Mk5xRVRySVRzRW1pb0FMTUsySmxyTmtaTEl6V0ZLUVk3eVZoSWxBZXV6UWJVRHVwQUlFTG5nUFV4eTQxNmlIV2hLVzR0aDcxWTc5UWZ3T3JNejZRVnQ5QlVXbUpjZXlTOXfSAZYBQVVfeXFMTWp4bnBjZmNnNHEwbFRoeHZqc3R0UzV0SEczUmhpWlpKQ3A3TFpLN3Y5b3hseTJOcUVUcklUc0VtaW9BTE1LMkpsck5rWkxJeldGS1FZN3lWaElsQWV1elFiVUR1cEFJRUxuZ1BVeHk0MTZpSFdoS1c0dGg3MVk3OVFmd09yTXo2UVZ0OUJVV21KY2V5Uzl3?oc=5",
-     "data": "2026-12-12T00:05:00+00:00"
-    },
-    {
      "titulo": "Café amazônico é arrematado em leilão por valor recorde de US$ 700 por quilo",
      "fonte": "Globo Rural",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVkEzWU5hSHJPVHZmRlFPMHFfT1Nmb0p3S09GN2Z4UHNmNmw1RVBtMWNPU0c0MXA5czZtQk85STNUSElDRkV1dkdCUUVfR2ppRS15OFA4c0loeU5EU3FGOFhWZEpEUjR2bWR2Z2xiai1USFBuWk5tRzhvRms3NDBWYTlLTC11VTV5aFRnclpxV0VKTy15TGt4S25hQVE2czRNNlRwVXpBZVY4VEdYT2ZMR3ZyU3k3WWJCT1JPSGpiU0V0ZkEzYWpmNHRVbVNFU09ZR1ZzYzJHWHNMVjTSAeoBQVVfeXFMUGtVZVBNaGV1dS1UNkFVQ18xX1VZTkxDSHJIbEtEbWJyQ05nS01JZFNKSzZRd3NkX3dVMEtkZmZVeEdFc3RrYjE5MUcyOTZBRnhqSUM3UW9YWV8yVmQyRW4ySElHaEVUa0FLNkxPbUN4Q2ZBYlM1V3VLZ1RXWlFfcjhYR1lCa2d1cUUzUm95LXNqSU05S1p1eDE0VEFRbXBiemQ1NFhWb2xYbWg4bHVjWWNtLTFLdnc2WXdjUDRUVWtoQldPQkJHTmRYRkNnSmw2U1I2NHgxdWpxb0hLNXZfcGV3MDNkV21NcG1B?oc=5",
      "data": "2026-12-01T08:00:00+00:00"
-    },
-    {
-     "titulo": "Café dispara em NY e Londres, mas tombo do dólar frente ao real pressiona preços no Brasil",
-     "fonte": "Notícias Agrícolas",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR0tVZFFSRmlmMUJQcG5HVEhDN3Bma29wSmFRUnFvZllLeWdxQ0FzNmtybi10SkFQRHF6YXJZVGQwNTdlYXVfYmJjZUYxbWRuc1ZiM0k2RXlWSkxQVENnY1pLMTV4SVJDcmsyVHdWTDFhZlh5eW1rQV9vcnZ5S18zTzRpSjdBblI3NVh6RTd5OXNQN25aMlZfX3M4c0dQU3pkemxrZVAwaEd0T0F1TVFmd0twVTMtZlpPc2ZxZ1RBZi1kSVJmYTJGUFpaNWc3SndOUkZtU2wzbGZoUlRrcVl6N1ZCbThOcUnSAewBQVVfeXFMTU95LTdNT25YMHYtUFlQRDJhUm5oUzE4STJCQ3lWZjc4djJhTlZUS3RIWDV6bXR3YXFKdFl3LVRkM3pvNDJEcHMtTUpYQVVlcWQ0VkN1aVlBUGtJdnRfS2x0cl9Lbm53ZFN2SThKZENIX2VzTXhVa2hoNkFGbjQ5OEY4S2NjOU1LTFBvUzBhckcyTEJjUURKak5FSHk4akFvZ0ozRTYxYUxKSHlhMmN0VE10YXJXeWRySS1QUjd0bWJ6SDhkMHVqWXJUSVhFNUpNT09QSnNBR1dqejRBNUZHNXJWLUhTMVc0R2hZZjI?oc=5",
-     "data": "2026-11-27T08:00:00+00:00"
     }
    ],
    "BTC-USD": [
@@ -7681,16 +7689,16 @@
    ],
    "ETH-USD": [
     {
-     "titulo": "O pior novembro do Ethereum desde 2018 significa que é hora de comprar?",
-     "fonte": "Exame",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmdLX0dTcWtIOUlQNC1uUmh6UVZlWEZFdnpvcVUtN3d5WmdNdnBZa2s4THE5VXp4bnNmeXFuYVFkaEVBbEtGZXQ2VXp1Z3NSY1FvS0RmaXlYdTg5UFMzR0EyVDdlVUttQm5WdXhjTHVIT2traVJZQjFvdzVKOHVlRUZWRHd1Q0tuajc2UkFScHM4Zi1lRG14dDVaUERDV2JzYmRVdFBuQXA?oc=5",
-     "data": "2026-12-01T17:29:29+00:00"
-    },
-    {
      "titulo": "Fundação Ethereum declara “modo de guerra” para acelerar a segurança quântica",
      "fonte": "Cointelegraph Brasil",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcjFHM1o5MktVeHIxMzY3OHY2ekd3MklGZmhvdXJvd1poc1hxZm5JclVjR2ZHdzczQnNkNGlxRzlIOUlRUHhhY0E0TVRCenhVSDlHQVhTWEhBT2hPUXdvMkZyM3dqLVFLX201SkxFM1RhaC1GU0lrRmoxNFNoOTRkcmtvWUNQR0R6SnVuTQ?oc=5",
      "data": "2026-12-09T09:56:07+00:00"
+    },
+    {
+     "titulo": "O pior novembro do Ethereum desde 2018 significa que é hora de comprar?",
+     "fonte": "Exame",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMmdLX0dTcWtIOUlQNC1uUmh6UVZlWEZFdnpvcVUtN3d5WmdNdnBZa2s4THE5VXp4bnNmeXFuYVFkaEVBbEtGZXQ2VXp1Z3NSY1FvS0RmaXlYdTg5UFMzR0EyVDdlVUttQm5WdXhjTHVIT2traVJZQjFvdzVKOHVlRUZWRHd1Q0tuajc2UkFScHM4Zi1lRG14dDVaUERDV2JzYmRVdFBuQXA?oc=5",
+     "data": "2026-12-01T08:00:00+00:00"
     },
     {
      "titulo": "Ethereum cai para US$ 1.457 entre fila no staking e teste de resistência",
@@ -7699,10 +7707,10 @@
      "data": "2026-12-11T12:30:00+00:00"
     },
     {
-     "titulo": "Robert Kiyosaki diz estar comprando ouro, prata, Bitcoin e Ethereum: “Os EUA estão imprimindo US$ 1 trilhão a cada 90 dias”",
-     "fonte": "Livecoins",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNEFEOEExdEV2NXdrVnRDQ3FYemEzY2ZpZURkbGRXRGFlNU9tWmNNWHpyVGtNWHV4NGU5ZExRSWNRck5LX3UyNFVxeVdkb0F0dTZTUENNc0hwT0t6aU5OVENLYzdhbWNPbHUyZ2xHbUxiQ2lyeFFaVFJvNVpHX3RkSTVmb2ZqOThqdnhHdzVWQkM3bU5QQ3dKTXVueTlBUjE5V2ducXJIZEhObzFqMXEwWWs4XzNEUUd6U3JBWTRJVG1LUE5yUG5PRi1KNHNmVkMyN0Vsb09zeWU1VFXSAeABQVVfeXFMT2ROSWpRaUpMbENlR3pXUGVyc0FOTVZWcTUxWEFhSlI5cGVhMDVnLUJCZXRLNk1LNERwbEo2ektzWHBjekZwMHVPdjYxc0dNbERHSUw5cHUyOHFjSTdQUHk0ZG5jRXMwMDZpZVI1eW0wX2l6akFZTENHQTRqMGxQRDN0QkxGaTU2Tmw5STRIOHUzOUxqQm9oTFZ4U0Exb0xxTXJHWTdoOVB2Q1BWVkluS1UzV0NnUXM4LVdWV0QzLVlCRlN6RHNpbFdyYUllMXNSd2llaTFHRHlzNElkZnBsM1Q?oc=5",
-     "data": "2026-11-23T08:00:00+00:00"
+     "titulo": "Preço do Ethereum dá seu sinal de fundo mais forte desde o crash cripto de 2022",
+     "fonte": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fVTlSTnYzaERxNG5qaE9PdlNLZnZleV80U1ZUOV9GVjhYT3oxWFRpSlVZekFvMURXN21uSUVqdDYxQkgtakh2WndFaGJBU3Atck8wTnVfRndmRHVEWE1GaU1GYlBMQQ?oc=5",
+     "data": "2026-12-10T08:21:38+00:00"
     },
     {
      "titulo": "Notícias ETH: A próxima grande atualização do Ethereum é adiada para 2027 devido a aplicativos que ela quebraria",
@@ -7711,16 +7719,16 @@
      "data": "2026-11-20T08:00:00+00:00"
     },
     {
-     "titulo": "Preço do Ethereum dá seu sinal de fundo mais forte desde o crash cripto de 2022",
-     "fonte": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fVTlSTnYzaERxNG5qaE9PdlNLZnZleV80U1ZUOV9GVjhYT3oxWFRpSlVZekFvMURXN21uSUVqdDYxQkgtakh2WndFaGJBU3Atck8wTnVfRndmRHVEWE1GaU1GYlBMQQ?oc=5",
-     "data": "2026-12-10T08:21:38+00:00"
-    },
-    {
      "titulo": "Ethereum sobe a US$ 1.472,88 com US$ 2,2 bi aguardando saque no staking",
      "fonte": "BitNotícias",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2Jmb3pRZXZfM2NucHRQelZUQ2stUndrV285R3hYMklidmNPRmhHX05icDVXSVhLUUdON2o3SjBadDRMcTBobnFpNDRYWUxCUHlMUFBpNlhlWXppcjFOQ3VMRDRhNmNab2o2ME5Dc2htZkE4T0IyTXNFQTBsMUsyOHJwbnNseWRrSWtHZg?oc=5",
      "data": "2026-12-13T12:30:00+00:00"
+    },
+    {
+     "titulo": "Desenvolvedores do Ethereum definem 15 de dezembro para atualização da rede de testes Glamsterdam",
+     "fonte": "Cointelegraph Brasil",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2lOaE5RNl9saHBCamdHVDRISVFpWmxMUVNIZjR3LU15Qi1qZl94VjM2UjhBaEFRaDRIdDk5RXViVm5fazVGNno2UDMyc1hSMFc5cU9IY2hRb1VQSWxPaXQyZUFiRHR6RnYtWnVsczlpdTRjU2lKaERXRjRDRHQwWkNpNmNQVmVIOU9MMGU1RjhSYWZBYXBMU1hrRmR3U2xaVFEzTzIyeXZicjRv?oc=5",
+     "data": "2026-11-27T08:00:00+00:00"
     },
     {
      "titulo": "Ethereum Foundation dobra equipe de segurança diante do risco da IA",
@@ -7729,16 +7737,16 @@
      "data": "2026-11-24T08:00:00+00:00"
     },
     {
-     "titulo": "‘Arranque o curativo’: Vitalik Buterin defende segurança de 160 bits para o Ethereum",
-     "fonte": "Cointelegraph Brasil",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR1o4V0J4M2VQTE5lWHBrYk8yYW9zZUpzOWJqTnNpSl9SdE5ESkhJcXRXbnB6T1pva3pQbVdmY050Q3htdHZDTWdhelVSaDJDUkVfeG9VWUY2MURUd2d6VFlGTHdJZEhHVHJhcFIydFVoOENaOFRya2FxTTZsOTlCSk9Oa0hnVk9FcGZSLXBTcURIWm5QaXRIWnJqVzFHMW1ibXQ5MUVnSQ?oc=5",
-     "data": "2026-12-15T05:46:46+00:00"
+     "titulo": "Ethereum entra em 'modo de guerra' por ameaça quântica: preço do ETH pode se recuperar?",
+     "fonte": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tNnRta0pNTGRBVklWdHVNVFR2bjd6MGEzWEV5ODR4RHVsazQ2THphdXBtazNyTmN1MV9lWEVIMXRqc3U0MXVNb0lySUxmRTdvNW44WWFGVENXel9EbHFtMkIxdV9lUQ?oc=5",
+     "data": "2026-12-09T08:22:22+00:00"
     },
     {
-     "titulo": "Notícias ETH: A tão aguardada atualização Glamsterdam do Ethereum está aprovada para testes em dezembro",
-     "fonte": "CoinDesk",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNUZIekZ2bC0tMU41bnd0dkVBbGw5TmxfdnJ5dlNJaHlIR3AzWjJsV2J1OEFCZ0dBX0Z6em9jOEZ2S18wWHk4Mko0WmE4RDAwOHNETF8weF9jaDBHcjF5bXZObjJUenNFX2RXM3FsSldOZHlWSEhnRFh5aHlCanhSaldLQk9DSGhnX1E0cVRIR2FDdnBxd0VnMnd4NVJTWGpPYjhCcmhVME5WWkVkcEppZmcwVmdPdU9ZNEZGQlhpVUp6OEVITUp0Sy01VnBwSGhaVmc?oc=5",
-     "data": "2026-11-27T08:00:00+00:00"
+     "titulo": "Previsão Ethereum: alta para US$ 4.500 até 2027 enfrenta resistência nos US$ 1.462",
+     "fonte": "BitNotícias",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNpejh1cFlEemdCdERndEpKa1hmZWt4RVJJQW5SQkRkWlN3Y0ZBM0RmM1lRXy1KUF9DMDhTSjVFR1BJQnZmX2FMUHpmS0pmU04tMU1sNmdHY1p1QklVRll1Zk5EdnptWlE3bGw2UktmN2NWQVZoYTRHbDBkbXhtTDVOMkk?oc=5",
+     "data": "2026-12-12T10:30:00+00:00"
     }
    ],
    "DX-Y.NYB": [
@@ -7761,12 +7769,6 @@
      "data": "2026-11-19T08:00:00+00:00"
     },
     {
-     "titulo": "Índice do Dólar Americano (DXY) segue perto da máxima de março de 2025, em torno de 105,50, em meio a apostas sobre o Fed e riscos ligados ao Irã",
-     "fonte": "www.tmgm.com",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMS1KSVFRT2t2eVRnYV9KZGF2ZExwUzAzTVFIOXpQMFVkMFFsVFlvanNJaGZfSXRaSTk3RzFPb0JqbWg4SWhwblFsSTBmV3Bxak52cDlESGZQeURWcmYyQlZPaEJIQzdnMVlnWE10MG02VnRyVEpnWVhBMlpkb0Ewc1BoMGF4bDREalNkbHhDLW95dlFYdzNCemJ2LXM3SzZBUTVzV3d5OUtKZTNhS0Y3RWlpUFJVNFdDUFNOci1EVEc1NndjQVRRcG5udjl5Y2pic0pid1lwZWstMWxWZVdnWEVMRQ?oc=5",
-     "data": "2026-12-14T03:14:17+00:00"
-    },
-    {
      "titulo": "Dólar vira e cai seguindo DXY, após subir com cautela externa e incerteza fiscal",
      "fonte": "SBA1",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHJfUk1vUHpSZGU5UGRUWVhvTnhsTndIbmY5MjhNYXNPYkRxZDVHbmgzU2pOLUY1dkpiLWkza3ZnMnd3UHpwSzRwRlp3aXRrd2ptcUpfbWhkTUFwSjEtRGdVTVpXN2t0SEQyWVJBb2lIaVZwTmhycTZDZXFEQ0xHRmVZSlFPVDFHWnFfT2MtZDhiZU5ZQTdLTk15clY5T01WTHVZUVl5SndNQkRJY0w1MmlTQU9wc3VoWUtZ?oc=5",
@@ -7779,16 +7781,16 @@
      "data": "2026-12-07T12:21:22+00:00"
     },
     {
+     "titulo": "Índice do Dólar Americano (DXY) segue perto da máxima de março de 2025, em torno de 105,50, em meio a apostas sobre o Fed e riscos ligados ao Irã",
+     "fonte": "www.tmgm.com",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMS1KSVFRT2t2eVRnYV9KZGF2ZExwUzAzTVFIOXpQMFVkMFFsVFlvanNJaGZfSXRaSTk3RzFPb0JqbWg4SWhwblFsSTBmV3Bxak52cDlESGZQeURWcmYyQlZPaEJIQzdnMVlnWE10MG02VnRyVEpnWVhBMlpkb0Ewc1BoMGF4bDREalNkbHhDLW95dlFYdzNCemJ2LXM3SzZBUTVzV3d5OUtKZTNhS0Y3RWlpUFJVNFdDUFNOci1EVEc1NndjQVRRcG5udjl5Y2pic0pid1lwZWstMWxWZVdnWEVMRQ?oc=5",
+     "data": "2026-12-14T03:14:17+00:00"
+    },
+    {
      "titulo": "Dólar recua para os R$ 5,5156 com efeito Trabuco e acumula queda de 7% na semana",
      "fonte": "Money Times",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXV3bkxHazllTGRiUGs2cjhldTR4N3VMRE0xeUkxQlNFZkxPQlNub25RQUFTWk4yeW1pckR5b1dVdWlxVzhPX3VVNE5BMXlBWk1RdFpTMUJ5QkhMUUdhZTNsM2JtTmNRWXRESkxrdl8wbHJfOUlRX0ZLX2hhVl8xVk81TFZzNnlJX1JZN3BCOWkwSDVlei0yV0xtaUlULW5OZTA4N3hyQ1Fqelo0STNrTHdoVQ?oc=5",
      "data": "2026-11-27T08:00:00+00:00"
-    },
-    {
-     "titulo": "Índice do Dólar atinge máxima de março de 2025, desencadeando queda de mais de 7% no Bitcoin",
-     "fonte": "TradingKey",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVlDeWMtSmprall5QjlBbUEzTElJY2JtU1h6Y1pRbEp6OTQ4VHJvTjloTnJsbGtjWFhuZ1l2RzBnVElSYnhqLXlCTk5ya1dfajZQLU1CZThVR29TeU1zSmFjb3JkdTlUaGl3aTFVUXNqdHFLTElIdG5fb0NDSm13b1R3cGRIWVFnUWh4RXc1OFVIb2Jldm9QOGNaZnJBN3dIc2ZwTHZnR3hZRzNkazl5aFNDQmhxVDdSVlp3?oc=5",
-     "data": "2026-12-15T07:10:01+00:00"
     },
     {
      "titulo": "Mínima de novembro pode voltar ao radar para o preço do ouro enquanto DXY atinge máxima em 21 meses",
@@ -7797,10 +7799,16 @@
      "data": "2026-12-14T20:38:07+00:00"
     },
     {
-     "titulo": "Índice DXY no maior nível em 19 meses: efeito no real",
-     "fonte": "EBC Financial Group",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEVVajF5SXJLb0ppNWpJOWhwTUNhVXNySnhGcmQyQ1M4RTFOMVk5VzhzSXJtdlFJU0pHai15dXFYVFFUZjNSa21OSDBybGExMUxUdWJTTF9QZkNHWXFTLW8tZDFsbVdLY3Nka3RLREp6QmdIcVJXaG1HVmprM1VRbFJTX0tHelYt?oc=5",
-     "data": "2026-11-17T08:00:00+00:00"
+     "titulo": "Dólar hoje: câmbio abre com alta de 0,74%, segundo o Banco Central",
+     "fonte": "Revista Fórum",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSdmRHR1hSVXVBVC1mNW9UMVBTWWw2TDI5UzAzUDVEZXZGYUNyOGV3dEpNT3hXRjRGN0NPREtJNXpzdVdpM1I5bzljeEI0VnJ4RFk1bWRsZGFRcTZoNC1vY3gyYVhDUkFSZjM5NVVCMDVSRkFORDY0?oc=5",
+     "data": "2026-11-18T08:00:00+00:00"
+    },
+    {
+     "titulo": "Dólar dispara e bolsa recua em dia de tensão fiscal no Brasil",
+     "fonte": "Metrô News Jornal",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmM3alF3R0pFMDI0UHBGUHR6TFVJUlBWS2pUQXpEVEFPN2pVNWh4YnFUSDZXVmtQQlFGdG9wSTZCRDdtX1dwNks3WTZTbVIzMFNoRWJ5WW5GemhCN1RjVnZucGI3aEtXR0tSTlc4QkttUFdwR1lESlI4VTlnMkZ5UVNOa3BDdkxRV1BFNTJrVFc?oc=5",
+     "data": "2026-12-04T00:04:00+00:00"
     }
    ]
   }
