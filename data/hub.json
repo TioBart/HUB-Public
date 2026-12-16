@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T04:37:02.773529+00:00",
+ "atualizado": "2026-12-16T06:26:03.759773+00:00",
  "juros": {
   "meses": [
    "2025-01",
@@ -2576,28 +2576,28 @@
     "valor": 6893.46,
     "unidade": "pts",
     "casas": 0,
-    "var": -1.3
+    "var": -2.44
    },
    {
     "nome": "Petróleo Brent",
-    "valor": 82.56,
+    "valor": 82.27,
     "unidade": "US$",
     "casas": 2,
-    "var": -0.73
+    "var": -1.08
    },
    {
     "nome": "Ouro",
-    "valor": 3711.8,
+    "valor": 3700.3,
     "unidade": "US$",
     "casas": 2,
-    "var": -0.7
+    "var": -1.01
    },
    {
     "nome": "Bitcoin",
-    "valor": 44959.53,
+    "valor": 44460.08,
     "unidade": "US$",
     "casas": 0,
-    "var": -1.61
+    "var": -2.71
    }
   ],
   "acoes": [
@@ -2798,7 +2798,7 @@
       "valor": 6893.46,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.3,
+      "var": -2.44,
       "var_mes": -7.05,
       "serie": [
        7416.5898,
@@ -2820,8 +2820,7 @@
        7258.0698,
        7046.5698,
        7066.1699,
-       6984.5801,
-       6893.46
+       6984.5801
       ]
      },
      {
@@ -2830,7 +2829,7 @@
       "valor": 23106.428,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.87,
+      "var": -2.04,
       "var_mes": -5.73,
       "serie": [
        24509.7598,
@@ -2852,8 +2851,7 @@
        24063.3809,
        23334.3398,
        23587.9609,
-       23308.75,
-       23106.4277
+       23308.75
       ]
      },
      {
@@ -2862,7 +2860,7 @@
       "valor": 47713.51,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.62,
+      "var": -2.61,
       "var_mes": -7.55,
       "serie": [
        51608.1719,
@@ -2884,8 +2882,7 @@
        50735.1719,
        49148.5898,
        48993.8789,
-       48499.5508,
-       47713.5117
+       48499.5508
       ]
      },
      {
@@ -2894,7 +2891,7 @@
       "valor": 25.4,
       "unidade": "pts",
       "casas": 2,
-      "var": 3.21,
+      "var": 9.25,
       "var_mes": 10.87,
       "serie": [
        22.91,
@@ -2917,8 +2914,7 @@
        20.73,
        26.23,
        23.25,
-       24.61,
-       25.4
+       24.61
       ]
      }
     ]
@@ -3062,11 +3058,11 @@
      {
       "nome": "Nikkei 225 (Japão)",
       "simbolo": "^N225",
-      "valor": 58116.16,
+      "valor": 58012.46,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.97,
-      "var_mes": -2.59,
+      "var": -1.14,
+      "var_mes": -2.76,
       "serie": [
        59662.0195,
        58860.4297,
@@ -3088,17 +3084,17 @@
        59814.0391,
        57564.6094,
        58683.5586,
-       58116.1602
+       58012.4609
       ]
      },
      {
       "nome": "Hang Seng (Hong Kong)",
       "simbolo": "^HSI",
-      "valor": 21943.49,
+      "valor": 21966.15,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.74,
-      "var_mes": -7.62,
+      "var": -1.64,
+      "var_mes": -7.53,
       "serie": [
        23753.8398,
        23508.1699,
@@ -3121,17 +3117,17 @@
        22424.4297,
        22227.4102,
        22332.3691,
-       21943.4902
+       21966.1504
       ]
      },
      {
       "nome": "Xangai (China)",
       "simbolo": "000001.SS",
-      "valor": 3632.1687,
+      "valor": 3628.5156,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.01,
-      "var_mes": 0.82,
+      "var": -0.11,
+      "var_mes": 0.72,
       "serie": [
        3602.5701,
        3584.5791,
@@ -3154,17 +3150,17 @@
        3652.708,
        3629.0979,
        3632.585,
-       3632.1687
+       3628.5156
       ]
      },
      {
       "nome": "Kospi (Coreia do Sul)",
       "simbolo": "^KS11",
-      "valor": 5052.1,
+      "valor": 5042.72,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.54,
-      "var_mes": -0.95,
+      "var": -1.73,
+      "var_mes": -1.13,
       "serie": [
        5100.5,
        4968.48,
@@ -3187,7 +3183,7 @@
        5351.0898,
        5064.3198,
        5131.2402,
-       5052.1001
+       5042.7202
       ]
      }
     ]
@@ -3211,7 +3207,7 @@
       "valor": 68113.26,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.39,
+      "var": -1.47,
       "var_mes": -3.23,
       "serie": [
        70388.9609,
@@ -3233,8 +3229,7 @@
        71062.25,
        69502.2188,
        69131.9297,
-       68378.4375,
-       68113.2578
+       68378.4375
       ]
      }
     ]
@@ -3248,7 +3243,7 @@
       "valor": 4.272,
       "unidade": "%",
       "casas": 2,
-      "var": 0.21,
+      "var": 0.64,
       "var_mes": 3.56,
       "serie": [
        4.125,
@@ -3270,8 +3265,7 @@
        4.243,
        4.24,
        4.245,
-       4.263,
-       4.272
+       4.263
       ]
      },
      {
@@ -3280,7 +3274,7 @@
       "valor": 4.673,
       "unidade": "%",
       "casas": 2,
-      "var": -0.68,
+      "var": -1.29,
       "var_mes": -5.31,
       "serie": [
        4.935,
@@ -3302,8 +3296,7 @@
        4.778,
        4.775,
        4.734,
-       4.705,
-       4.673
+       4.705
       ]
      },
      {
@@ -3312,7 +3305,7 @@
       "valor": 4.839,
       "unidade": "%",
       "casas": 2,
-      "var": -0.41,
+      "var": -0.9,
       "var_mes": -5.51,
       "serie": [
        5.121,
@@ -3334,8 +3327,7 @@
        4.937,
        4.929,
        4.883,
-       4.859,
-       4.839
+       4.859
       ]
      },
      {
@@ -3344,7 +3336,7 @@
       "valor": 5.243,
       "unidade": "%",
       "casas": 2,
-      "var": 0.02,
+      "var": -0.46,
       "var_mes": -4.1,
       "serie": [
        5.467,
@@ -3366,8 +3358,7 @@
        5.312,
        5.303,
        5.267,
-       5.242,
-       5.243
+       5.242
       ]
      }
     ]
@@ -3378,11 +3369,11 @@
      {
       "nome": "Petróleo Brent (US$/barril)",
       "simbolo": "BZ=F",
-      "valor": 82.56,
+      "valor": 82.27,
       "unidade": "US$",
       "casas": 2,
-      "var": -0.73,
-      "var_mes": -10.69,
+      "var": -1.08,
+      "var_mes": -11.0,
       "serie": [
        92.44,
        93.14,
@@ -3405,17 +3396,17 @@
        84.77,
        84.78,
        83.17,
-       82.56
+       82.27
       ]
      },
      {
       "nome": "Petróleo WTI (US$/barril)",
       "simbolo": "CL=F",
-      "valor": 76.63,
+      "valor": 76.43,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.72,
-      "var_mes": -10.6,
+      "var": 0.46,
+      "var_mes": -10.84,
       "serie": [
        85.72,
        86.01,
@@ -3438,17 +3429,17 @@
        77.2,
        77.52,
        76.08,
-       76.63
+       76.43
       ]
      },
      {
       "nome": "Ouro (US$/onça)",
       "simbolo": "GC=F",
-      "valor": 3711.8,
+      "valor": 3700.3,
       "unidade": "US$",
       "casas": 2,
-      "var": -0.7,
-      "var_mes": -3.66,
+      "var": -1.01,
+      "var_mes": -3.96,
       "serie": [
        3853.0,
        3864.2,
@@ -3471,17 +3462,17 @@
        3743.7,
        3689.6001,
        3738.1001,
-       3711.8
+       3700.3
       ]
      },
      {
       "nome": "Prata (US$/onça)",
       "simbolo": "SI=F",
-      "valor": 42.955,
+      "valor": 42.515,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.04,
-      "var_mes": -8.19,
+      "var": -0.99,
+      "var_mes": -9.13,
       "serie": [
        46.785,
        47.288,
@@ -3504,17 +3495,17 @@
        43.292,
        41.73,
        42.938,
-       42.955
+       42.515
       ]
      },
      {
       "nome": "Cobre (US$/libra)",
       "simbolo": "HG=F",
-      "valor": 5.3515,
+      "valor": 5.334,
       "unidade": "US$",
       "casas": 3,
-      "var": 2.06,
-      "var_mes": -10.77,
+      "var": 1.73,
+      "var_mes": -11.06,
       "serie": [
        5.9975,
        5.976,
@@ -3537,7 +3528,7 @@
        5.389,
        5.235,
        5.2435,
-       5.3515
+       5.334
       ]
      },
      {
@@ -3575,11 +3566,11 @@
      {
       "nome": "Soja (US¢/bushel)",
       "simbolo": "ZS=F",
-      "valor": 1244.5,
+      "valor": 1243.5,
       "unidade": "US¢",
       "casas": 2,
-      "var": 0.32,
-      "var_mes": 1.26,
+      "var": 0.24,
+      "var_mes": 1.18,
       "serie": [
        1229.0,
        1225.5,
@@ -3602,7 +3593,7 @@
        1264.25,
        1254.0,
        1240.5,
-       1244.5
+       1243.5
       ]
      },
      {
@@ -3667,7 +3658,7 @@
        279.55,
        277.2,
        278.7,
-       270.8
+       280.7
       ]
      }
     ]
@@ -3678,11 +3669,11 @@
      {
       "nome": "Índice do dólar (DXY)",
       "simbolo": "DX-Y.NYB",
-      "valor": 105.995,
+      "valor": 106.013,
       "unidade": "pts",
       "casas": 2,
-      "var": 0.07,
-      "var_mes": 2.36,
+      "var": 0.09,
+      "var_mes": 2.38,
       "serie": [
        103.55,
        103.49,
@@ -3704,17 +3695,17 @@
        105.67,
        105.51,
        105.92,
-       105.995
+       106.013
       ]
      },
      {
       "nome": "Euro / dólar",
       "simbolo": "EURUSD=X",
-      "valor": 1.0743,
+      "valor": 1.0741,
       "unidade": "US$",
       "casas": 4,
-      "var": -0.0,
-      "var_mes": -2.56,
+      "var": -0.02,
+      "var_mes": -2.57,
       "serie": [
        1.1025,
        1.0998,
@@ -3738,17 +3729,17 @@
        1.0762,
        1.0785,
        1.0743,
-       1.0743
+       1.0741
       ]
      },
      {
       "nome": "Dólar / iene",
       "simbolo": "JPY=X",
-      "valor": 161.974,
+      "valor": 162.032,
       "unidade": "¥",
       "casas": 2,
-      "var": 0.13,
-      "var_mes": 1.37,
+      "var": 0.17,
+      "var_mes": 1.41,
       "serie": [
        159.78,
        159.523,
@@ -3772,17 +3763,17 @@
        161.56,
        161.41,
        161.762,
-       161.974
+       162.032
       ]
      },
      {
       "nome": "Dólar / yuan",
       "simbolo": "CNY=X",
-      "valor": 6.7092,
+      "valor": 6.7065,
       "unidade": "CN¥",
       "casas": 4,
-      "var": 0.47,
-      "var_mes": 0.57,
+      "var": 0.43,
+      "var_mes": 0.53,
       "serie": [
        6.671,
        6.6642,
@@ -3806,7 +3797,7 @@
        6.6781,
        6.6781,
        6.6781,
-       6.7092
+       6.7065
       ]
      },
      {
@@ -3846,11 +3837,11 @@
      {
       "nome": "Dólar / peso mexicano",
       "simbolo": "MXN=X",
-      "valor": 19.9016,
+      "valor": 19.9066,
       "unidade": "MXN",
       "casas": 4,
-      "var": 0.52,
-      "var_mes": 7.43,
+      "var": 0.55,
+      "var_mes": 7.45,
       "serie": [
        18.5258,
        18.5178,
@@ -3874,7 +3865,7 @@
        19.9995,
        19.8359,
        19.7982,
-       19.9016
+       19.9066
       ]
      }
     ]
@@ -3885,11 +3876,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 44959.53,
+      "valor": 44460.08,
       "unidade": "US$",
       "casas": 0,
-      "var": -1.61,
-      "var_mes": -30.68,
+      "var": -2.71,
+      "var_mes": -31.45,
       "serie": [
        64855.8438,
        64893.9453,
@@ -3920,17 +3911,17 @@
        47602.0625,
        47585.7734,
        45696.6406,
-       44959.5312
+       44460.0781
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1404.56,
+      "valor": 1396.8,
       "unidade": "US$",
       "casas": 0,
-      "var": 1.53,
-      "var_mes": -22.8,
+      "var": 0.97,
+      "var_mes": -23.22,
       "serie": [
        1819.2759,
        1822.9613,
@@ -3961,7 +3952,7 @@
        1457.7064,
        1469.5276,
        1383.4368,
-       1404.5601
+       1396.8
       ]
      }
     ]
@@ -6568,16 +6559,16 @@
    "data": "2026-12-15T14:25:00+00:00"
   },
   {
+   "titulo": "Pressão fiscal e economia fraca afastam Brasil do grau de investimento, dizem agências - Jornal do Comércio",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0h5LXBHY2M5UkFPRjNkV0ZHTnkzeDVvMU1BbUs5VC1qSklacGlpNU1MMGctNzFudGR1OXlIN1lPYzhyODh2dmkzaFp5U3cwUVJJYlNEUFV4YVY1Q2NmNmkxNXdYQ1RPajVnMFBDMUM1TllmUDF5Wjc2SE5JNlN6eldWd1VwclQwYUM3SmFiUjNsRFpIR2RvMFJ5VkM1bW85YVh0YUZLR2VhOUVGd01sb05PNTVqUE1DYnVWQVc3MVFjX1dYSWlGQzFoUGRzNC0zdFpYNkF2dFZnWERrdHNYV2Jn?oc=5",
+   "data": "2026-12-15T12:52:15+00:00"
+  },
+  {
    "titulo": "Monstros do Custo Brasil invadem lançamento do relatório Economia Brasileira - Agência de Notícias da Indústria",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSHUzb3dRTzJmV3dPaWxqOE1RLWZKNlpIeGJjYlJCY2hqMFN1QU05Tng4X0ZvdDVsc3VTV1Zab0d3ZktOdjR1NnNENFZaU05QWGZyaTJyOHVGZG05cU1MVDJwbGUxYWVzTC1QRk9jekl5ZzBYUFUtVVBLaU5iamhjVGp1X0hkRWhjR09kaDhZczFCWDZQYnJTVmtjSzY0S25oWmRwTTBrVlhSOWdTcHNrZXpvNDQ4LW11Tm13WHpaQzNtSm1iaXpXb1hGVm5iVzFDQXV6SUhOeWFodw?oc=5",
    "data": "2026-12-15T00:00:00+00:00"
-  },
-  {
-   "titulo": "Ipea: tarifa zero em todo o Brasil pode custar R$ 102,4 bi por ano - SBT News",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVFualpwT0kxakxHY0pDOElnUUJmRTM2N3l1cTZkWlpYYko0OTVJN1hiVmx3QVJyN1J4eWVGQXlaRWZYWmVlOG5kTTBvTnZ3MGw1WWttS0hteS1zZWFkbDFROExzQW5DSFgxZVd2LXNBMHlrMmdRUTlycHV3SWNRVk1MSWVSOEZnX3hWdWhSQjQtdDdCcVhTRWh4ZmdJUm9HWGYwX0lZT0RyUzFu?oc=5",
-   "data": "2026-12-14T23:48:28+00:00"
   },
   {
    "titulo": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
