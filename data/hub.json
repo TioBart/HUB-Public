@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T16:56:42.052211+00:00",
+ "atualizado": "2026-12-24T19:27:58.189911+00:00",
  "juros": {
   "meses": [
    "2025-01",
@@ -2573,31 +2573,31 @@
    },
    {
     "nome": "S&P 500",
-    "valor": 7429.36,
+    "valor": 7430.93,
     "unidade": "pts",
     "casas": 0,
-    "var": 0.69
+    "var": 0.71
    },
    {
     "nome": "Petróleo Brent",
-    "valor": 88.01,
+    "valor": 88.22,
     "unidade": "US$",
     "casas": 2,
-    "var": -2.91
+    "var": -2.68
    },
    {
     "nome": "Ouro",
-    "valor": 3645.0,
+    "valor": 3646.7,
     "unidade": "US$",
     "casas": 2,
-    "var": 0.73
+    "var": 0.78
    },
    {
     "nome": "Bitcoin",
-    "valor": 49800.46,
+    "valor": 48420.99,
     "unidade": "US$",
     "casas": 0,
-    "var": 5.96
+    "var": 3.03
    }
   ],
   "acoes": [
@@ -2725,11 +2725,11 @@
      {
       "nome": "Euro",
       "simbolo": "EURBRL=X",
-      "valor": 6.0477,
+      "valor": 6.0499,
       "unidade": "R$",
       "casas": 4,
-      "var": -0.03,
-      "var_mes": -6.38,
+      "var": 0.0,
+      "var_mes": -6.35,
       "serie": [
        6.4599,
        6.4641,
@@ -2753,17 +2753,17 @@
        6.0533,
        6.0314,
        6.0496,
-       6.0477
+       6.0499
       ]
      },
      {
       "nome": "Libra",
       "simbolo": "GBPBRL=X",
-      "valor": 7.2286,
+      "valor": 7.2325,
       "unidade": "R$",
       "casas": 4,
-      "var": -0.16,
-      "var_mes": -6.45,
+      "var": -0.11,
+      "var_mes": -6.4,
       "serie": [
        7.727,
        7.728,
@@ -2787,7 +2787,7 @@
        7.2487,
        7.2071,
        7.2404,
-       7.2286
+       7.2325
       ]
      }
     ]
@@ -2798,13 +2798,12 @@
      {
       "nome": "S&P 500",
       "simbolo": "^GSPC",
-      "valor": 7429.36,
+      "valor": 7430.93,
       "unidade": "pts",
       "casas": 0,
-      "var": 0.69,
-      "var_mes": 3.17,
+      "var": 0.71,
+      "var_mes": 3.45,
       "serie": [
-       7201.0898,
        7182.7798,
        7297.4902,
        7344.73,
@@ -2825,19 +2824,18 @@
        7349.1602,
        7318.0698,
        7378.4399,
-       7429.3599
+       7430.9302
       ]
      },
      {
       "nome": "Nasdaq",
       "simbolo": "^IXIC",
-      "valor": 25220.975,
+      "valor": 25187.15,
       "unidade": "pts",
       "casas": 0,
-      "var": 0.77,
-      "var_mes": 6.27,
+      "var": 0.63,
+      "var_mes": 6.79,
       "serie": [
-       23733.5391,
        23585.8008,
        24129.5,
        24479.2109,
@@ -2858,19 +2856,18 @@
        25017.2793,
        24745.9805,
        25028.9609,
-       25220.9746
+       25187.1504
       ]
      },
      {
       "nome": "Dow Jones",
       "simbolo": "^DJI",
-      "valor": 50493.84,
+      "valor": 50539.15,
       "unidade": "pts",
       "casas": 0,
-      "var": 0.77,
-      "var_mes": 0.95,
+      "var": 0.86,
+      "var_mes": 0.71,
       "serie": [
-       50018.6992,
        50182.9492,
        50774.9414,
        50823.7305,
@@ -2891,17 +2888,17 @@
        49799.8281,
        49781.2305,
        50106.4609,
-       50493.8398
+       50539.1484
       ]
      },
      {
       "nome": "VIX (volatilidade)",
       "simbolo": "^VIX",
-      "valor": 15.01,
+      "valor": 14.82,
       "unidade": "pts",
       "casas": 2,
-      "var": -4.27,
-      "var_mes": -43.06,
+      "var": -5.48,
+      "var_mes": -43.78,
       "serie": [
        26.36,
        28.29,
@@ -2925,7 +2922,7 @@
        17.0,
        17.35,
        15.68,
-       15.01
+       14.82
       ]
      }
     ]
@@ -3225,11 +3222,11 @@
      {
       "nome": "IPC (México)",
       "simbolo": "^MXX",
-      "valor": 70701.85,
+      "valor": 70820.65,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.1,
-      "var_mes": 2.02,
+      "var": 0.07,
+      "var_mes": 2.19,
       "serie": [
        69301.4062,
        71372.25,
@@ -3253,7 +3250,7 @@
        69650.2188,
        70671.1484,
        70770.7812,
-       70701.8516
+       70820.6484
       ]
      }
     ]
@@ -3264,11 +3261,11 @@
      {
       "nome": "Treasury 3 meses",
       "simbolo": "^IRX",
-      "valor": 4.332,
+      "valor": 4.335,
       "unidade": "%",
       "casas": 2,
-      "var": -0.07,
-      "var_mes": 3.93,
+      "var": -0.0,
+      "var_mes": 4.01,
       "serie": [
        4.168,
        4.155,
@@ -3291,17 +3288,17 @@
        4.303,
        4.33,
        4.335,
-       4.332
+       4.335
       ]
      },
      {
       "nome": "Treasury 5 anos",
       "simbolo": "^FVX",
-      "valor": 4.868,
+      "valor": 4.864,
       "unidade": "%",
       "casas": 2,
-      "var": -0.02,
-      "var_mes": 3.31,
+      "var": -0.1,
+      "var_mes": 3.23,
       "serie": [
        4.712,
        4.66,
@@ -3324,17 +3321,17 @@
        4.854,
        4.853,
        4.869,
-       4.868
+       4.864
       ]
      },
      {
       "nome": "Treasury 10 anos",
       "simbolo": "^TNX",
-      "valor": 5.028,
+      "valor": 5.03,
       "unidade": "%",
       "casas": 2,
-      "var": 0.0,
-      "var_mes": 2.53,
+      "var": 0.04,
+      "var_mes": 2.57,
       "serie": [
        4.904,
        4.848,
@@ -3357,17 +3354,17 @@
        5.01,
        5.011,
        5.028,
-       5.028
+       5.03
       ]
      },
      {
       "nome": "Treasury 30 anos",
       "simbolo": "^TYX",
-      "valor": 5.432,
+      "valor": 5.434,
       "unidade": "%",
       "casas": 2,
-      "var": 0.11,
-      "var_mes": 2.65,
+      "var": 0.15,
+      "var_mes": 2.68,
       "serie": [
        5.292,
        5.235,
@@ -3390,7 +3387,7 @@
        5.399,
        5.41,
        5.426,
-       5.432
+       5.434
       ]
      }
     ]
@@ -3401,13 +3398,12 @@
      {
       "nome": "Petróleo Brent (US$/barril)",
       "simbolo": "BZ=F",
-      "valor": 88.01,
+      "valor": 88.22,
       "unidade": "US$",
       "casas": 2,
-      "var": -2.91,
-      "var_mes": -3.71,
+      "var": -2.68,
+      "var_mes": -6.75,
       "serie": [
-       91.4,
        94.61,
        95.44,
        95.66,
@@ -3428,19 +3424,18 @@
        90.61,
        93.9,
        90.65,
-       88.01
+       88.22
       ]
      },
      {
       "nome": "Petróleo WTI (US$/barril)",
       "simbolo": "CL=F",
-      "valor": 80.85,
+      "valor": 80.93,
       "unidade": "US$",
       "casas": 2,
-      "var": -0.54,
-      "var_mes": -1.46,
+      "var": -0.44,
+      "var_mes": -3.29,
       "serie": [
-       82.05,
        83.68,
        83.08,
        82.4,
@@ -3461,19 +3456,18 @@
        81.94,
        84.34,
        81.29,
-       80.85
+       80.93
       ]
      },
      {
       "nome": "Ouro (US$/onça)",
       "simbolo": "GC=F",
-      "valor": 3645.0,
+      "valor": 3646.7,
       "unidade": "US$",
       "casas": 2,
-      "var": 0.73,
-      "var_mes": 2.33,
+      "var": 0.78,
+      "var_mes": 3.14,
       "serie": [
-       3561.8999,
        3535.8,
        3639.6001,
        3665.8,
@@ -3494,19 +3488,18 @@
        3635.8999,
        3607.3,
        3618.6001,
-       3645.0
+       3646.7
       ]
      },
      {
       "nome": "Prata (US$/onça)",
       "simbolo": "SI=F",
-      "valor": 42.75,
+      "valor": 42.753,
       "unidade": "US$",
       "casas": 2,
-      "var": 3.11,
-      "var_mes": 4.88,
+      "var": 3.12,
+      "var_mes": 6.74,
       "serie": [
-       40.76,
        40.052,
        43.167,
        42.918,
@@ -3527,19 +3520,18 @@
        41.925,
        40.977,
        41.461,
-       42.75
+       42.753
       ]
      },
      {
       "nome": "Cobre (US$/libra)",
       "simbolo": "HG=F",
-      "valor": 5.5145,
+      "valor": 5.5135,
       "unidade": "US$",
       "casas": 3,
-      "var": 1.91,
-      "var_mes": 2.83,
+      "var": 1.89,
+      "var_mes": 3.39,
       "serie": [
-       5.3625,
        5.3325,
        5.517,
        5.462,
@@ -3560,7 +3552,7 @@
        5.416,
        5.3885,
        5.411,
-       5.5145
+       5.5135
       ]
      },
      {
@@ -3570,9 +3562,8 @@
       "unidade": "US$",
       "casas": 2,
       "var": 81.92,
-      "var_mes": 78.57,
+      "var_mes": 78.63,
       "serie": [
-       90.67,
        90.64,
        90.69,
        90.71,
@@ -3598,13 +3589,12 @@
      {
       "nome": "Soja (US¢/bushel)",
       "simbolo": "ZS=F",
-      "valor": 1283.25,
+      "valor": 1276.5,
       "unidade": "US¢",
       "casas": 2,
-      "var": -0.12,
-      "var_mes": 3.99,
+      "var": -0.64,
+      "var_mes": 2.61,
       "serie": [
-       1234.0,
        1244.0,
        1266.25,
        1261.0,
@@ -3625,19 +3615,18 @@
        1295.25,
        1267.5,
        1284.75,
-       1283.25
+       1276.5
       ]
      },
      {
       "nome": "Milho (US¢/bushel)",
       "simbolo": "ZC=F",
-      "valor": 447.25,
+      "valor": 445.75,
       "unidade": "US¢",
       "casas": 2,
-      "var": 0.06,
-      "var_mes": 3.05,
+      "var": -0.28,
+      "var_mes": 1.36,
       "serie": [
-       434.0,
        439.75,
        446.75,
        440.5,
@@ -3658,19 +3647,18 @@
        448.75,
        442.75,
        447.0,
-       447.25
+       445.75
       ]
      },
      {
       "nome": "Café arábica (US¢/libra)",
       "simbolo": "KC=F",
-      "valor": 294.55,
+      "valor": 293.15,
       "unidade": "US¢",
       "casas": 2,
-      "var": -0.3,
-      "var_mes": 9.68,
+      "var": -0.78,
+      "var_mes": 6.35,
       "serie": [
-       268.55,
        275.65,
        280.85,
        272.7,
@@ -3691,7 +3679,7 @@
        286.35,
        280.4,
        295.45,
-       294.55
+       293.15
       ]
      }
     ]
@@ -3702,13 +3690,12 @@
      {
       "nome": "Índice do dólar (DXY)",
       "simbolo": "DX-Y.NYB",
-      "valor": 106.1,
+      "valor": 106.064,
       "unidade": "pts",
       "casas": 2,
-      "var": -0.25,
-      "var_mes": 2.21,
+      "var": -0.29,
+      "var_mes": 2.31,
       "serie": [
-       103.81,
        103.67,
        104.01,
        104.39,
@@ -3729,7 +3716,7 @@
        106.16,
        106.11,
        106.37,
-       106.1
+       106.064
       ]
      },
      {
@@ -3769,11 +3756,11 @@
      {
       "nome": "Dólar / iene",
       "simbolo": "JPY=X",
-      "valor": 161.844,
+      "valor": 161.903,
       "unidade": "¥",
       "casas": 2,
-      "var": 0.15,
-      "var_mes": 1.78,
+      "var": 0.18,
+      "var_mes": 1.82,
       "serie": [
        159.009,
        159.262,
@@ -3797,17 +3784,17 @@
        161.691,
        161.692,
        161.609,
-       161.844
+       161.903
       ]
      },
      {
       "nome": "Dólar / yuan",
       "simbolo": "CNY=X",
-      "valor": 6.6683,
+      "valor": 6.6693,
       "unidade": "CN¥",
       "casas": 4,
-      "var": -0.55,
-      "var_mes": 0.06,
+      "var": -0.54,
+      "var_mes": 0.08,
       "serie": [
        6.6643,
        6.664,
@@ -3831,7 +3818,7 @@
        6.7052,
        6.7052,
        6.7052,
-       6.6683
+       6.6693
       ]
      },
      {
@@ -3871,11 +3858,11 @@
      {
       "nome": "Dólar / peso mexicano",
       "simbolo": "MXN=X",
-      "valor": 19.8421,
+      "valor": 19.8269,
       "unidade": "MXN",
       "casas": 4,
-      "var": -0.51,
-      "var_mes": 3.49,
+      "var": -0.58,
+      "var_mes": 3.41,
       "serie": [
        19.1738,
        19.4455,
@@ -3899,7 +3886,7 @@
        20.1096,
        19.9415,
        19.9435,
-       19.8421
+       19.8269
       ]
      }
     ]
@@ -3910,11 +3897,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 49800.46,
+      "valor": 48420.99,
       "unidade": "US$",
       "casas": 0,
-      "var": 5.96,
-      "var_mes": -16.65,
+      "var": 3.03,
+      "var_mes": -18.96,
       "serie": [
        59747.7656,
        60378.1992,
@@ -3946,17 +3933,17 @@
        44984.3203,
        47983.5195,
        46998.7852,
-       49800.4609
+       48420.9883
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1581.12,
+      "valor": 1537.33,
       "unidade": "US$",
       "casas": 0,
-      "var": 3.74,
-      "var_mes": -5.76,
+      "var": 0.87,
+      "var_mes": -8.37,
       "serie": [
        1677.6948,
        1690.769,
@@ -3988,7 +3975,7 @@
        1485.674,
        1545.0103,
        1524.1122,
-       1581.12
+       1537.33
       ]
      }
     ]
@@ -4241,108 +4228,108 @@
   ]
  },
  "tesouro": {
-  "data": "2026-12-22",
-  "data_comparacao": "2026-12-16",
+  "data": "2026-12-23",
+  "data_comparacao": "2026-12-17",
   "titulos": [
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2030-12-15",
     "anos": 3.98,
-    "taxa_compra": 6.83,
-    "taxa_venda": 6.95,
-    "pu_compra": 3373.94,
-    "pu_venda": 3364.95,
-    "var_semana": -0.13
+    "taxa_compra": 6.79,
+    "taxa_venda": 6.91,
+    "pu_compra": 3382.35,
+    "pu_venda": 3369.1,
+    "var_semana": -0.12
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2031-12-15",
     "anos": 4.98,
-    "taxa_compra": 6.98,
-    "taxa_venda": 7.1,
-    "pu_compra": 4074.43,
-    "pu_venda": 4061.55,
-    "var_semana": -0.13
+    "taxa_compra": 6.94,
+    "taxa_venda": 7.06,
+    "pu_compra": 4085.32,
+    "pu_venda": 4067.25,
+    "var_semana": -0.12
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2032-12-15",
     "anos": 5.98,
-    "taxa_compra": 7.19,
-    "taxa_venda": 7.31,
-    "pu_compra": 3785.11,
-    "pu_venda": 3768.96,
-    "var_semana": -0.13
+    "taxa_compra": 7.14,
+    "taxa_venda": 7.26,
+    "pu_compra": 3797.87,
+    "pu_venda": 3776.85,
+    "var_semana": -0.12
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2033-12-15",
     "anos": 6.98,
-    "taxa_compra": 7.29,
-    "taxa_venda": 7.41,
-    "pu_compra": 3518.42,
-    "pu_venda": 3499.52,
-    "var_semana": -0.14
+    "taxa_compra": 7.25,
+    "taxa_venda": 7.37,
+    "pu_compra": 3530.49,
+    "pu_venda": 3507.05,
+    "var_semana": -0.12
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2034-12-15",
     "anos": 7.98,
-    "taxa_compra": 7.36,
-    "taxa_venda": 7.48,
-    "pu_compra": 3268.76,
-    "pu_venda": 3247.59,
-    "var_semana": -0.13
+    "taxa_compra": 7.32,
+    "taxa_venda": 7.44,
+    "pu_compra": 3281.21,
+    "pu_venda": 3255.8,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2035-12-15",
     "anos": 8.98,
-    "taxa_compra": 7.4,
-    "taxa_venda": 7.52,
-    "pu_compra": 3038.4,
-    "pu_venda": 3015.38,
-    "var_semana": -0.11
+    "taxa_compra": 7.36,
+    "taxa_venda": 7.48,
+    "pu_compra": 3051.12,
+    "pu_venda": 3024.11,
+    "var_semana": -0.1
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2036-12-15",
     "anos": 9.98,
-    "taxa_compra": 7.41,
-    "taxa_venda": 7.53,
-    "pu_compra": 2828.17,
-    "pu_venda": 2803.62,
-    "var_semana": -0.1
+    "taxa_compra": 7.37,
+    "taxa_venda": 7.49,
+    "pu_compra": 2841.06,
+    "pu_venda": 2812.79,
+    "var_semana": -0.08
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2037-12-15",
     "anos": 10.98,
-    "taxa_compra": 7.39,
-    "taxa_venda": 7.51,
-    "pu_compra": 2638.31,
-    "pu_venda": 2612.51,
-    "var_semana": -0.09
+    "taxa_compra": 7.37,
+    "taxa_venda": 7.49,
+    "pu_compra": 2647.21,
+    "pu_venda": 2617.95,
+    "var_semana": -0.03
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2038-12-15",
     "anos": 11.98,
-    "taxa_compra": 7.36,
-    "taxa_venda": 7.48,
-    "pu_compra": 2464.67,
-    "pu_venda": 2437.85,
-    "var_semana": -0.07
+    "taxa_compra": 7.34,
+    "taxa_venda": 7.46,
+    "pu_compra": 2473.43,
+    "pu_venda": 2443.39,
+    "var_semana": -0.01
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2039-12-15",
     "anos": 12.98,
-    "taxa_compra": 7.33,
-    "taxa_venda": 7.45,
-    "pu_compra": 2303.69,
-    "pu_venda": 2276.09,
-    "var_semana": -0.04
+    "taxa_compra": 7.32,
+    "taxa_venda": 7.44,
+    "pu_compra": 2310.08,
+    "pu_venda": 2279.5,
+    "var_semana": 0.04
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4350,9 +4337,9 @@
     "anos": 13.98,
     "taxa_compra": 7.29,
     "taxa_venda": 7.41,
-    "pu_compra": 2156.2,
-    "pu_venda": 2128.0,
-    "var_semana": -0.02
+    "pu_compra": 2160.11,
+    "pu_venda": 2129.14,
+    "var_semana": 0.08
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4360,9 +4347,9 @@
     "anos": 14.98,
     "taxa_compra": 7.26,
     "taxa_venda": 7.38,
-    "pu_compra": 2017.27,
-    "pu_venda": 1988.67,
-    "var_semana": 0.0
+    "pu_compra": 2020.93,
+    "pu_venda": 1989.73,
+    "var_semana": 0.1
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4370,9 +4357,9 @@
     "anos": 15.98,
     "taxa_compra": 7.23,
     "taxa_venda": 7.35,
-    "pu_compra": 1888.37,
-    "pu_venda": 1859.52,
-    "var_semana": 0.01
+    "pu_compra": 1891.79,
+    "pu_venda": 1860.51,
+    "var_semana": 0.11
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4380,9 +4367,9 @@
     "anos": 16.98,
     "taxa_compra": 7.21,
     "taxa_venda": 7.33,
-    "pu_compra": 1766.18,
-    "pu_venda": 1737.26,
-    "var_semana": 0.02
+    "pu_compra": 1769.37,
+    "pu_venda": 1738.18,
+    "var_semana": 0.11
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4390,9 +4377,9 @@
     "anos": 17.98,
     "taxa_compra": 7.19,
     "taxa_venda": 7.31,
-    "pu_compra": 1652.64,
-    "pu_venda": 1623.76,
-    "var_semana": 0.02
+    "pu_compra": 1655.62,
+    "pu_venda": 1624.62,
+    "var_semana": 0.11
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4400,9 +4387,9 @@
     "anos": 18.98,
     "taxa_compra": 7.18,
     "taxa_venda": 7.3,
-    "pu_compra": 1544.74,
-    "pu_venda": 1516.05,
-    "var_semana": 0.03
+    "pu_compra": 1547.53,
+    "pu_venda": 1516.86,
+    "var_semana": 0.1
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4410,19 +4397,19 @@
     "anos": 19.98,
     "taxa_compra": 7.17,
     "taxa_venda": 7.29,
-    "pu_compra": 1444.25,
-    "pu_venda": 1415.85,
-    "var_semana": 0.02
+    "pu_compra": 1446.85,
+    "pu_venda": 1416.6,
+    "var_semana": 0.09
    },
    {
     "tipo": "Tesouro Educa+",
     "vencimento": "2047-12-15",
     "anos": 20.98,
-    "taxa_compra": 7.17,
-    "taxa_venda": 7.29,
-    "pu_compra": 1348.35,
-    "pu_venda": 1320.37,
-    "var_semana": 0.02
+    "taxa_compra": 7.16,
+    "taxa_venda": 7.28,
+    "pu_compra": 1353.09,
+    "pu_venda": 1323.32,
+    "var_semana": 0.08
    },
    {
     "tipo": "Tesouro Educa+",
@@ -4430,48 +4417,48 @@
     "anos": 21.98,
     "taxa_compra": 7.16,
     "taxa_venda": 7.28,
-    "pu_compra": 1261.09,
-    "pu_venda": 1233.55,
-    "var_semana": 0.01
+    "pu_compra": 1263.37,
+    "pu_venda": 1234.21,
+    "var_semana": 0.08
    },
    {
     "tipo": "Tesouro IGPM+ com Juros Semestrais",
     "vencimento": "2031-01-01",
-    "anos": 4.03,
-    "taxa_compra": 7.61,
-    "taxa_venda": 7.73,
-    "pu_compra": 8254.82,
-    "pu_venda": 8222.06,
-    "var_semana": 0.0
+    "anos": 4.02,
+    "taxa_compra": 7.57,
+    "taxa_venda": 7.69,
+    "pu_compra": 8274.48,
+    "pu_venda": 8235.25,
+    "var_semana": -0.04
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2029-05-15",
-    "anos": 2.4,
-    "taxa_compra": 6.97,
-    "taxa_venda": 7.09,
-    "pu_compra": 4092.75,
-    "pu_venda": 4079.78,
-    "var_semana": -0.11
+    "anos": 2.39,
+    "taxa_compra": 6.92,
+    "taxa_venda": 7.04,
+    "pu_compra": 4104.6,
+    "pu_venda": 4086.43,
+    "var_semana": -0.12
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2032-08-15",
     "anos": 5.65,
-    "taxa_compra": 7.43,
-    "taxa_venda": 7.55,
-    "pu_compra": 3210.5,
-    "pu_venda": 3188.74,
-    "var_semana": -0.13
+    "taxa_compra": 7.39,
+    "taxa_venda": 7.51,
+    "pu_compra": 3223.08,
+    "pu_venda": 3197.12,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2035-05-15",
     "anos": 8.39,
-    "taxa_compra": 7.43,
-    "taxa_venda": 7.55,
-    "pu_compra": 2641.45,
-    "pu_venda": 2615.58,
+    "taxa_compra": 7.37,
+    "taxa_venda": 7.49,
+    "pu_compra": 2658.6,
+    "pu_venda": 2629.19,
     "var_semana": -0.09
    },
    {
@@ -4480,249 +4467,249 @@
     "anos": 13.65,
     "taxa_compra": 7.22,
     "taxa_venda": 7.34,
-    "pu_compra": 1864.04,
-    "pu_venda": 1834.99,
-    "var_semana": 0.03
+    "pu_compra": 1867.41,
+    "pu_venda": 1835.97,
+    "var_semana": 0.14
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2045-05-15",
-    "anos": 18.4,
+    "anos": 18.39,
     "taxa_compra": 7.16,
     "taxa_venda": 7.28,
-    "pu_compra": 1356.09,
-    "pu_venda": 1327.93,
-    "var_semana": 0.03
+    "pu_compra": 1358.54,
+    "pu_venda": 1328.63,
+    "var_semana": 0.08
    },
    {
     "tipo": "Tesouro IPCA+",
     "vencimento": "2050-08-15",
-    "anos": 23.65,
-    "taxa_compra": 7.17,
-    "taxa_venda": 7.29,
-    "pu_compra": 943.23,
-    "pu_venda": 918.26,
-    "var_semana": -0.05
+    "anos": 23.64,
+    "taxa_compra": 7.16,
+    "taxa_venda": 7.28,
+    "pu_compra": 947.01,
+    "pu_venda": 920.77,
+    "var_semana": 0.07
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2030-08-15",
-    "anos": 3.65,
-    "taxa_compra": 7.13,
-    "taxa_venda": 7.25,
-    "pu_compra": 4743.39,
-    "pu_venda": 4723.79,
-    "var_semana": -0.17
+    "anos": 3.64,
+    "taxa_compra": 7.08,
+    "taxa_venda": 7.2,
+    "pu_compra": 4759.08,
+    "pu_venda": 4733.4,
+    "var_semana": -0.15
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2032-08-15",
     "anos": 5.65,
-    "taxa_compra": 7.37,
-    "taxa_venda": 7.49,
-    "pu_compra": 4619.08,
-    "pu_venda": 4592.33,
-    "var_semana": -0.13
+    "taxa_compra": 7.33,
+    "taxa_venda": 7.45,
+    "pu_compra": 4635.61,
+    "pu_venda": 4602.87,
+    "var_semana": -0.11
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2035-05-15",
     "anos": 8.39,
-    "taxa_compra": 7.38,
-    "taxa_venda": 7.5,
-    "pu_compra": 4446.53,
-    "pu_venda": 4411.72,
-    "var_semana": -0.1
+    "taxa_compra": 7.33,
+    "taxa_venda": 7.45,
+    "pu_compra": 4468.24,
+    "pu_venda": 4427.57,
+    "var_semana": -0.09
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2037-05-15",
-    "anos": 10.4,
-    "taxa_compra": 7.32,
-    "taxa_venda": 7.44,
-    "pu_compra": 4402.46,
-    "pu_venda": 4362.6,
-    "var_semana": -0.07
+    "anos": 10.39,
+    "taxa_compra": 7.31,
+    "taxa_venda": 7.43,
+    "pu_compra": 4413.6,
+    "pu_venda": 4368.05,
+    "var_semana": 0.01
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2040-08-15",
     "anos": 13.65,
-    "taxa_compra": 7.24,
-    "taxa_venda": 7.36,
-    "pu_compra": 4418.65,
-    "pu_venda": 4371.97,
-    "var_semana": -0.01
+    "taxa_compra": 7.23,
+    "taxa_venda": 7.35,
+    "pu_compra": 4430.38,
+    "pu_venda": 4377.97,
+    "var_semana": 0.08
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2045-05-15",
-    "anos": 18.4,
-    "taxa_compra": 7.2,
-    "taxa_venda": 7.32,
-    "pu_compra": 4281.26,
-    "pu_venda": 4227.52,
-    "var_semana": 0.0
+    "anos": 18.39,
+    "taxa_compra": 7.19,
+    "taxa_venda": 7.31,
+    "pu_compra": 4293.33,
+    "pu_venda": 4234.02,
+    "var_semana": 0.05
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2050-08-15",
-    "anos": 23.65,
-    "taxa_compra": 7.2,
-    "taxa_venda": 7.32,
-    "pu_compra": 4286.15,
-    "pu_venda": 4227.37,
-    "var_semana": -0.04
+    "anos": 23.64,
+    "taxa_compra": 7.19,
+    "taxa_venda": 7.31,
+    "pu_compra": 4298.67,
+    "pu_venda": 4234.28,
+    "var_semana": 0.05
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2055-05-15",
     "anos": 28.39,
-    "taxa_compra": 7.16,
-    "taxa_venda": 7.28,
-    "pu_compra": 4194.63,
-    "pu_venda": 4132.46,
-    "var_semana": -0.04
+    "taxa_compra": 7.15,
+    "taxa_venda": 7.27,
+    "pu_compra": 4207.27,
+    "pu_venda": 4139.59,
+    "var_semana": 0.03
    },
    {
     "tipo": "Tesouro IPCA+ com Juros Semestrais",
     "vencimento": "2060-08-15",
     "anos": 33.65,
-    "taxa_compra": 7.19,
-    "taxa_venda": 7.31,
-    "pu_compra": 4216.75,
-    "pu_venda": 4152.76,
-    "var_semana": -0.04
+    "taxa_compra": 7.18,
+    "taxa_venda": 7.3,
+    "pu_compra": 4229.59,
+    "pu_venda": 4160.05,
+    "var_semana": 0.03
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2027-01-01",
-    "anos": 0.03,
-    "taxa_compra": 13.51,
-    "taxa_venda": 13.63,
-    "pu_compra": 996.98,
-    "pu_venda": 996.45,
-    "var_semana": -0.03
+    "anos": 0.02,
+    "taxa_compra": 13.48,
+    "taxa_venda": 13.6,
+    "pu_compra": 997.99,
+    "pu_venda": 996.96,
+    "var_semana": -0.06
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2028-01-01",
-    "anos": 1.03,
-    "taxa_compra": 13.56,
-    "taxa_venda": 13.68,
-    "pu_compra": 878.37,
-    "pu_venda": 876.98,
-    "var_semana": -0.01
+    "anos": 1.02,
+    "taxa_compra": 13.54,
+    "taxa_venda": 13.66,
+    "pu_compra": 879.41,
+    "pu_venda": 877.58,
+    "var_semana": -0.02
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2029-01-01",
     "anos": 2.03,
-    "taxa_compra": 13.55,
-    "taxa_venda": 13.67,
-    "pu_compra": 775.18,
-    "pu_venda": 773.15,
-    "var_semana": -0.16
+    "taxa_compra": 13.47,
+    "taxa_venda": 13.59,
+    "pu_compra": 777.06,
+    "pu_venda": 774.64,
+    "var_semana": -0.19
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2031-01-01",
-    "anos": 4.03,
-    "taxa_compra": 13.8,
-    "taxa_venda": 13.92,
-    "pu_compra": 596.86,
-    "pu_venda": 594.05,
-    "var_semana": -0.23
+    "anos": 4.02,
+    "taxa_compra": 13.69,
+    "taxa_venda": 13.81,
+    "pu_compra": 599.78,
+    "pu_venda": 596.65,
+    "var_semana": -0.26
    },
    {
     "tipo": "Tesouro Prefixado",
     "vencimento": "2032-01-01",
-    "anos": 5.03,
-    "taxa_compra": 13.91,
-    "taxa_venda": 14.03,
-    "pu_compra": 521.96,
-    "pu_venda": 518.95,
-    "var_semana": -0.26
+    "anos": 5.02,
+    "taxa_compra": 13.79,
+    "taxa_venda": 13.91,
+    "pu_compra": 525.25,
+    "pu_venda": 521.96,
+    "var_semana": -0.3
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2027-01-01",
-    "anos": 0.03,
+    "anos": 0.02,
     "taxa_compra": 13.66,
     "taxa_venda": 13.78,
-    "pu_compra": 1045.61,
-    "pu_venda": 1045.05,
-    "var_semana": 0.02
+    "pu_compra": 1046.67,
+    "pu_venda": 1045.59,
+    "var_semana": 0.01
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2029-01-01",
     "anos": 2.03,
-    "taxa_compra": 13.43,
-    "taxa_venda": 13.55,
-    "pu_compra": 992.43,
-    "pu_venda": 990.07,
-    "var_semana": -0.15
+    "taxa_compra": 13.35,
+    "taxa_venda": 13.47,
+    "pu_compra": 994.66,
+    "pu_venda": 991.81,
+    "var_semana": -0.18
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2031-01-01",
-    "anos": 4.03,
-    "taxa_compra": 13.76,
-    "taxa_venda": 13.88,
-    "pu_compra": 941.61,
-    "pu_venda": 937.97,
-    "var_semana": -0.27
+    "anos": 4.02,
+    "taxa_compra": 13.65,
+    "taxa_venda": 13.77,
+    "pu_compra": 945.48,
+    "pu_venda": 941.35,
+    "var_semana": -0.29
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2033-01-01",
     "anos": 6.03,
-    "taxa_compra": 13.97,
-    "taxa_venda": 14.09,
-    "pu_compra": 898.26,
-    "pu_venda": 893.74,
-    "var_semana": -0.29
+    "taxa_compra": 13.86,
+    "taxa_venda": 13.98,
+    "pu_compra": 902.93,
+    "pu_venda": 897.93,
+    "var_semana": -0.31
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2035-01-01",
-    "anos": 8.03,
-    "taxa_compra": 14.05,
-    "taxa_venda": 14.17,
-    "pu_compra": 866.96,
-    "pu_venda": 861.83,
-    "var_semana": -0.29
+    "anos": 8.02,
+    "taxa_compra": 13.91,
+    "taxa_venda": 14.03,
+    "pu_compra": 873.37,
+    "pu_venda": 867.74,
+    "var_semana": -0.34
    },
    {
     "tipo": "Tesouro Prefixado com Juros Semestrais",
     "vencimento": "2037-01-01",
     "anos": 10.03,
-    "taxa_compra": 14.02,
-    "taxa_venda": 14.14,
-    "pu_compra": 845.8,
-    "pu_venda": 840.22,
-    "var_semana": -0.3
+    "taxa_compra": 13.91,
+    "taxa_venda": 14.03,
+    "pu_compra": 851.43,
+    "pu_venda": 845.37,
+    "var_semana": -0.34
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2049-12-15",
     "anos": 22.98,
-    "taxa_compra": 7.25,
-    "taxa_venda": 7.37,
-    "pu_compra": 2101.09,
-    "pu_venda": 2075.03,
-    "var_semana": -0.03
+    "taxa_compra": 7.24,
+    "taxa_venda": 7.36,
+    "pu_compra": 2107.0,
+    "pu_venda": 2078.2,
+    "var_semana": 0.04
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
     "vencimento": "2054-12-15",
     "anos": 27.98,
-    "taxa_compra": 7.21,
-    "taxa_venda": 7.33,
-    "pu_compra": 1492.51,
-    "pu_venda": 1465.8,
-    "var_semana": -0.01
+    "taxa_compra": 7.2,
+    "taxa_venda": 7.32,
+    "pu_compra": 1497.39,
+    "pu_venda": 1468.71,
+    "var_semana": 0.07
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
@@ -4730,9 +4717,9 @@
     "anos": 32.98,
     "taxa_compra": 7.15,
     "taxa_venda": 7.27,
-    "pu_compra": 1068.2,
-    "pu_venda": 1043.23,
-    "var_semana": -0.02
+    "pu_compra": 1070.13,
+    "pu_venda": 1043.78,
+    "var_semana": 0.07
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
@@ -4740,9 +4727,9 @@
     "anos": 37.98,
     "taxa_compra": 7.14,
     "taxa_venda": 7.26,
-    "pu_compra": 759.81,
-    "pu_venda": 737.93,
-    "var_semana": -0.04
+    "pu_compra": 761.17,
+    "pu_venda": 738.32,
+    "var_semana": 0.05
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
@@ -4750,9 +4737,9 @@
     "anos": 42.98,
     "taxa_compra": 7.14,
     "taxa_venda": 7.26,
-    "pu_compra": 539.32,
-    "pu_venda": 520.89,
-    "var_semana": -0.05
+    "pu_compra": 540.3,
+    "pu_venda": 521.17,
+    "var_semana": 0.03
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
@@ -4760,9 +4747,9 @@
     "anos": 47.98,
     "taxa_compra": 7.15,
     "taxa_venda": 7.27,
-    "pu_compra": 381.55,
-    "pu_venda": 366.46,
-    "var_semana": -0.05
+    "pu_compra": 382.23,
+    "pu_venda": 366.66,
+    "var_semana": 0.02
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
@@ -4770,9 +4757,9 @@
     "anos": 52.98,
     "taxa_compra": 7.17,
     "taxa_venda": 7.29,
-    "pu_compra": 268.64,
-    "pu_venda": 256.59,
-    "var_semana": -0.05
+    "pu_compra": 269.12,
+    "pu_venda": 256.72,
+    "var_semana": 0.03
    },
    {
     "tipo": "Tesouro Renda+ Aposentadoria Extra",
@@ -4780,9 +4767,9 @@
     "anos": 57.98,
     "taxa_compra": 7.17,
     "taxa_venda": 7.29,
-    "pu_compra": 190.42,
-    "pu_venda": 180.87,
-    "var_semana": -0.05
+    "pu_compra": 190.76,
+    "pu_venda": 180.97,
+    "var_semana": 0.03
    },
    {
     "tipo": "Tesouro Selic",
@@ -4790,8 +4777,8 @@
     "anos": 0.19,
     "taxa_compra": 0.07,
     "taxa_venda": 0.08,
-    "pu_compra": 20571.38,
-    "pu_venda": 20560.46,
+    "pu_compra": 20592.42,
+    "pu_venda": 20570.9,
     "var_semana": 0.01
    },
    {
@@ -4800,19 +4787,19 @@
     "anos": 1.19,
     "taxa_compra": 0.04,
     "taxa_venda": 0.05,
-    "pu_compra": 20563.32,
-    "pu_venda": 20550.34,
+    "pu_compra": 20583.91,
+    "pu_venda": 20560.39,
     "var_semana": 0.0
    },
    {
     "tipo": "Tesouro Selic",
     "vencimento": "2029-03-01",
     "anos": 2.19,
-    "taxa_compra": 0.05,
-    "taxa_venda": 0.06,
-    "pu_compra": 20549.8,
-    "pu_venda": 20534.79,
-    "var_semana": 0.0
+    "taxa_compra": 0.06,
+    "taxa_venda": 0.07,
+    "pu_compra": 20569.72,
+    "pu_venda": 20544.17,
+    "var_semana": 0.01
    },
    {
     "tipo": "Tesouro Selic",
@@ -4820,8 +4807,8 @@
     "anos": 4.19,
     "taxa_compra": 0.11,
     "taxa_venda": 0.12,
-    "pu_compra": 20482.63,
-    "pu_venda": 20463.58,
+    "pu_compra": 20503.43,
+    "pu_venda": 20473.81,
     "var_semana": 0.0
    }
   ]
@@ -6437,64 +6424,70 @@
  },
  "noticias": [
   {
-   "titulo": "Sensação térmica no Rio pode chegar a 44°C e SP deve registrar novo recorde de calor",
+   "titulo": "França reforça segurança durante festas de fim de ano com temor de atos terroristas",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-e-sp-deve-registrar-novo-recorde-de-calor/",
-   "data": "2026-12-24T16:17:26+00:00"
+   "link": "https://www.infomoney.com.br/mundo/franca-reforca-seguranca-durante-festas-de-fim-de-ano-com-temor-de-atos-terroristas/",
+   "data": "2026-12-24T19:28:31+00:00"
   },
   {
-   "titulo": "Justiça holandesa manda suspender vendas de óculos inteligentes da Meta",
+   "titulo": "Khalifa Haftar, da Líbia, entrega o comando do leste do país dividido a filho",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/justica-holandesa-manda-suspender-vendas-de-oculos-inteligentes-da-meta/",
-   "data": "2026-12-24T16:12:19+00:00"
+   "link": "https://www.infomoney.com.br/mundo/khalifa-haftar-da-libia-entrega-o-comando-do-leste-do-pais-dividido-a-filho/",
+   "data": "2026-12-24T19:26:10+00:00"
   },
   {
-   "titulo": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro",
+   "titulo": "Ouro sobe e estende ganhos em sessão com liquidez limitada pelo feriado de Natal",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/celina-leao-empresa-para-socorrer-brb-sera-criada-por-decreto-ate-fim-de-dezembro/",
-   "data": "2026-12-24T16:07:18+00:00"
+   "link": "https://www.infomoney.com.br/mercados/ouro-sobe-e-estende-ganhos-em-sessao-com-liquidez-limitada-pelo-feriado-de-natal/",
+   "data": "2026-12-24T19:21:49+00:00"
   },
   {
-   "titulo": "Bolsas norte-americanas sobem após extensão da trégua comercial entre EUA e China",
+   "titulo": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
-   "data": "2026-12-24T16:04:06+00:00"
+   "link": "https://www.infomoney.com.br/brasil/pf-diz-que-paulo-guedes-ampliou-atuacao-em-empresa-investigada-apos-restricao-da-cvm/",
+   "data": "2026-12-24T19:20:12+00:00"
   },
   {
-   "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
+   "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
-   "data": "2026-12-24T16:00:00+00:00"
+   "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-24122026/",
+   "data": "2026-12-24T19:17:06+00:00"
   },
   {
-   "titulo": "Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil",
+   "titulo": "2026 de choques no mercado deixa Wall Street dividido sobre o que esperar para 2027",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/receita-federal-concurso-inscricoes-abertas-salarios-22-mil/",
-   "data": "2026-12-24T15:45:00+00:00"
+   "link": "https://www.infomoney.com.br/mercados/2026-de-choques-no-mercado-deixa-wall-street-dividido-sobre-o-que-esperar-para-2027/",
+   "data": "2026-12-24T19:15:00+00:00"
   },
   {
-   "titulo": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
+   "titulo": "Cancelamentos e atrasos em Guarulhos causam transtornos para passageiros",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/",
-   "data": "2026-12-24T15:41:52+00:00"
+   "link": "https://www.infomoney.com.br/brasil/cancelamentos-e-atrasos-em-guarulhos-causam-transtornos-para-passageiros/",
+   "data": "2026-12-24T19:15:00+00:00"
   },
   {
-   "titulo": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
+   "titulo": "Bitcoin se aproxima de US$ 50 mil com menor preocupação sobre “problema quântico”",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
-   "data": "2026-12-24T15:35:40+00:00"
+   "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
+   "data": "2026-12-24T19:05:29+00:00"
   },
   {
-   "titulo": "Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União",
+   "titulo": "Trump assina nova Farm Bill e associações de milho e soja dos EUA comemoram a medida",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/",
-   "data": "2026-12-24T15:20:46+00:00"
+   "link": "https://www.infomoney.com.br/mundo/trump-assina-nova-farm-bill-e-associacoes-de-milho-e-soja-dos-eua-comemoram-a-medida/",
+   "data": "2026-12-24T18:46:18+00:00"
   },
   {
-   "titulo": "SP terá ônibus sem cobradores aos sábados e domingos por causa da escala 5×2",
+   "titulo": "Trump deve sancionar em breve controles de exportação de chips, diz NBC News",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/sp-tera-onibus-sem-cobradores-aos-sabados-e-domingos-por-causa-da-escala-5x2/",
-   "data": "2026-12-24T15:19:30+00:00"
+   "link": "https://www.infomoney.com.br/mundo/trump-deve-sancionar-em-breve-controles-de-exportacao-de-chips-diz-nbc-news/",
+   "data": "2026-12-24T18:43:21+00:00"
+  },
+  {
+   "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
+   "data": "2026-12-24T17:28:00+00:00"
   },
   {
    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
@@ -6509,10 +6502,10 @@
    "data": "2026-12-24T13:28:00+00:00"
   },
   {
-   "titulo": "Equipe diversa na economia - O GLOBO",
+   "titulo": "Trabuco escolhe equipe com visões distintas para a economia do Lula 4 - Metrópoles",
    "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0dnaDBuUWlhaUZJY01rWlNZYnl2TW1HdVgxQnlsei1tZzVQV21lZ1N3YTFhRVBBd3NpdVV5SDI4MVlvb0tqWHBobWU0RjFoZE43ZmRNbEJNUzlyZW5faHlfTnZpMXdEZkdVTDk5VnBzUjgyd0JqWFp1VWJrOEVYV2ZLWEpudVFxcno4TFVBRTdmMVg30gGjAUFVX3lxTE0zSTU4T3hneHVnYW1JQXBlTW9KX1lnSFhJRE4wX0xlVU5yQmVPOUtKOWFHVWZpbE53NkJKX1dRN3Y2bHRGaHd4dmRma2JsV2FaOTVSbGx3UWR2NU1mRXNPTGFPWUloZU01TjVZTnZxSzZBZjk0SzhlZnl0blY5VGQzUTdQdmVreGRoM2FDR0VHZUNweTR5cHhobExqOVVuSEJ6RWs?oc=5",
-   "data": "2026-12-24T07:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDBxN0xSRlRXWU5xYjRHLXdHSHpLVGxuNGFVcWlIek9TZ0o2VzFGNXV3M2hCVHpUVjlQWXNJZWdyOW1BLTJRNGZyVmc3WFd4aURveXBoVFpqaXlhc0IxWV9wTy1uWFNNcHByeTVQbktHRWJWQ0JqZFE2NHdYYVUwOEhPSnhidFJhSXY5eTRYdkZyMWlJakpLRFFMY1J2Yk12RnBWU0FB?oc=5",
+   "data": "2026-12-24T07:30:00+00:00"
   },
   {
    "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Agência Brasil",
@@ -6545,18 +6538,6 @@
    "data": "2026-12-23T21:06:00+00:00"
   },
   {
-   "titulo": "Brasil supera 3 milhões de veículos vendidos pela primeira vez desde 2014; importados ganham espaço - VEJA",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUjRTZ1NyTW1zemVialNwWXZMekk2NHF1cHZHT19pLUk0akhYMk1iRGhLTEFNZ1JzVndpc1lXN0hmZmpreGs1bXFIYnBBaTVQRUZueEU0WmFVLXdoUjBnREtKM1FyM3VqRGJycllhWUU2NFBYYllTMGlLQ0VpcXlPZFR5QUtHbkR4ajNybl81dDdGQTg2WnhKSUl1bS1nemZUbmJYcnVkMkhULXBfTjMzME9USVFMS2RUM0ZWQ1lzUnEzZUU4SGV4OF9HUmxZSG8?oc=5",
-   "data": "2026-12-23T18:26:24+00:00"
-  },
-  {
-   "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdldBSHFpM09BbnIxTlhTVzRreVVtNmxJaGMzTWJUTVNVdzAwVnE2Yk9yZTlneEVOaHRtd0ZrMFQyWVdZMkhJUEdGVDZzdTk5TlRXRHRpcUJlTWRoZUxvUnV4aVFhRDVRR3dfenU5eTdYQ2g2ZWtWUWVPV0I0VHVtcEpYc1dDcjJ6RzRaYXBRcy1YWGhjeHlaOVJHcTgwU3RheVNKVUt0bGxPWnRTcG0xWGN3QjhpUQ?oc=5",
-   "data": "2026-12-23T18:22:00+00:00"
-  },
-  {
    "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
@@ -6587,10 +6568,22 @@
    "data": "2026-12-23T13:36:00+00:00"
   },
   {
+   "titulo": "Dólar cede a R$ 5,65 e Bolsa sobe após Trabuco confirmar equipe da Fazenda - UOL Economia",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDRaSzExTVVGRGJoTWttNVRMNDQtbUJvOHRoZV9UY1E3SXhzQWlIR3BPcUVydnFvek9RNlRDUUpfNnVYeHhlWjY3OTFkUllCOTBtWnBxbzYxbjJnVlg4VVNnNUNsX3oybEdEdGlHY2RGc0lCWUlGY1Nrc2tKUWVUQmhuNUx3Z184M3JyTUZPTjVjQzVCM09GQjlGaHJUUE9hMG1reVJHYmE2c2NObFdjUXhCNUU?oc=5",
+   "data": "2026-12-23T12:07:51+00:00"
+  },
+  {
    "titulo": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
    "data": "2026-12-23T10:27:00+00:00"
+  },
+  {
+   "titulo": "‘O Brasil ainda é uma economia poderosa’, afirma ex-CEO do Goldman Sachs - VEJA",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0tKM29KUFZqSUpPOHBCWjl3S0hsR2phUmNhMGNjZFBCQTFVSm1BNjhxaWJUNW0yS2ZJM21oQmFxYnpGYlF6MkFIZ0N0TzUyeVJUemV4eHVhd1BNcEtSTjExS1NGU0J0SkZ0RmtLUEVGQUxIVjhMRk1teHRxYUR6MXhaQUtSdHlFY0ZmMjJJU1BvUUJyZkFWWjdtaXlRYTZBdmQ0c1FJWXM?oc=5",
+   "data": "2026-12-23T08:00:31+00:00"
   },
   {
    "titulo": "Balanço 2023-2026: CNH do Brasil completa um ano com recorde histórico de habilitações e economia de R$ 8,2 bi para os cidadãos - www.gov.br",
@@ -6603,12 +6596,6 @@
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTjl1RzUxZklPM01ZRElMbzlGWllUNUcyWUpXeTFtMGN3UjhjZFFOWHBreGUwQVFoWEVZWjFiNTRqbHZsLTBIQ3dYRktYbEtGUldScGRYcmJfdGtiRWljQ0pwUTROeDJkVU4tSUZFY21tbmlDREN1aHVlUTV5ZXBVd001bnYzbUlBV2V2SFBqbnljQnJIb3lDbEUxVnNQQl9YcldxYklzTkFsNGZQSHByUGJFZVVIeEZlZmNEWHdTOG1jSFRGNFNuOC04YmlGQ0R6dXNGZWVn?oc=5",
    "data": "2026-12-22T23:35:00+00:00"
-  },
-  {
-   "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
-   "data": "2026-12-22T23:12:00+00:00"
   },
   {
    "titulo": "Governo vai rever regras para elevar tarifas e limitar a entrada de produtos estrangeiros no Brasil - O GLOBO",
@@ -10267,7 +10254,7 @@
    "p": 0.6,
    "v": 3.45,
    "vol": 322700,
-   "mc": 24006911,
+   "mc": 24008067,
    "s": "Energy Minerals",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/AZTE3.svg"
@@ -15525,7 +15512,7 @@
    "p": 2.75,
    "v": -4.51,
    "vol": 9200,
-   "mc": 38143558,
+   "mc": 36421798,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/NUTR3.svg"
@@ -16592,7 +16579,7 @@
    "p": 110.06,
    "v": 0.84,
    "vol": 5588,
-   "mc": 1502675043583.4084,
+   "mc": 1502609134060.0645,
    "s": "Finance",
    "tp": "bdr",
    "logo": "https://icons.brapi.dev/icons/H1SB34.svg"
@@ -17714,7 +17701,7 @@
    "p": 2.16,
    "v": -0.46,
    "vol": 3100,
-   "mc": 20235236,
+   "mc": 37219345,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/SNSY5.svg"
@@ -17824,7 +17811,7 @@
    "p": 32.26,
    "v": 0.03,
    "vol": 3000,
-   "mc": 2581395581,
+   "mc": 2566190253,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/COCE5.svg"
@@ -18308,7 +18295,7 @@
    "p": 7,
    "v": -4.11,
    "vol": 2400,
-   "mc": 152371227,
+   "mc": 341317441,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CRPG5.svg"
@@ -18539,7 +18526,7 @@
    "p": 0.61,
    "v": 5.17,
    "vol": 2208,
-   "mc": 24006911,
+   "mc": 24008067,
    "s": "Energy Minerals",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/AZTE3F.svg"
@@ -21036,7 +21023,7 @@
    "p": 29.2,
    "v": 4.29,
    "vol": 800,
-   "mc": 2581395581,
+   "mc": 2566190253,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/COCE3.svg"
@@ -21883,7 +21870,7 @@
    "p": 4.4,
    "v": 0,
    "vol": 500,
-   "mc": 20201376,
+   "mc": 58838471,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CEDO4.svg"
@@ -22752,7 +22739,7 @@
    "p": 41.39,
    "v": 3.32,
    "vol": 300,
-   "mc": 701632130,
+   "mc": 495218176,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/MTSA4.svg"
@@ -22818,7 +22805,7 @@
    "p": 33.5,
    "v": 0,
    "vol": 300,
-   "mc": 7200256765,
+   "mc": 6261233101,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/EKTR4.svg"
@@ -24303,7 +24290,7 @@
    "p": 7,
    "v": -4.11,
    "vol": 140,
-   "mc": 152371227,
+   "mc": 341317441,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CRPG5F.svg"
@@ -24842,7 +24829,7 @@
    "p": 1.79,
    "v": 19.33,
    "vol": 100,
-   "mc": 9673255,
+   "mc": 17756755,
    "s": "Consumer Durables",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/ESTR4.svg"
@@ -25018,7 +25005,7 @@
    "p": 28.24,
    "v": 8.28,
    "vol": 100,
-   "mc": 157278458,
+   "mc": 192279800,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CTKA4.svg"
@@ -26096,7 +26083,7 @@
    "p": 2.42,
    "v": -25.31,
    "vol": 53,
-   "mc": 38143558,
+   "mc": 36421798,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/NUTR3F.svg"
@@ -26349,7 +26336,7 @@
    "p": 33.52,
    "v": -2.84,
    "vol": 48,
-   "mc": 7200256765,
+   "mc": 6261233101,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/EKTR4F.svg"
@@ -26459,7 +26446,7 @@
    "p": 40,
    "v": 0,
    "vol": 46,
-   "mc": 701632130,
+   "mc": 495218176,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/MTSA4F.svg"
@@ -26503,7 +26490,7 @@
    "p": 32.26,
    "v": 4.44,
    "vol": 45,
-   "mc": 2581395581,
+   "mc": 2566190253,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/COCE5F.svg"
@@ -26899,7 +26886,7 @@
    "p": 4.4,
    "v": 0.46,
    "vol": 35,
-   "mc": 20201376,
+   "mc": 58838471,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CEDO4F.svg"
@@ -27922,7 +27909,7 @@
    "p": 1267.43,
    "v": 0.33,
    "vol": 18,
-   "mc": 850153907589.1342,
+   "mc": 747300099060.5547,
    "s": "Technology Services",
    "tp": "bdr",
    "logo": "https://icons.brapi.dev/icons/ACNB34.svg"
@@ -28186,7 +28173,7 @@
    "p": 7.01,
    "v": 7.68,
    "vol": 15,
-   "mc": 152371227,
+   "mc": 341317441,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CRPG6F.svg"
@@ -28615,7 +28602,7 @@
    "p": 2.23,
    "v": 1.36,
    "vol": 10,
-   "mc": 20235236,
+   "mc": 37219345,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/SNSY5F.svg"
@@ -28791,7 +28778,7 @@
    "p": 72.13,
    "v": 47.2,
    "vol": 10,
-   "mc": 701632130,
+   "mc": 495218176,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/BRAPI.svg"
@@ -29132,7 +29119,7 @@
    "p": 159.43,
    "v": 2.36,
    "vol": 8,
-   "mc": 319118857,
+   "mc": 1308387315,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/FRIO3F.svg"
@@ -29297,7 +29284,7 @@
    "p": 24,
    "v": -4.53,
    "vol": 7,
-   "mc": 157278458,
+   "mc": 192279800,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CTKA4F.svg"
@@ -29770,7 +29757,7 @@
    "p": 1.51,
    "v": 0,
    "vol": 5,
-   "mc": 9673255,
+   "mc": 17756755,
    "s": "Consumer Durables",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/ESTR4F.svg"
