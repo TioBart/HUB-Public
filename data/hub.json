@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T16:57:23.287317+00:00",
+ "atualizado": "2026-12-25T19:15:13.740271+00:00",
  "juros": {
   "meses": [
    "2025-01",
@@ -2594,10 +2594,10 @@
    },
    {
     "nome": "Bitcoin",
-    "valor": 49454.76,
+    "valor": 49379.55,
     "unidade": "US$",
     "casas": 0,
-    "var": 0.54
+    "var": 0.39
    }
   ],
   "acoes": [
@@ -3792,11 +3792,11 @@
      {
       "nome": "Dólar / yuan",
       "simbolo": "CNY=X",
-      "valor": 6.6702,
+      "valor": 6.6713,
       "unidade": "CN¥",
       "casas": 4,
-      "var": -0.52,
-      "var_mes": 0.09,
+      "var": -0.51,
+      "var_mes": 0.11,
       "serie": [
        6.664,
        6.664,
@@ -3820,7 +3820,7 @@
        6.7052,
        6.7052,
        6.7052,
-       6.6702
+       6.6713
       ]
      },
      {
@@ -3899,11 +3899,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 49454.76,
+      "valor": 49379.55,
       "unidade": "US$",
       "casas": 0,
-      "var": 0.54,
-      "var_mes": -18.09,
+      "var": 0.39,
+      "var_mes": -18.22,
       "serie": [
        60378.1992,
        60494.7109,
@@ -3935,17 +3935,17 @@
        47983.5195,
        46998.7852,
        49187.4961,
-       49454.7617
+       49379.5508
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1575.93,
+      "valor": 1573.0,
       "unidade": "US$",
       "casas": 0,
-      "var": 1.02,
-      "var_mes": -6.79,
+      "var": 0.83,
+      "var_mes": -6.97,
       "serie": [
        1690.769,
        1687.7418,
@@ -3977,7 +3977,7 @@
        1545.0103,
        1524.1122,
        1559.9957,
-       1575.9301
+       1573.0
       ]
      }
     ]
@@ -6426,76 +6426,76 @@
  },
  "noticias": [
   {
-   "titulo": "Japão aceita pagar recorde de US$ 10 bi para hospedar tropas dos EUA",
+   "titulo": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mundo/japao-aceita-pagar-recorde-de-us-10-bi-para-hospedar-tropas-dos-eua/",
-   "data": "2026-12-25T16:45:00+00:00"
+   "link": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
+   "data": "2026-12-25T19:15:00+00:00"
   },
   {
-   "titulo": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
+   "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/ataque-russo-mata-dois-em-meio-a-acusacoes-de-violacao-de-cessar-fogo-com-ucrania/",
-   "data": "2026-12-25T16:33:00+00:00"
+   "link": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
+   "data": "2026-12-25T18:55:10+00:00"
   },
   {
-   "titulo": "Brasil atrai US$ 87 bilhões em capital estrangeiro e vira 5º maior destino mundial - Gazeta do Povo",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeEZXME02Q0Jadkl0bkMxTENhcnhzWTRyNnJELVRiVFI0WlBTY2lFSDBoNGotYl9QS0dBUEs2SGZxbmJBbWlCQWs2TVFqSGVQWEpDN3ZMTEVBZ2hvcy1XamdpanRDbFQzRGZRcURCN3AtTGhXYlBnRzlOMXhyWkRSaDV4bDlqSFB6aEpUcE9ZcjRpRjBHNWdKSmFpOGRtU1Q3WW4wVFZyNFR0TXVhSFphNg?oc=5",
-   "data": "2026-12-25T16:27:00+00:00"
+   "titulo": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/sheikh-hasina-ex-premie-bangladesh-retorno-pena-de-morte/",
+   "data": "2026-12-25T18:30:09+00:00"
   },
   {
-   "titulo": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
+   "titulo": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mundo/trump-empregos-qualificados-terceirizacao-exterior-empresas/",
-   "data": "2026-12-25T16:11:00+00:00"
+   "link": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
+   "data": "2026-12-25T18:10:00+00:00"
   },
   {
-   "titulo": "Day trade: dominar a técnica basta? O que levou 200 traders ao Código Mental",
+   "titulo": "Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/day-trade-mentalidade-traders-nelson-lee-imersao-codigo-mental/",
-   "data": "2026-12-25T15:50:00+00:00"
+   "link": "https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/",
+   "data": "2026-12-25T17:52:26+00:00"
   },
   {
-   "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
+   "titulo": "Congresso chega ao fim da legislatura com 32% de avaliação negativa, diz Datafolha",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
-   "data": "2026-12-25T15:27:00+00:00"
+   "link": "https://www.infomoney.com.br/politica/avaliacao-negativa-congresso-datafolha-dezembro-2026/",
+   "data": "2026-12-25T17:45:20+00:00"
   },
   {
-   "titulo": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
+   "titulo": "Calor recorde em SP pressiona abastecimento, e Sabesp mobiliza caminhões-pipa",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/aeroporto-guarulhos-sem-cancelamentos-natal/",
-   "data": "2026-12-25T15:05:05+00:00"
+   "link": "https://www.infomoney.com.br/brasil/calor-recorde-sp-sabesp-economia-agua-caminhoes-pipa/",
+   "data": "2026-12-25T17:25:46+00:00"
   },
   {
-   "titulo": "Por que a geração do Spotify está comprando CDs?",
+   "titulo": "DF sanciona lei para reestruturar BRB; entenda como funcionará a nova estatal",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/business/por-que-geracao-spotify-esta-comprando-cds/",
-   "data": "2026-12-25T14:35:02+00:00"
+   "link": "https://www.infomoney.com.br/politica/brb-df-sanciona-lei-criacao-estatal-reestruturacao/",
+   "data": "2026-12-25T17:25:00+00:00"
   },
   {
-   "titulo": "Corinthians recebe aporte de R$ 40 mi da XP e quita parte de dívidas; débitos seguem",
+   "titulo": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/esportes/corinthians-xp-40-milhoes-pagamento-dividas/",
-   "data": "2026-12-25T14:03:32+00:00"
+   "link": "https://www.infomoney.com.br/mundo/ira-classifica-marinha-australiana-como-organizacao-terrorista-em-medida-reciproca/",
+   "data": "2026-12-25T17:15:00+00:00"
   },
   {
-   "titulo": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição",
+   "titulo": "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/expert-trader-xp-2027-destaques-edicao-2026/",
-   "data": "2026-12-25T14:00:00+00:00"
-  },
-  {
-   "titulo": "Natal com máximas de 33°C a 41°C: veja a previsão para as 27 capitais",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/natal-calor-previsao-tempo-27-capitais/",
-   "data": "2026-12-25T13:44:00+00:00"
+   "link": "https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/",
+   "data": "2026-12-25T17:00:00+00:00"
   },
   {
    "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
    "data": "2026-12-25T13:19:00+00:00"
+  },
+  {
+   "titulo": "Brasil é o 5º país que mais recebeu capital do exterior - Gazeta do Povo",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlZwdFZmMFhUTXZLTjJ6ZEhfc2hSLWdTbVZxazRGczdsLUl0dU52aC1TUy1tRUZQTnZfVUdVdHRLeDJSUEhBMjV6b2xGSHZEWFFXYUxBSlRLajM4TnBfOEQ3ZHFRWjdvc3dubE16Y3pJaVVqcmE4QVhBRmliblVENGFITUtucTV5R1o3MDZ2VmtaRXBieUZUcldieEd0RnhmMUUw?oc=5",
+   "data": "2026-12-25T12:26:00+00:00"
   },
   {
    "titulo": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global - Valor Econômico",
@@ -6522,6 +6522,12 @@
    "data": "2026-12-24T21:07:00+00:00"
   },
   {
+   "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira - Agência Brasil",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGZUMmlXS3dkQ3loYlg2OW1fQk9qUktUMWVxTmctY2NqM2g0Si1rNENtVkJsS2JFdGNrWmt5NEVGWVJOa09QNWJweFpBaExGaDBGcmY5VkRHRXNFUWM0R1J3ODBPVVJjLUQ2dWpxOE50SEZLYXU3V0c2UVNIUXRVMzg2U01YMkhUdWVuV0s0eUNEMDRlSFhTMW92SXZYMTNMbFdEMV95S3hpeTB5MEM4WWV5a1F6LTgzQUtYS1h0Z0duV2c?oc=5",
+   "data": "2026-12-24T20:38:00+00:00"
+  },
+  {
    "titulo": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
@@ -6534,22 +6540,10 @@
    "data": "2026-12-24T20:17:00+00:00"
   },
   {
-   "titulo": "As reformas de 2019 a 2022 mudaram a trajetória da produtividade do Brasil? - Instituto Liberal",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVY4bnlmdzUwMl81NXJfTV8wb2JEXzVDSDhLOHN6bWF4VXF1TDVVZmZFOFRIRC1aUzR5UEkyNk4zZC1nVlJTSDNTdjE0UGk0ZFRGVUVKcEgydVdyZGJPWmhCNzhwY25fYlRqZm4xMDNLanltNGxXVDZTNEhNbk9IbGo4eGJaWjh0eUIxb254ZlVRZGJUZGtDUjFXM2ZsN2Q4S05rU21KOFdJdlFLXzVET3BEbFpjck9EbkRUUXlEcU9aRWM?oc=5",
-   "data": "2026-12-24T18:38:48+00:00"
-  },
-  {
    "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/barcos-da-previdencia-fazem-mais-de-58-mil-atendimentos-em-2026",
    "data": "2026-12-24T17:28:00+00:00"
-  },
-  {
-   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
-   "data": "2026-12-24T15:06:00+00:00"
   },
   {
    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
@@ -6582,16 +6576,16 @@
    "data": "2026-12-23T18:22:00+00:00"
   },
   {
-   "titulo": "Brasil registra recorde de quase R$ 36 bilhões em receitas internacionais com serviços de telecomunicações e tecnologia - Governo Federal",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObG9tOG1hYjBtYmt6SU5UeEhtd2tsVkE3a3lIT3JmYlNsTDhyMUI3SFdtZ3YySl9mVkZFUHhnMUVMQll2OEpvc2FUc0tMNkdxWEhabWQzNGszSEh1d0xiN1RfZW50RVEwRXFhNXQ1a2RVMGhIZWhzRksxMFJ4ZThFUWJWbW9lZ1B6emRiTi1ZT3p5ZlRTelNldmYwenVnLVNhUzY4U2M5ajV0T3NySjJzaGdBTHc3aFhhLVlhbERJTjI5X0ljYUpUek5UUVRYR0NTU2tuWjVzUUZZOGVzdWZlMFpKMjV1a2VLUWJCMzhRS2NjNnVSTFZldVNDNFktTkhk?oc=5",
-   "data": "2026-12-23T17:26:00+00:00"
-  },
-  {
    "titulo": "MTE: 240 mil pessoas ainda não sacaram o abono salarial de 2026",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026",
    "data": "2026-12-23T14:40:00+00:00"
+  },
+  {
+   "titulo": "Brasil registra recorde de quase R$ 36 bilhões em receitas internacionais com serviços de telecomunicações e tecnologia - Governo Federal",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObG9tOG1hYjBtYmt6SU5UeEhtd2tsVkE3a3lIT3JmYlNsTDhyMUI3SFdtZ3YySl9mVkZFUHhnMUVMQll2OEpvc2FUc0tMNkdxWEhabWQzNGszSEh1d0xiN1RfZW50RVEwRXFhNXQ1a2RVMGhIZWhzRksxMFJ4ZThFUWJWbW9lZ1B6emRiTi1ZT3p5ZlRTelNldmYwenVnLVNhUzY4U2M5ajV0T3NySjJzaGdBTHc3aFhhLVlhbERJTjI5X0ljYUpUek5UUVRYR0NTU2tuWjVzUUZZOGVzdWZlMFpKMjV1a2VLUWJCMzhRS2NjNnVSTFZldVNDNFktTkhk?oc=5",
+   "data": "2026-12-23T12:26:00+00:00"
   },
   {
    "titulo": "Dólar cede a R$ 5,65 e Bolsa sobe após Trabuco confirmar equipe da Fazenda - UOL Economia",
@@ -6604,6 +6598,12 @@
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0tKM29KUFZqSUpPOHBCWjl3S0hsR2phUmNhMGNjZFBCQTFVSm1BNjhxaWJUNW0yS2ZJM21oQmFxYnpGYlF6MkFIZ0N0TzUyeVJUemV4eHVhd1BNcEtSTjExS1NGU0J0SkZ0RmtLUEVGQUxIVjhMRk1teHRxYUR6MXhaQUtSdHlFY0ZmMjJJU1BvUUJyZkFWWjdtaXlRYTZBdmQ0c1FJWXM?oc=5",
    "data": "2026-12-23T08:00:31+00:00"
+  },
+  {
+   "titulo": "Base em Daxing mostra como a China leva robôs e economia digital ao Brasil e à América Latina - Brasil de Fato",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVEFLcDVDSVpES0NreTJNU2xqQkdSVHp2OW10NEozVHJJX3dqdmppbXFaajk1cmxsSVpCc1otT0pDV1FIRmphemQtaWw2bjR0OEZUQ3hiOEpNaHRjZmVELUNYSEJsYjVITmNubEtjdllteHpFVFlDUGh6Vnh1cTRqcVk5Znk2V0s2d0tBWnIxejdmUTJWQUtXRmNVb0F5Z0dDMEYzYjZ5amF1UFh3ZmN4WkhLdFR4UnVnTUhCaUNTUnRxZV9RVFI0MXV0OHdPRGtWNjZv?oc=5",
+   "data": "2026-12-22T20:00:00+00:00"
   }
  ],
  "noticias_ativos": {
@@ -29165,7 +29165,7 @@
    "p": 210,
    "v": -2.03,
    "vol": 7,
-   "mc": 714133487452.1809,
+   "mc": 714190685433.6068,
    "s": "Finance",
    "tp": "bdr",
    "logo": "https://icons.brapi.dev/icons/I1BN34.svg"
