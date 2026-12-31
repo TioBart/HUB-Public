@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T17:38:53.870700+00:00",
+ "atualizado": "2026-12-31T20:28:26.240791+00:00",
  "juros": {
   "meses": [
    "2025-01",
@@ -2573,31 +2573,31 @@
    },
    {
     "nome": "S&P 500",
-    "valor": 7227.72,
+    "valor": 7262.97,
     "unidade": "pts",
     "casas": 0,
-    "var": -1.41
+    "var": -0.93
    },
    {
     "nome": "Petróleo Brent",
-    "valor": 89.99,
+    "valor": 90.16,
     "unidade": "US$",
     "casas": 2,
-    "var": 3.4
+    "var": 3.6
    },
    {
     "nome": "Ouro",
-    "valor": 3593.7,
+    "valor": 3587.8,
     "unidade": "US$",
     "casas": 2,
-    "var": 1.7
+    "var": 1.53
    },
    {
     "nome": "Bitcoin",
-    "valor": 49156.11,
+    "valor": 49242.74,
     "unidade": "US$",
     "casas": 0,
-    "var": -1.57
+    "var": -1.39
    }
   ],
   "acoes": [
@@ -2796,11 +2796,11 @@
      {
       "nome": "S&P 500",
       "simbolo": "^GSPC",
-      "valor": 7227.72,
+      "valor": 7262.97,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.41,
-      "var_mes": -1.59,
+      "var": -0.93,
+      "var_mes": -1.11,
       "serie": [
        7344.73,
        7404.2002,
@@ -2824,17 +2824,17 @@
        7418.9702,
        7393.3999,
        7331.4399,
-       7227.7202
+       7262.9702
       ]
      },
      {
       "nome": "Nasdaq",
       "simbolo": "^IXIC",
-      "valor": 24317.873,
+      "valor": 24484.094,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.67,
-      "var_mes": -0.66,
+      "var": -0.99,
+      "var_mes": 0.02,
       "serie": [
        24479.2109,
        24800.0508,
@@ -2858,17 +2858,17 @@
        25090.6309,
        24936.3301,
        24729.8203,
-       24317.873
+       24484.0938
       ]
      },
      {
       "nome": "Dow Jones",
       "simbolo": "^DJI",
-      "valor": 49303.46,
+      "valor": 49498.38,
       "unidade": "pts",
       "casas": 0,
-      "var": -1.32,
-      "var_mes": -2.99,
+      "var": -0.93,
+      "var_mes": -2.61,
       "serie": [
        50823.7305,
        50935.3281,
@@ -2892,17 +2892,17 @@
        50481.9219,
        50455.9414,
        49962.5117,
-       49303.4609
+       49498.3789
       ]
      },
      {
       "nome": "VIX (volatilidade)",
       "simbolo": "^VIX",
-      "valor": 18.65,
+      "valor": 18.07,
       "unidade": "pts",
       "casas": 2,
-      "var": 10.88,
-      "var_mes": -15.07,
+      "var": 7.43,
+      "var_mes": -17.71,
       "serie": [
        21.96,
        19.26,
@@ -2926,7 +2926,7 @@
        15.43,
        15.55,
        16.82,
-       18.65
+       18.07
       ]
      }
     ]
@@ -3223,11 +3223,11 @@
      {
       "nome": "IPC (México)",
       "simbolo": "^MXX",
-      "valor": 70619.52,
+      "valor": 70632.61,
       "unidade": "pts",
       "casas": 0,
-      "var": -0.02,
-      "var_mes": -1.85,
+      "var": 0.0,
+      "var_mes": -1.83,
       "serie": [
        71948.0,
        71686.2578,
@@ -3251,7 +3251,7 @@
        71043.25,
        70801.2031,
        70631.0469,
-       70619.5234
+       70632.6094
       ]
      }
     ]
@@ -3262,11 +3262,11 @@
      {
       "nome": "Treasury 3 meses",
       "simbolo": "^IRX",
-      "valor": 4.3,
+      "valor": 4.307,
       "unidade": "%",
       "casas": 2,
-      "var": -0.07,
-      "var_mes": 3.69,
+      "var": 0.09,
+      "var_mes": 3.86,
       "serie": [
        4.147,
        4.207,
@@ -3290,17 +3290,17 @@
        4.31,
        4.325,
        4.303,
-       4.3
+       4.307
       ]
      },
      {
       "nome": "Treasury 5 anos",
       "simbolo": "^FVX",
-      "valor": 5.016,
+      "valor": 5.031,
       "unidade": "%",
       "casas": 2,
-      "var": 3.0,
-      "var_mes": 5.47,
+      "var": 3.31,
+      "var_mes": 5.78,
       "serie": [
        4.756,
        4.887,
@@ -3324,17 +3324,17 @@
        4.87,
        4.896,
        4.87,
-       5.016
+       5.031
       ]
      },
      {
       "nome": "Treasury 10 anos",
       "simbolo": "^TNX",
-      "valor": 5.185,
+      "valor": 5.2,
       "unidade": "%",
       "casas": 2,
-      "var": 2.55,
-      "var_mes": 5.32,
+      "var": 2.85,
+      "var_mes": 5.63,
       "serie": [
        4.923,
        5.054,
@@ -3358,17 +3358,17 @@
        5.036,
        5.064,
        5.056,
-       5.185
+       5.2
       ]
      },
      {
       "nome": "Treasury 30 anos",
       "simbolo": "^TYX",
-      "valor": 5.569,
+      "valor": 5.5810003,
       "unidade": "%",
       "casas": 2,
-      "var": 1.79,
-      "var_mes": 5.06,
+      "var": 2.01,
+      "var_mes": 5.28,
       "serie": [
        5.301,
        5.415,
@@ -3392,7 +3392,7 @@
        5.438,
        5.46,
        5.471,
-       5.569
+       5.581
       ]
      }
     ]
@@ -3403,11 +3403,11 @@
      {
       "nome": "Petróleo Brent (US$/barril)",
       "simbolo": "BZ=F",
-      "valor": 89.99,
+      "valor": 90.16,
       "unidade": "US$",
       "casas": 2,
-      "var": 3.4,
-      "var_mes": -5.93,
+      "var": 3.6,
+      "var_mes": -5.75,
       "serie": [
        95.66,
        94.79,
@@ -3431,17 +3431,17 @@
        90.15,
        89.37,
        87.03,
-       89.99
+       90.16
       ]
      },
      {
       "nome": "Petróleo WTI (US$/barril)",
       "simbolo": "CL=F",
-      "valor": 80.94,
+      "valor": 80.7,
       "unidade": "US$",
       "casas": 2,
-      "var": 6.0,
-      "var_mes": -1.77,
+      "var": 5.68,
+      "var_mes": -2.06,
       "serie": [
        82.4,
        86.41,
@@ -3465,17 +3465,17 @@
        79.89,
        78.93,
        76.36,
-       80.94
+       80.7
       ]
      },
      {
       "nome": "Ouro (US$/onça)",
       "simbolo": "GC=F",
-      "valor": 3593.7,
+      "valor": 3587.8,
       "unidade": "US$",
       "casas": 2,
-      "var": 1.7,
-      "var_mes": -1.97,
+      "var": 1.53,
+      "var_mes": -2.13,
       "serie": [
        3665.8,
        3627.7,
@@ -3499,17 +3499,17 @@
        3603.1001,
        3564.2,
        3533.6001,
-       3593.7
+       3587.8
       ]
      },
      {
       "nome": "Prata (US$/onça)",
       "simbolo": "SI=F",
-      "valor": 42.77,
+      "valor": 42.665,
       "unidade": "US$",
       "casas": 2,
-      "var": 6.2,
-      "var_mes": -0.34,
+      "var": 5.94,
+      "var_mes": -0.59,
       "serie": [
        42.918,
        42.798,
@@ -3533,17 +3533,17 @@
        41.553,
        41.133,
        40.274,
-       42.77
+       42.665
       ]
      },
      {
       "nome": "Cobre (US$/libra)",
       "simbolo": "HG=F",
-      "valor": 6.048,
+      "valor": 6.035,
       "unidade": "US$",
       "casas": 3,
-      "var": 11.33,
-      "var_mes": 10.73,
+      "var": 11.09,
+      "var_mes": 10.49,
       "serie": [
        5.462,
        5.504,
@@ -3567,7 +3567,7 @@
        5.395,
        5.378,
        5.4325,
-       6.048
+       6.035
       ]
      },
      {
@@ -3606,11 +3606,11 @@
      {
       "nome": "Soja (US¢/bushel)",
       "simbolo": "ZS=F",
-      "valor": 1269.75,
+      "valor": 1268.75,
       "unidade": "US¢",
       "casas": 2,
-      "var": 0.28,
-      "var_mes": 0.69,
+      "var": 0.2,
+      "var_mes": 0.61,
       "serie": [
        1261.0,
        1271.0,
@@ -3634,17 +3634,17 @@
        1256.75,
        1265.75,
        1266.25,
-       1269.75
+       1268.75
       ]
      },
      {
       "nome": "Milho (US¢/bushel)",
       "simbolo": "ZC=F",
-      "valor": 443.25,
+      "valor": 441.75,
       "unidade": "US¢",
       "casas": 2,
-      "var": -0.17,
-      "var_mes": 0.62,
+      "var": -0.51,
+      "var_mes": 0.28,
       "serie": [
        440.5,
        446.0,
@@ -3668,7 +3668,7 @@
        437.5,
        445.75,
        444.0,
-       443.25
+       441.75
       ]
      },
      {
@@ -3713,11 +3713,11 @@
      {
       "nome": "Índice do dólar (DXY)",
       "simbolo": "DX-Y.NYB",
-      "valor": 107.388,
+      "valor": 107.466,
       "unidade": "pts",
       "casas": 2,
-      "var": 0.36,
-      "var_mes": 2.87,
+      "var": 0.44,
+      "var_mes": 2.95,
       "serie": [
        104.39,
        104.72,
@@ -3741,17 +3741,17 @@
        106.4,
        106.81,
        107.0,
-       107.388
+       107.466
       ]
      },
      {
       "nome": "Euro / dólar",
       "simbolo": "EURUSD=X",
-      "valor": 1.0546,
+      "valor": 1.0543,
       "unidade": "US$",
       "casas": 4,
-      "var": -0.78,
-      "var_mes": -3.54,
+      "var": -0.81,
+      "var_mes": -3.57,
       "serie": [
        1.0933,
        1.0883,
@@ -3775,17 +3775,17 @@
        1.0698,
        1.0676,
        1.0629,
-       1.0546
+       1.0543
       ]
      },
      {
       "nome": "Dólar / iene",
       "simbolo": "JPY=X",
-      "valor": 162.857,
+      "valor": 162.939,
       "unidade": "¥",
       "casas": 2,
-      "var": 0.07,
-      "var_mes": 2.07,
+      "var": 0.12,
+      "var_mes": 2.12,
       "serie": [
        159.561,
        159.611,
@@ -3809,17 +3809,17 @@
        161.907,
        162.583,
        162.736,
-       162.857
+       162.939
       ]
      },
      {
       "nome": "Dólar / yuan",
       "simbolo": "CNY=X",
-      "valor": 6.6536,
+      "valor": 6.6543,
       "unidade": "CN¥",
       "casas": 4,
-      "var": -0.77,
-      "var_mes": -0.16,
+      "var": -0.76,
+      "var_mes": -0.15,
       "serie": [
        6.664,
        6.664,
@@ -3843,7 +3843,7 @@
        6.7052,
        6.7052,
        6.7052,
-       6.6536
+       6.6543
       ]
      },
      {
@@ -3883,11 +3883,11 @@
      {
       "nome": "Dólar / peso mexicano",
       "simbolo": "MXN=X",
-      "valor": 20.0338,
+      "valor": 20.037,
       "unidade": "MXN",
       "casas": 4,
-      "var": 0.64,
-      "var_mes": 2.01,
+      "var": 0.66,
+      "var_mes": 2.02,
       "serie": [
        19.6399,
        19.6794,
@@ -3911,7 +3911,7 @@
        19.8605,
        19.8914,
        19.906,
-       20.0338
+       20.037
       ]
      }
     ]
@@ -3922,11 +3922,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 49156.11,
+      "valor": 49242.74,
       "unidade": "US$",
       "casas": 0,
-      "var": -1.57,
-      "var_mes": -17.43,
+      "var": -1.39,
+      "var_mes": -17.29,
       "serie": [
        59535.6602,
        59621.582,
@@ -3959,17 +3959,17 @@
        48965.0312,
        48033.0781,
        49938.2031,
-       49156.1094
+       49242.7383
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1582.0,
+      "valor": 1585.46,
       "unidade": "US$",
       "casas": 0,
-      "var": -0.79,
-      "var_mes": -4.87,
+      "var": -0.57,
+      "var_mes": -4.67,
       "serie": [
        1663.0746,
        1661.6531,
@@ -4002,7 +4002,7 @@
        1572.8896,
        1536.2314,
        1594.5569,
-       1582.0
+       1585.46
       ]
      }
     ]
@@ -6451,10 +6451,64 @@
  },
  "noticias": [
   {
-   "titulo": "ONS prepara novas medidas para controlar excedente de energia - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEdxR1M1bDZzZ3FEbEJpQ3I4Q2pPRWdUSnlwTVBHazFPam0zLVp3LXpuN0FSQ3RIdGRyeTdrWktGMXU3OHBTdUt4Zm9Gd3BVRmpoZG10V3ZWTm11RXp3QlYwLXJjMHdCdG9jTkVxQXhvc3NQRUhQVG5mOFJvMTRsVHlOQ2EwZ2J6N1N5VThEaHhPZEhhdGk0STNpd0JCMmQ3emlDTk0zVzU5bmE4aDNBTDFGYjE3TVd4QVY0?oc=5",
-   "data": "2026-12-31T17:12:00+00:00"
+   "titulo": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
+   "data": "2026-12-31T20:17:00+00:00"
+  },
+  {
+   "titulo": "Cuba: Veículos militares e soldados ocupam ruas da capital dias após ataque dos EUA",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/cuba-veiculos-militares-e-soldados-ocupam-ruas-da-capital-dias-apos-ataque-dos-eua/",
+   "data": "2026-12-31T19:44:00+00:00"
+  },
+  {
+   "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+   "data": "2026-12-31T19:44:00+00:00"
+  },
+  {
+   "titulo": "Gleisi Hoffmann revela cirurgia para retirar tumor e quimioterapia: ‘Volto à ativa’",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/gleisi-hoffmann-revela-cirurgia-para-retirar-tumor-e-quimioterapia-volto-a-ativa/",
+   "data": "2026-12-31T19:24:00+00:00"
+  },
+  {
+   "titulo": "De volta ao passado: 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/de-volta-ao-passado-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda/",
+   "data": "2026-12-31T18:57:00+00:00"
+  },
+  {
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "fonte": "Agência Brasil",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "data": "2026-12-31T18:47:00+00:00"
+  },
+  {
+   "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+   "data": "2026-12-31T18:27:00+00:00"
+  },
+  {
+   "titulo": "Britânico Tyson Fury é o boxeador com maior faturamento em 2026: R$ 697 milhões",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/business/britanico-tyson-fury-e-o-boxeador-com-maior-faturamento-em-2026-r-697-milhoes/",
+   "data": "2026-12-31T18:15:00+00:00"
+  },
+  {
+   "titulo": "“Homem Marlboro”, Peter Walker morre aos 99 anos",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/homem-marlboro-peter-walker-morre-aos-99-anos/",
+   "data": "2026-12-31T18:00:13+00:00"
+  },
+  {
+   "titulo": "Papa Leão XIV encerra 2026 com apelo à educação de crianças e jovens",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/papa-leao-xiv-encerra-2026-com-apelo-a-educacao-de-criancas-e-jovens/",
+   "data": "2026-12-31T17:42:29+00:00"
   },
   {
    "titulo": "ONS prepara novas medidas para controlar excedente de energia",
@@ -6487,54 +6541,6 @@
    "data": "2026-12-31T16:36:43+00:00"
   },
   {
-   "titulo": "Pedidos de auxílio-desemprego nos EUA sobem 6 mil e chegam a 188 mil",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
-   "data": "2026-12-31T16:19:00+00:00"
-  },
-  {
-   "titulo": "Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/murilo-galdino-meta-e-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento/",
-   "data": "2026-12-31T16:06:00+00:00"
-  },
-  {
-   "titulo": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/",
-   "data": "2026-12-31T15:55:00+00:00"
-  },
-  {
-   "titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/",
-   "data": "2026-12-31T15:48:00+00:00"
-  },
-  {
-   "titulo": "Japão recebe 2027 com show de 2.027 drones; veja imagens",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mundo/japao-recebe-2027-com-show-de-2-027-drones-veja-imagens/",
-   "data": "2026-12-31T15:45:22+00:00"
-  },
-  {
-   "titulo": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
-   "data": "2026-12-31T15:35:00+00:00"
-  },
-  {
-   "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mundo/isolados-por-dias-sobreviventes-revelam-avalanche-que-deixou-65-mortos-no-himalaia/",
-   "data": "2026-12-31T15:24:30+00:00"
-  },
-  {
-   "titulo": "Mulher de Diógenes nega salto ao mar: ‘Não pulamos, fomos arremessados’",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/mulher-de-diogenes-nega-salto-ao-mar-nao-pulamos-fomos-arremessados/",
-   "data": "2026-12-31T15:14:00+00:00"
-  },
-  {
    "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
@@ -6559,9 +6565,9 @@
    "data": "2026-12-31T13:29:13+00:00"
   },
   {
-   "titulo": "Lula quer ampliar investimentos no Brasil e levar a economia a pelo menos 8º lugar no mundo Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "titulo": "Lula quer ampliar investimentos no Brasil e levar a economia a pelo menos 8º lugar no mundo - UOL Notícias",
    "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQczNJamFLN3FQZlJzMVhuSUFMNmJ4U3cxNTF1U2lfcHl1ZldXdXJPaWRMNWhWdjAzRzljOVV5c3NJZXQxc28wRGpCc0hENzZhSE5qQnVaSWhQWGcxUW9QMExrYmZXMEVFSjBFME1aZ2F5R2pIVFJxMFRyZFh4bnFSRXhpcTY4djNIcDAteDB5eGpFMXNRYWFjOGhpTlBhT3BNZUwwbWJjalgzMmV1b0hjamFDcEtSWW1HY2JMX3ljWGFURDRPWUNkWG9ySU0yUHZsUmd6TXlvWFdhQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV05HcGM5YjFtczBreFAzUTBtMEZJbkJtSzdhZEFwU3ZuQUdIZTlLdjRUZTdZS0MyT1JaZkNhSFRRbjNkZjVhS2dFZW1WaFpIbDFYUVdnM2NpSzA4MWphS2ViTUlJY0ZNRFBXV3ZXTXVtRzVsTDZOQVVnVkh6bFYxUzhQb25ycDVyU0ZvTXJpbE9DS2JManYtV2VtOTZKUzZCS1FPeDc0WGZpcjBqRDB5c2JlQllvVW1aTExrUEJFcGk5a2Uyb3FSZU9Pblo1WTg5U1NoRmxqUEF5ZnB6VU1mRWttN2Uxc3ctc0hpTjhzRQ?oc=5",
    "data": "2026-12-31T00:57:00+00:00"
   },
   {
@@ -6569,6 +6575,12 @@
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
    "data": "2026-12-31T00:22:00+00:00"
+  },
+  {
+   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão - Agência Brasil",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDd2YkRIeGxKdDNQWFFUMW1WOUlJbTM1LTRaZ2pjNGhna01XVlhYQzQyZE5iMFJNLXRoYW9yNUczT1dyMlZfZHR3bFRzbEREWnVHMjM1U2VJa2xTRVllU1FWRXgxTGNadC1RVmFIbmpDUEk2bHpFTk12ZXJpVnFUa1B0QVo3ODg4VFpfR3dmbGEyYjdMcEx6S1VRcHhRQVh0WFlLYksycGFNRjhHRjVoZ0YtU3BORFdFWmpUWk9JSzlCdHNm?oc=5",
+   "data": "2026-12-30T22:51:00+00:00"
   },
   {
    "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
@@ -6595,34 +6607,22 @@
    "data": "2026-12-30T19:51:00+00:00"
   },
   {
-   "titulo": "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
-   "data": "2026-12-30T17:04:00+00:00"
-  },
-  {
-   "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-   "fonte": "Agência Brasil",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-   "data": "2026-12-30T16:15:00+00:00"
-  },
-  {
-   "titulo": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020 - UOL Economia",
+   "titulo": "Brasil fecha 12.751 vagas com carteira assinada em novembro, pior resultado da série histórica - O GLOBO",
    "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUp4dmFHa3NjVkswVVo1QzJwLXlFQ3EtQWNIcmk3MDBoSnp1eXpGNmN4Q3AySmJlZ0hHS29jclpxVUdOQTFzYU8tZGkxS3dpRGY1dGNYRl9DMlBJZlNicjVHZzlZVUxjWGtHcUd1SXFzOGU3bTFCT3dZZmxOUlVYWkZpX25DLVRPX0g3NzR6RjdCUE1ESGQ3T1p5TnhEM012SFRmaE02bHNuU0RHajNkUTdtVng3MFplVmV0dUJVZ1A?oc=5",
-   "data": "2026-12-30T13:37:35+00:00"
-  },
-  {
-   "titulo": "Incerteza com economia recua 7 pontos em dezembro, diz FGV - Valor Econômico",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUxyR2RRa2ZOaTRVZzhWT3FFQjJLdl9xUUlHSnBmRXVPVTYta2R1a0dKNjhoZE1rTUNsUGI2VnhqQmJHellSdWZvdEFnM1JjTEJlMWN3TlIyNEJDYmNpX1pvdEowdENuSWlhZkNQWDhFQVl3eVc2ZmE4R3pqMHM5UW85S0Nxa005QUtQQkhmWFJWUEFTT1FCV0FNa2lMWE1SWS1xdXJHRVFaTUdUTkR3WHliVdIBwgFBVV95cUxPbXlFX1phbHRHUTFCNVB6UXpkV2p5Z0pVZkNvVGktT0lVODBDRlhOY1V6M1JPcW5lVHZvRjF4TExfUUNBMk5UekJlU3prY1JON3VSc2V4NnNnV2NrNXdscWhwSVdhNllQOVBCNFJHeDI1bm1sSnJWQXdLX0J4dV9hekZLZ0ZuU3hPVHI1aFdkUkFUVFFxRXVpOHFRV2tUemJaTUp2aWRIWm05Q016c1RXX1EtWW1yVHBfTHhRUm5oZGQ2Zw?oc=5",
-   "data": "2026-12-30T12:16:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWVE0bjZ1WDZ2N0piMHh6MWk1YVdRWXhwc1BqQXZ4d3NHVE5uTDFvMGlIWFVWd1l3YW9ldEpWUlNwUjFZQjRXMGxDa3BPN0lUaTVzU0FWejN4VFdUckFZc1BnU2ZQakZCRUwzamR0dWlEbThxMmtlNU9NVTRMTEpUb2RndDZlMjdBQ19MNDJaVGlDT09sbUFHZVF3b2RwTm9KQ3hhWTZZMVRyUjd3THpNVXZ2ZW81aTJETVFsUGpRZERVMl9uLTFCdHJVLXB5dFhsQUxob29ROFdTQVdncFNDR0NzODZ4Z9IB9AFBVV95cUxPZkVCWGgxeW9ydWhjQjBHaVRVM1ZkRWhCZ0tyT0c2YTVNZThxeDYwN1RidVdJRVZEaXFzTzFoNkF0em5mUzVxZy1GeTRyLVMxVFlrS0lyLVZSVVBySXZMNGltZC1HeVZDRU9vRmI3ZnQ5TTZPSGpsV2hPanRKMjY4YWExczhTUVVNYUlOSUFOb3ZVZjFRbUlCdzJKUXlvbW5FTUh4VVB4N2d3OGRmSXVVVnEzbVlLb1ozRlJQYlg3T0VGdXFjazUzYjhSREZ0cjE1eE5XWS1xdEQ4RFZmSnVHdHQ4NTZ5anVvS0JYX2ZkeXY3REVk?oc=5",
+   "data": "2026-12-30T13:41:11+00:00"
   },
   {
    "titulo": "O conglomerado secreto que domina a economia de Cuba - BBC",
    "fonte": "Google Notícias",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Yek5vNE5DdkRuamxFVnFwWjFvaThPVkZGZkstZ0lLaFdZbHgzRHhlZWJELVBrTVJHakNpTy05RTlxbDNndzhZNW9uNTdNNHp0c2F3aTVlUmE4d21tVHNORC1zONIBaEFVX3lxTFBwX1lnWWJpSmtlVG54NmxvcmNEcVh5YXVEcjlrMTJUUE5KdTZUT25jX3pHb0pfZmN2UWNHVjI2c1Z3M3VPM2tTYUdvXzhKUENnMWZsT3dnR1ZtOV8tQ1JJWDMwREtPdUlU?oc=5",
    "data": "2026-12-30T10:56:10+00:00"
+  },
+  {
+   "titulo": "\"O Brasil precisa trocar o projeto de poder pelo de crescimento\", diz fundador do RenovaBR - NeoFeed",
+   "fonte": "Google Notícias",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU19Ud0Q3YTczeTFGSlRRaTNFS2RFRDNldHV3T0l1M2FrZVQ1b3RWR0FMLW1hMzUzVThPM3lqeVJnM0NKSW8tWXVzRGRJOVd5TXkwX0NQZm5NUV91eHFmeVF6N2VvU0UtaDNkeExWT0ctSDAyV0pSay10VVhOdkJhX3YwZUVOWm04S1UxSnk5YngxVVFMbFBvYldIMFRrdTFqd2NHS1M5c1ZnSllIU3pHSmswakZYWlZZYmxrMA?oc=5",
+   "data": "2026-12-29T10:50:00+00:00"
   },
   {
    "titulo": "Mercado refaz projeções e passa a ver ‘recessão técnica’ no Brasil no fim deste ano - Estadão",
@@ -14417,7 +14417,7 @@
    "p": 35.75,
    "v": 0,
    "vol": 13400,
-   "mc": 2973351010,
+   "mc": 2958145682,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/COCE5.svg"
@@ -16727,7 +16727,7 @@
    "p": 2.71,
    "v": -3.9,
    "vol": 4700,
-   "mc": 37348898,
+   "mc": 35892027,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/NUTR3.svg"
@@ -17222,7 +17222,7 @@
    "p": 6.9,
    "v": 0.73,
    "vol": 3800,
-   "mc": 151137004,
+   "mc": 340083219,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CRPG5.svg"
@@ -18245,7 +18245,7 @@
    "p": 40.97,
    "v": -1.61,
    "vol": 2300,
-   "mc": 699855677,
+   "mc": 493441724,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/MTSA4.svg"
@@ -18553,7 +18553,7 @@
    "p": 4.5,
    "v": 0.22,
    "vol": 2000,
-   "mc": 20744807,
+   "mc": 59267761,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CEDO4.svg"
@@ -22623,7 +22623,7 @@
    "p": 2.18,
    "v": 0,
    "vol": 300,
-   "mc": 20336406,
+   "mc": 37320515,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/SNSY5.svg"
@@ -23481,7 +23481,7 @@
    "p": 34.5,
    "v": 2.99,
    "vol": 200,
-   "mc": 7302135061,
+   "mc": 6363111397,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/EKTR4.svg"
@@ -24361,7 +24361,7 @@
    "p": 6.91,
    "v": 4.54,
    "vol": 125,
-   "mc": 151137004,
+   "mc": 340083219,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/CRPG5F.svg"
@@ -25032,7 +25032,7 @@
    "p": 34.5,
    "v": -1.4,
    "vol": 100,
-   "mc": 2973351010,
+   "mc": 2958145682,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/COCE3.svg"
@@ -25186,7 +25186,7 @@
    "p": 1.79,
    "v": 19.33,
    "vol": 100,
-   "mc": 9673255,
+   "mc": 17756755,
    "s": "Consumer Durables",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/ESTR4.svg"
@@ -26319,7 +26319,7 @@
    "p": 35.99,
    "v": 0.87,
    "vol": 46,
-   "mc": 2973351010,
+   "mc": 2958145682,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/COCE5F.svg"
@@ -26528,7 +26528,7 @@
    "p": 41.57,
    "v": 1.37,
    "vol": 37,
-   "mc": 699855677,
+   "mc": 493441724,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/MTSA4F.svg"
@@ -26858,7 +26858,7 @@
    "p": 2.9,
    "v": 10.27,
    "vol": 30,
-   "mc": 37348898,
+   "mc": 35892027,
    "s": "Process Industries",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/NUTR3F.svg"
@@ -28365,7 +28365,7 @@
    "p": 2.23,
    "v": 1.36,
    "vol": 10,
-   "mc": 20336406,
+   "mc": 37320515,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/SNSY5F.svg"
@@ -28387,7 +28387,7 @@
    "p": 32.94,
    "v": 4.14,
    "vol": 9,
-   "mc": 25273353,
+   "mc": 35523437,
    "s": "Finance",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/FIGE3F.svg"
@@ -28486,7 +28486,7 @@
    "p": 159.43,
    "v": 2.36,
    "vol": 8,
-   "mc": 319118857,
+   "mc": 1308387315,
    "s": "Producer Manufacturing",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/FRIO3F.svg"
@@ -29465,7 +29465,7 @@
    "p": 1.8,
    "v": -0.55,
    "vol": 4,
-   "mc": 9673255,
+   "mc": 17756755,
    "s": "Consumer Durables",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/ESTR4F.svg"
