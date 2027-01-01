@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T17:50:42.508144+00:00",
+ "atualizado": "2027-01-01T20:45:41.258753+00:00",
  "juros": {
   "meses": [
    "2025-02",
@@ -2594,10 +2594,10 @@
    },
    {
     "nome": "Bitcoin",
-    "valor": 49196.8,
+    "valor": 48859.45,
     "unidade": "US$",
     "casas": 0,
-    "var": -0.26
+    "var": -0.94
    }
   ],
   "acoes": [
@@ -3909,11 +3909,11 @@
      {
       "nome": "Bitcoin",
       "simbolo": "BTC-USD",
-      "valor": 49196.8,
+      "valor": 48859.45,
       "unidade": "US$",
       "casas": 0,
-      "var": -0.26,
-      "var_mes": -17.48,
+      "var": -0.94,
+      "var_mes": -18.05,
       "serie": [
        59621.582,
        58867.9922,
@@ -3946,17 +3946,17 @@
        48033.0781,
        49938.2031,
        49323.1875,
-       49196.8008
+       48859.4492
       ]
      },
      {
       "nome": "Ethereum",
       "simbolo": "ETH-USD",
-      "valor": 1620.47,
+      "valor": 1605.41,
       "unidade": "US$",
       "casas": 0,
-      "var": 1.43,
-      "var_mes": -2.48,
+      "var": 0.49,
+      "var_mes": -3.38,
       "serie": [
        1661.6531,
        1645.0164,
@@ -3989,7 +3989,7 @@
        1536.2314,
        1594.5569,
        1597.6094,
-       1620.47
+       1605.41
       ]
      }
     ]
@@ -4866,6 +4866,17 @@
       "2018": 3.66,
       "2017": 3.45
      },
+     "desemprego": {
+      "2025": 5.97,
+      "2024": 6.8,
+      "2023": 7.95,
+      "2022": 9.23,
+      "2021": 13.16,
+      "2020": 13.7,
+      "2019": 11.94,
+      "2018": 12.33,
+      "2017": 12.79
+     },
      "divida": {
       "2025": 90.7,
       "2024": 81.86,
@@ -4938,6 +4949,17 @@
       "2019": 1.81,
       "2018": 2.44,
       "2017": 2.13
+     },
+     "desemprego": {
+      "2025": 4.2,
+      "2024": 4.02,
+      "2023": 3.64,
+      "2022": 3.65,
+      "2021": 5.35,
+      "2020": 8.05,
+      "2019": 3.67,
+      "2018": 3.9,
+      "2017": 4.36
      },
      "divida": {
       "2025": 117.61,
@@ -5013,6 +5035,17 @@
       "2018": 2.07,
       "2017": 1.59
      },
+     "desemprego": {
+      "2025": 4.62,
+      "2024": 4.59,
+      "2023": 4.67,
+      "2022": 4.98,
+      "2021": 4.55,
+      "2020": 5.0,
+      "2019": 4.56,
+      "2018": 4.31,
+      "2017": 4.47
+     },
      "divida": {},
      "conta_corrente": {
       "2025": 3.77,
@@ -5076,6 +5109,17 @@
       "2019": 1.45,
       "2018": 1.73,
       "2017": 1.51
+     },
+     "desemprego": {
+      "2025": 3.71,
+      "2024": 3.4,
+      "2023": 3.07,
+      "2022": 3.14,
+      "2021": 3.59,
+      "2020": 3.88,
+      "2019": 3.16,
+      "2018": 3.38,
+      "2017": 3.78
      },
      "divida": {},
      "conta_corrente": {
@@ -5141,6 +5185,17 @@
       "2018": 0.99,
       "2017": 0.48
      },
+     "desemprego": {
+      "2025": 2.45,
+      "2024": 2.5,
+      "2023": 2.6,
+      "2022": 2.61,
+      "2021": 2.81,
+      "2020": 2.81,
+      "2019": 2.35,
+      "2018": 2.47,
+      "2017": 2.82
+     },
      "divida": {},
      "conta_corrente": {
       "2025": 4.86,
@@ -5204,6 +5259,17 @@
       "2019": 1.74,
       "2018": 2.29,
       "2017": 2.56
+     },
+     "desemprego": {
+      "2025": 4.75,
+      "2024": 4.36,
+      "2023": 4.03,
+      "2022": 3.77,
+      "2021": 4.86,
+      "2020": 4.47,
+      "2019": 3.66,
+      "2018": 4.14,
+      "2017": 4.5
      },
      "divida": {
       "2025": 131.59,
@@ -5279,6 +5345,17 @@
       "2018": 1.85,
       "2017": 1.03
      },
+     "desemprego": {
+      "2025": 7.54,
+      "2024": 7.4,
+      "2023": 7.33,
+      "2022": 7.3,
+      "2021": 7.87,
+      "2020": 8.01,
+      "2019": 8.41,
+      "2018": 9.02,
+      "2017": 9.41
+     },
      "divida": {},
      "conta_corrente": {
       "2025": -0.33,
@@ -5343,6 +5420,17 @@
       "2018": 1.14,
       "2017": 1.23
      },
+     "desemprego": {
+      "2025": 6.39,
+      "2024": 6.5,
+      "2023": 7.63,
+      "2022": 8.07,
+      "2021": 9.5,
+      "2020": 9.19,
+      "2019": 9.88,
+      "2018": 10.54,
+      "2017": 11.21
+     },
      "divida": {},
      "conta_corrente": {
       "2025": 0.72,
@@ -5406,6 +5494,17 @@
       "2019": 1.95,
       "2018": 2.27,
       "2017": 1.6
+     },
+     "desemprego": {
+      "2025": 6.91,
+      "2024": 6.35,
+      "2023": 5.42,
+      "2022": 5.28,
+      "2021": 7.53,
+      "2020": 9.66,
+      "2019": 5.69,
+      "2018": 5.84,
+      "2017": 6.43
      },
      "divida": {
       "2025": 66.16,
@@ -5481,6 +5580,17 @@
       "2018": 3.94,
       "2017": 3.33
      },
+     "desemprego": {
+      "2025": 4.22,
+      "2024": 4.17,
+      "2023": 4.17,
+      "2022": 4.82,
+      "2021": 6.38,
+      "2020": 7.86,
+      "2019": 6.51,
+      "2018": 7.65,
+      "2017": 7.63
+     },
      "divida": {
       "2018": 46.52,
       "2017": 47.58
@@ -5547,6 +5657,17 @@
       "2019": 3.64,
       "2018": 4.9,
       "2017": 6.04
+     },
+     "desemprego": {
+      "2025": 2.67,
+      "2024": 2.68,
+      "2023": 2.77,
+      "2022": 3.26,
+      "2021": 4.02,
+      "2020": 4.44,
+      "2019": 3.48,
+      "2018": 3.27,
+      "2017": 3.42
      },
      "divida": {
       "2024": 50.16,
@@ -5617,6 +5738,17 @@
       "2019": 53.55,
       "2018": 34.28
      },
+     "desemprego": {
+      "2025": 7.14,
+      "2024": 7.15,
+      "2023": 6.14,
+      "2022": 6.8,
+      "2021": 8.74,
+      "2020": 11.46,
+      "2019": 9.84,
+      "2018": 9.22,
+      "2017": 8.35
+     },
      "divida": {},
      "conta_corrente": {
       "2025": -1.14,
@@ -5681,6 +5813,17 @@
       "2018": 2.43,
       "2017": 2.18
      },
+     "desemprego": {
+      "2025": 8.97,
+      "2024": 8.72,
+      "2023": 9.01,
+      "2022": 8.25,
+      "2021": 9.28,
+      "2020": 10.93,
+      "2019": 7.49,
+      "2018": 7.62,
+      "2017": 7.26
+     },
      "divida": {},
      "conta_corrente": {
       "2025": -1.22,
@@ -5744,6 +5887,17 @@
       "2019": 3.52,
       "2018": 3.24,
       "2017": 4.31
+     },
+     "desemprego": {
+      "2025": 8.29,
+      "2024": 9.62,
+      "2023": 9.59,
+      "2022": 10.54,
+      "2021": 13.9,
+      "2020": 15.98,
+      "2019": 10.28,
+      "2018": 9.36,
+      "2017": 9.09
      },
      "divida": {
       "2024": 71.2,
@@ -5818,6 +5972,17 @@
       "2018": 1.48,
       "2017": 1.94
      },
+     "desemprego": {
+      "2025": 2.68,
+      "2024": 2.78,
+      "2023": 2.67,
+      "2022": 2.86,
+      "2021": 3.64,
+      "2020": 3.93,
+      "2019": 3.75,
+      "2018": 3.82,
+      "2017": 3.65
+     },
      "divida": {
       "2024": 47.68,
       "2023": 48.58,
@@ -5890,6 +6055,17 @@
       "2019": 4.1,
       "2018": 4.51,
       "2017": 5.19
+     },
+     "desemprego": {
+      "2025": 32.39,
+      "2024": 32.28,
+      "2023": 32.1,
+      "2022": 33.27,
+      "2021": 34.01,
+      "2020": 29.22,
+      "2019": 28.47,
+      "2018": 26.91,
+      "2017": 27.04
      },
      "divida": {
       "2024": 78.98,
@@ -6165,88 +6341,70 @@
  },
  "noticias": [
   {
-   "titulo": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+   "titulo": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
-   "data": "2027-01-01T17:50:00+00:00"
+   "link": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
+   "data": "2027-01-01T20:36:00+00:00"
   },
   {
-   "titulo": "Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA",
+   "titulo": "Bolões da Mega da Virada ganham até R$ 1,3 milhão além da sena; entenda a conta",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mundo/cuba-e-nicaragua-dependem-da-china-para-drones-diz-inteligencia-dos-eua/",
-   "data": "2027-01-01T17:35:30+00:00"
+   "link": "https://www.infomoney.com.br/consumo/boloes-da-mega-da-virada-ganham-ate-r-13-milhao-alem-da-sena-entenda-a-conta/",
+   "data": "2027-01-01T20:25:00+00:00"
   },
   {
-   "titulo": "7 situações em que você pode sacar o FGTS sem ter sido demitido",
+   "titulo": "Mega da Virada 2026: de R$ 1,3 milhão a R$ 129 milhões, veja quanto leva cada cota",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/minhas-financas/7-situacoes-sacar-o-fgts-sem-ter-sido-demitido/",
-   "data": "2027-01-01T17:35:00+00:00"
+   "link": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-de-r-13-milhao-a-r-129-milhoes-veja-quanto-leva-cada-cota/",
+   "data": "2027-01-01T20:10:07+00:00"
   },
   {
-   "titulo": "Desabamento em festa de réveillon em Salvador deixa uma pessoa morta e outras feridas",
+   "titulo": "Mega-Sena volta na terça com prêmio de R$ 3,5 milhões; entenda a nova divisão",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/desabamento-em-festa-de-reveillon-em-salvador-deixa-uma-pessoa-morta-e-outras-feridas/",
-   "data": "2027-01-01T17:18:00+00:00"
+   "link": "https://www.infomoney.com.br/consumo/mega-sena-volta-na-terca-com-premio-de-r-35-milhoes-entenda-a-nova-divisao/",
+   "data": "2027-01-01T20:03:33+00:00"
   },
   {
-   "titulo": "Brasileiro Arthur Sales, ex-Vasco e jogador do Mamelodi Sundowns, morre aos 24 anos",
+   "titulo": "Bolão de São Bernardo leva R$ 129 milhões na Mega da Virada; veja valor da cota",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/esportes/brasileiro-arthur-sales-ex-vasco-e-jogador-do-mamelodi-sundowns-morre-aos-24-anos/",
-   "data": "2027-01-01T17:03:29+00:00"
+   "link": "https://www.infomoney.com.br/consumo/bolao-de-sao-bernardo-leva-r-129-milhoes-na-mega-da-virada-veja-valor-da-cota/",
+   "data": "2027-01-01T19:44:16+00:00"
   },
   {
-   "titulo": "Reino Unido começa a aplicar proibição geracional de venda de tabaco; entenda",
+   "titulo": "Quina da Mega da Virada: veja quantas apostas foram premiadas em cada estado",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mundo/reino-unido-comeca-a-aplicar-proibicao-geracional-de-venda-de-tabaco-entenda/",
-   "data": "2027-01-01T16:58:46+00:00"
+   "link": "https://www.infomoney.com.br/consumo/quina-da-mega-da-virada-veja-quantas-apostas-foram-premiadas-em-cada-estado/",
+   "data": "2027-01-01T19:29:00+00:00"
   },
   {
-   "titulo": "Indaiá fará o recolhimento de lote de água mineral que sofreu restrições da Anvisa",
+   "titulo": "Mega da Virada tem dezena sorteada pela 1ª vez na história; veja quais nunca saíram",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/indaia-fara-o-recolhimento-de-lote-de-agua-mineral-que-sofreu-restricoes-da-anvisa/",
-   "data": "2027-01-01T16:54:00+00:00"
+   "link": "https://www.infomoney.com.br/consumo/mega-da-virada-tem-dezena-sorteada-pela-1a-vez-na-historia-veja-quais-nunca-sairam/",
+   "data": "2027-01-01T19:10:50+00:00"
   },
   {
-   "titulo": "Salário mínimo será de R$ 1.743 a partir desta sexta (1º), com alta de 7,52%",
+   "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/salario-minimo-sera-de-r-1-743-a-partir-de-janeiro-com-alta-de-752/",
-   "data": "2027-01-01T16:49:03+00:00"
+   "link": "https://www.infomoney.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+   "data": "2027-01-01T18:56:02+00:00"
   },
   {
-   "titulo": "Mega da Virada 2026: bolão de Biguaçu (SC) leva R$ 129 milhões",
+   "titulo": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/consumo/mega-da-virada-2026-bolao-de-biguacu-sc-leva-r-129-milhoes/",
-   "data": "2027-01-01T16:38:17+00:00"
+   "link": "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
+   "data": "2027-01-01T18:20:07+00:00"
   },
   {
-   "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
+   "titulo": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/petrobras-reduz-em-209-preco-medio-do-querosene-de-aviacao-a-partir-de-hoje/",
-   "data": "2027-01-01T16:33:00+00:00"
-  },
-  {
-   "titulo": "Brasil enfrenta desafios em terras raras, IA e comércio no governo Lula 4 - Gazeta do Povo",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdVV0OGJ6UnE4Si01MWFoWWNYRE9uRURnOEZhd1lHVk9ueS13c0RFRzhQdDdQNFJHZkppd0Y4UTdrOFctTk9xd2VfblQtUkhtblM5YU9kcl8yeUl0OC1ESnhORDd5X0RvMEJyYWdCMlZsN1NiTENkbFNoWHQ2dTd0S0d4TnNETy1kbmR4LUNKOTNjUlRkd1lRcjRaTnN4ZGtZd19XbTljM3pyZW5VLWd1UTJB?oc=5",
-   "data": "2027-01-01T16:22:00+00:00"
+   "link": "https://www.infomoney.com.br/brasil/quem-era-a-medica-que-morreu-em-desabamento-durante-reveillon-em-salvador/",
+   "data": "2027-01-01T18:10:21+00:00"
   },
   {
    "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
    "data": "2027-01-01T15:01:00+00:00"
-  },
-  {
-   "titulo": "Despesas tradicionais dos primeiros meses do ano exigem planejamento - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYXRwTTlIVUxRMElKUmE4VVNFSjFTdlJET1pJLWRVM3d5NWJLdWhLNEVxdXczeUJ0Sm4xVVNDX21uZk9NX3ZVdENrRVFlclp3Y2hUTFpUMWhoY2x4RFNvckhhV0R2N3BkVTVNRlhVUldHaWpuZW16blZ0TDVRVHI0Wl9vSTRjVTlUTENudWpoMnNhUHcyYWl5VWExSGJCWm5BWHBtaDZfS2p5blMxa1N2Q09lNGtaN2d1Z3ozOXgtRUo5ZDVpNzhKZnVfS3YwVGZpS2E5RmZvenh4SHBBR29n?oc=5",
-   "data": "2027-01-01T14:34:00+00:00"
-  },
-  {
-   "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta - Agência Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXpfdWVlM29KbXhycDFibHE5cElVUGxyN1p5c01oRHIzMlBYMVY3NjdRUVZicW9mSG9RVWZta0VLSVFfdGpQZDJvYjc2VkM0YWFqODNTVjVhTVFNOHpfQk1oMXFrUGUyX3Z6RWxUYXZVdVZLMlAtbmwxT0NzUl9Jb21BZ2EzQUpmRW5ieUFURmFac0RRZmxZdHRyMGwyZnRueWtQSVE2N1d1dw?oc=5",
-   "data": "2027-01-01T14:17:00+00:00"
   },
   {
    "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
@@ -6265,18 +6423,6 @@
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
    "data": "2027-01-01T12:31:00+00:00"
-  },
-  {
-   "titulo": "Economia digital: o maior risco é ficar para trás - JOTA Info",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXVxMVEycGdiM0drOW5rT0Q3VlVVRTBVWXM4bm1FTE9WaFRyanc1cHFzeU5KTW1oV05ld1NJekJTVmRYR2FMUmVFeUtYSFRxa2pYNHJReGtUV0k3S2pGUF9XZy1INl83UlFLakY4cENjcmlIeWIyUVNBZXZuSklZSHRlUUFpVDBRbkZXTDg3ajE4VnJXS3AxX1lxaEQ?oc=5",
-   "data": "2027-01-01T08:10:31+00:00"
-  },
-  {
-   "titulo": "O que 10 anos de juros futuros contam sobre o Brasil e os desafios de 2027 - CNN Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9yczBqbGFFLTIxYmJISTdyTF9PVnQtTnpaZ1RFOU1wcnhVUENRNnBzX0F3V3JVODA3Q2UzY0NWWUhBREVIeWc1UDd2SkdnUmRrcFJhanMtbjRfZ2VteHp0b0NwTGg2WFZwOUNQNVVYaUZBWU1vajlQSm5kWFZVcVdEWl9kbjN3c3NBZ2ctNWd0YWVuNU5pSm0yRWNMODh3ejItbTVUQjAtb2N5M2F4SzBfVG9vODVWTDBwVXltNV9XQ0FLQlVOZHdXNlFKMHRSOXRIWjAtM3pGdjRXNy1IUnV1U0tzbGtW?oc=5",
-   "data": "2027-01-01T06:46:32+00:00"
   },
   {
    "titulo": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
@@ -6303,46 +6449,16 @@
    "data": "2026-12-31T17:06:00+00:00"
   },
   {
-   "titulo": "Redução das verbas do Sistema S vai afetar em cheio formação do capital humano do Brasil - Estadão",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzREclpERDEwejFBWmNzOEo2TkxmamcxbXRwVXBVUUEtaFRFb2hpX3RKYk11dDl0dnBDYlJwX0l2bkMwZUFnblNEY1dOR0tpQ3pWRXozSWtGOUEtV1g5TkV1Q00xWEhGa0FWNEpZQU9hbmVSYzlubjdFd0xNT0VFRFBvSGFqbnBYUXBJdnNkMkExaVY3RTQxRko1VC05RHljQndxNTVObmk4X1hrLTZ0RDFyU3FLTGVuVFY1eko4VW4xRnJGSDFDSXEzeGw3Y1lseFJVOUJSQdIB3AFBVV95cUxOTmRFX3kxdGZ1WDZBMnNMZW1aSGxYZU5nczd0azM4QnVaVlFjeEJtYUFpYUZHclFMdkRUUzRvc25yRWJrSjE3OVpUdDJyM0R1dnB3LVViQ0F4V0FmNWFtQUdCY2VwUExObWFLZjRLRG5GWmdOaWstV0Q3VWpCNEM1bHR6b2NrME9MQ2NDRFppaTYya2FwbFRUTm84bWQ3bkt2RFFReDR6cE83d2Q1UlJyWk82QVRkbU53bUhVRzB4MEdXVG9aRmxoSDVocUpNRUdRU3BtV1JZM2d0Y2pS?oc=5",
-   "data": "2026-12-31T15:55:00+00:00"
-  },
-  {
    "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
    "data": "2026-12-31T14:52:00+00:00"
   },
   {
-   "titulo": "Lula Quer Ampliar Investimentos e Levar Brasil À 8ª Maior Economia do Mundo - Forbes Brasil",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTVWTmlTbkRpMUZuY2VRcUljeXJuTlZ4SzYyQlhGUFhRN2FVTlYyWlJWdHJvUXdLRV9LdUZfNGlVVHlqVnpNeUpLSTlRZ2dhanU4TDNuYXR4Z0VlMUxBR1JGRk91dHRXSzhRaXRxYkJnTWV4ZnEwT1ZrSUtYaTVib3k1bE1ZZ09xQnhvQWRCMmtDd2packVLc3FMSHk1NUptaFJfc1VVZWZxSW1KejFPUXZLUC0yamFrMERB?oc=5",
-   "data": "2026-12-31T14:46:20+00:00"
-  },
-  {
    "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
    "fonte": "Agência Brasil",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
    "data": "2026-12-31T14:22:00+00:00"
-  },
-  {
-   "titulo": "Brasil fecha 12,7 mil vagas formais em novembro e tem o pior resultado para o mês desde 2020 - Estadão",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0VuaUlPdDAxRndPMTJFZnhFSFdJcTBtdFZ5ZUdpSDBqWUlwWDQ4LU41N0cwcS0yUFdlNHFaQnpYUTVJSW9EcExwRFlrLVlHMHpfLWNNbU41cFhTSlpoUDJiR2lCT25KeUFWOWtMYlpZUVk4bFViQ3FsVV9yYm1ld3E5cGRrQ0RRUTQ2TTZOVE1GaEtTYVFVaXAyN004Nld3QUlqNDJxam9hMm1wSDk5eV9xLVZ2d0FReThTX1YtS09GdlZOZ0NN0gHMAUFVX3lxTE9QRFdsWDRQYzVRMjJGbmZUcnk5Y244ck40dlo1ek11WmJjc1RfRld4X2huSmptUmVfVjROaE4wTXpTa2JPLTE5cUJzcVFCU282MTdJLUhmQ05lMmlpcEFYOUpoU2RILU51Q2V0SndLUFhoNWdhaDlZOXAxejZmbnVocnBIN29SaTQ4dXhVWTRmYzYydU93cVdxVGVyNFhLM0VRRFhOVHR2YXZEUHEyd1I3bktIdWVIYko4b3o0TUp0R0VVblJuVmtERmpDZg?oc=5",
-   "data": "2026-12-30T15:54:00+00:00"
-  },
-  {
-   "titulo": "Brasil fecha 12.751 vagas com carteira assinada em novembro, pior resultado da série histórica - O GLOBO",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWVE0bjZ1WDZ2N0piMHh6MWk1YVdRWXhwc1BqQXZ4d3NHVE5uTDFvMGlIWFVWd1l3YW9ldEpWUlNwUjFZQjRXMGxDa3BPN0lUaTVzU0FWejN4VFdUckFZc1BnU2ZQakZCRUwzamR0dWlEbThxMmtlNU9NVTRMTEpUb2RndDZlMjdBQ19MNDJaVGlDT09sbUFHZVF3b2RwTm9KQ3hhWTZZMVRyUjd3THpNVXZ2ZW81aTJETVFsUGpRZERVMl9uLTFCdHJVLXB5dFhsQUxob29ROFdTQVdncFNDR0NzODZ4Z9IB9AFBVV95cUxPZkVCWGgxeW9ydWhjQjBHaVRVM1ZkRWhCZ0tyT0c2YTVNZThxeDYwN1RidVdJRVZEaXFzTzFoNkF0em5mUzVxZy1GeTRyLVMxVFlrS0lyLVZSVVBySXZMNGltZC1HeVZDRU9vRmI3ZnQ5TTZPSGpsV2hPanRKMjY4YWExczhTUVVNYUlOSUFOb3ZVZjFRbUlCdzJKUXlvbW5FTUh4VVB4N2d3OGRmSXVVVnEzbVlLb1ozRlJQYlg3T0VGdXFjazUzYjhSREZ0cjE1eE5XWS1xdEQ4RFZmSnVHdHQ4NTZ5anVvS0JYX2ZkeXY3REVk?oc=5",
-   "data": "2026-12-30T13:41:11+00:00"
-  },
-  {
-   "titulo": "Brasil perde 12,7 mil empregos formais no pior novembro desde 2020 - UOL Economia",
-   "fonte": "Google Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUp4dmFHa3NjVkswVVo1QzJwLXlFQ3EtQWNIcmk3MDBoSnp1eXpGNmN4Q3AySmJlZ0hHS29jclpxVUdOQTFzYU8tZGkxS3dpRGY1dGNYRl9DMlBJZlNicjVHZzlZVUxjWGtHcUd1SXFzOGU3bTFCT3dZZmxOUlVYWkZpX25DLVRPX0g3NzR6RjdCUE1ESGQ3T1p5TnhEM012SFRmaE02bHNuU0RHajNkUTdtVng3MFplVmV0dUJVZ1A?oc=5",
-   "data": "2026-12-30T13:37:35+00:00"
   }
  ],
  "noticias_ativos": {
@@ -8297,7 +8413,7 @@
   },
   {
    "t": "BOVA11",
-   "n": "ISHARES BOVA",
+   "n": "ISHARES IBOVESPA CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 165.75,
    "v": -0.07,
    "vol": 3816245,
@@ -8682,7 +8798,7 @@
   },
   {
    "t": "LFTI11",
-   "n": "IT NOW SELIC",
+   "n": "IT NOW TEVA TESOURO SELIC FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 57.52,
    "v": 0.77,
    "vol": 1946923,
@@ -9199,7 +9315,7 @@
   },
   {
    "t": "SMAL11",
-   "n": "ISHARES SMAL",
+   "n": "ISHARES BM&FBOVESPA SMALL CAP CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 99.5,
    "v": 0.25,
    "vol": 867190,
@@ -9287,7 +9403,7 @@
   },
   {
    "t": "B5P211",
-   "n": "IT NOW B5P2",
+   "n": "IT NOW IMA-B5 P2 FUNDO DE INDICE RESPONSABILIDADE LIMITADA",
    "p": 118.1,
    "v": 0.32,
    "vol": 769094,
@@ -9375,7 +9491,7 @@
   },
   {
    "t": "GOLD11",
-   "n": "TREND OURO",
+   "n": "TREND ETF LBMA OURO CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE LIMITADA",
    "p": 20.79,
    "v": -0.1,
    "vol": 701495,
@@ -9496,7 +9612,7 @@
   },
   {
    "t": "DOLA11",
-   "n": "BB ETF DOLAR",
+   "n": "BB ETF ÍNDICE FUTURO DE DOLAR S&P/B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 11.52,
    "v": 0.61,
    "vol": 597985,
@@ -9540,7 +9656,7 @@
   },
   {
    "t": "BOVV11",
-   "n": "IT NOW IBOV",
+   "n": "IT NOW IBOVESPA FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 173.95,
    "v": -0.16,
    "vol": 574173,
@@ -9617,7 +9733,7 @@
   },
   {
    "t": "BOVX11",
-   "n": "TREND IBOVX",
+   "n": "TREND ETF IBOVESPA CLASSE DE ÍNDICE -  RESPONSABILIDADE LIMITADA",
    "p": 17.3,
    "v": -0.23,
    "vol": 542923,
@@ -9650,7 +9766,7 @@
   },
   {
    "t": "SPXR11",
-   "n": "IT NOW SP BR",
+   "n": "IT NOW S&P 500 FUTURES QUANTO BRL FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 73.81,
    "v": -0.71,
    "vol": 527998,
@@ -9738,7 +9854,7 @@
   },
   {
    "t": "NASD11",
-   "n": "TREND NASDAQ",
+   "n": "TREND ETF NASDAQ 100 CLASSE DE ÍNDICE INVESTIMENTO NO EXTERIOR - RESPONSABILIDADE  LIMITADA",
    "p": 21.89,
    "v": -0.14,
    "vol": 468700,
@@ -9771,7 +9887,7 @@
   },
   {
    "t": "UTEC11",
-   "n": "XPETFUSTECH",
+   "n": "TREND ETF BLOOMBERG US 3000 TECHNOLOGY  CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 29.11,
    "v": 0.03,
    "vol": 431127,
@@ -9782,7 +9898,7 @@
   },
   {
    "t": "LFTB11",
-   "n": "INVESTO LFTB",
+   "n": "INVESTO ETF MARKETVECTOR BRAZIL TREASURY 760 DAY TARGET DURATION CLASSE DE ÍNDICE - RESP LIMITADA",
    "p": 131.39,
    "v": 0.11,
    "vol": 414188,
@@ -9804,7 +9920,7 @@
   },
   {
    "t": "LTBX11",
-   "n": "TREND CASH B",
+   "n": "TREND ETF TEVA ITBR SELIC TARGET 760 CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 27.59,
    "v": 0.07,
    "vol": 413618,
@@ -9870,7 +9986,7 @@
   },
   {
    "t": "SMAC11",
-   "n": "IT NOW SMALL",
+   "n": "IT NOW SMALL CAPS FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 51.94,
    "v": 0.44,
    "vol": 378962,
@@ -9914,7 +10030,7 @@
   },
   {
    "t": "LFTX11",
-   "n": "TREND SELIC",
+   "n": "TREND ETF B3 TESOURO SELIC CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 27.59,
    "v": 0.11,
    "vol": 337828,
@@ -9969,7 +10085,7 @@
   },
   {
    "t": "DIVO11",
-   "n": "IT NOW IDIV",
+   "n": "IT NOW IDIV FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 121.1,
    "v": 0.18,
    "vol": 313026,
@@ -10013,7 +10129,7 @@
   },
   {
    "t": "GPOS11",
-   "n": "GRAO LFTB 2Y",
+   "n": "CLASSE ÚNICA GRÃO TEVA ITBR SELIC INTELIGENTE FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 26.16,
    "v": 0.15,
    "vol": 299053,
@@ -10035,7 +10151,7 @@
   },
   {
    "t": "ETHE11",
-   "n": "ETHER HASH",
+   "n": "HASHDEX NASDAQ ETHEREUM REFERENCE PRICE FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 25.4,
    "v": 1.56,
    "vol": 292113,
@@ -10057,7 +10173,7 @@
   },
   {
    "t": "SPXI11",
-   "n": "IT NOW SPXI",
+   "n": "IT NOW S&P500® TRN FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 57.66,
    "v": -0.14,
    "vol": 283851,
@@ -10255,7 +10371,7 @@
   },
   {
    "t": "RVDI11",
-   "n": "INVESTORVDI",
+   "n": "INVESTO B3 MARKET NEUTRAL CLASSE DE ÍNDICE -  RESPONSABILIDADE LIMITADA",
    "p": 51.91,
    "v": 0.04,
    "vol": 214756,
@@ -10464,7 +10580,7 @@
   },
   {
    "t": "GPCA11",
-   "n": "GRAO IPCA 2Y",
+   "n": "CLASSE ÚNICA GRÃO TEVA ITBR TESOURO IPCA 2 ANOS FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 27.5,
    "v": 0.22,
    "vol": 170796,
@@ -10486,7 +10602,7 @@
   },
   {
    "t": "IVVB11",
-   "n": "ISHARE SP500",
+   "n": "ISHARES S&P 500 CLASSE DE ÍNDICE EM COTAS DE CLASSES DE ÍNDICE IE - RESPONSABILIDADE LIMITADA",
    "p": 473,
    "v": -0.25,
    "vol": 167773,
@@ -10563,7 +10679,7 @@
   },
   {
    "t": "HASH11",
-   "n": "HASHDEX NCI",
+   "n": "HASHDEX NASDAQ CME CRYPTO INDEX FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 36.06,
    "v": 1.32,
    "vol": 158795,
@@ -10629,7 +10745,7 @@
   },
   {
    "t": "BITH11",
-   "n": "BITCOIN HASH",
+   "n": "HASHDEX NASDAQ BITCOIN REFERENCE PRICE FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 62,
    "v": 1.37,
    "vol": 143873,
@@ -10695,7 +10811,7 @@
   },
   {
    "t": "XINA11",
-   "n": "XPETFCHINA",
+   "n": "TREND ETF BLOOMBERG CHINA CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA INVESTIMENTO NO EXTERIOR",
    "p": 6.98,
    "v": 0.43,
    "vol": 136638,
@@ -10816,7 +10932,7 @@
   },
   {
    "t": "GOLX11",
-   "n": "TREND OURO H",
+   "n": "TREND ETF B3 OURO CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 42.62,
    "v": -0.75,
    "vol": 124588,
@@ -10882,7 +10998,7 @@
   },
   {
    "t": "LFIX11",
-   "n": "INVESTO LFIX",
+   "n": "INVESTO V8 LETRA FINANCEIRA S1 DI B3 FUNDO DE ÍNDICE",
    "p": 22.53,
    "v": 0.04,
    "vol": 118657,
@@ -10915,7 +11031,7 @@
   },
   {
    "t": "ACWI11",
-   "n": "XPETFACWI",
+   "n": "TREND ETF BLOOMBERG ALL COUNTRIES CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 18.1,
    "v": 0.11,
    "vol": 113026,
@@ -10926,7 +11042,7 @@
   },
   {
    "t": "DEBB11",
-   "n": "BTG DEB DI",
+   "n": "BTG PACTUAL TEVA DEBÊNTURES DI FUNDO DE ÍNDICE",
    "p": 17.62,
    "v": 0,
    "vol": 112999,
@@ -10992,7 +11108,7 @@
   },
   {
    "t": "SPXH11",
-   "n": "TREND SP BRL",
+   "n": "TREND ETF S&P 500 QUANTO CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 57.51,
    "v": -0.95,
    "vol": 102211,
@@ -11124,7 +11240,7 @@
   },
   {
    "t": "CDIB11",
-   "n": "IT NOW DIPCA",
+   "n": "IT NOW TEVA ITBR SELIC IPCA TARGET 800 FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 54.02,
    "v": 0.26,
    "vol": 85797,
@@ -11223,7 +11339,7 @@
   },
   {
    "t": "LFTS11",
-   "n": "INVESTO LFTS",
+   "n": "INVESTO TEVA TESOURO SELIC ETF CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 165.57,
    "v": 0.1,
    "vol": 77019,
@@ -11256,7 +11372,7 @@
   },
   {
    "t": "QBTC11",
-   "n": "QR BITCOIN",
+   "n": "QR CME CF BITCOIN REFERENCE RATE FUNDO DE ÍNDICE - INVESTIMENTO NO EXTERIOR",
    "p": 16.72,
    "v": 1.58,
    "vol": 74718,
@@ -11267,7 +11383,7 @@
   },
   {
    "t": "AUPO11",
-   "n": "BTGP AUPO",
+   "n": "BTG PACTUAL TEVA AUVP ITBR LIQUIDEZ FUNDO DE ÍNDICE",
    "p": 114.39,
    "v": 0.25,
    "vol": 74713,
@@ -11311,7 +11427,7 @@
   },
   {
    "t": "UTLI11",
-   "n": "IT NOW UTIL",
+   "n": "IT NOW UTILIDADE PÚBLICA FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 50.06,
    "v": 0.28,
    "vol": 73049,
@@ -11333,7 +11449,7 @@
   },
   {
    "t": "DOLX11",
-   "n": "TREND DOLAR",
+   "n": "TREND ETF S&P / B3 DOLAR CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 53.66,
    "v": 0.79,
    "vol": 72518,
@@ -11388,7 +11504,7 @@
   },
   {
    "t": "NTNF11",
-   "n": "INVESTOV8PRE",
+   "n": "INVESTO V8 B3 TESOURO PREFIXADO JUROS FUNDO DE ÍNDICE",
    "p": 54.13,
    "v": 0.15,
    "vol": 70905,
@@ -11410,7 +11526,7 @@
   },
   {
    "t": "BODB11",
-   "n": "FIC FI BCNA",
+   "n": "BOCAINA INFRA FI EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRAESTRUTURA RENDA FIXA",
    "p": 7.36,
    "v": 0.27,
    "vol": 70569,
@@ -11520,7 +11636,7 @@
   },
   {
    "t": "HIGH11",
-   "n": "NUIBOVHIGHBT",
+   "n": "NU IBOV SMART HIGH BETA B3 CLASSE DE ÍNDICE -RESPONSABILIDADE LIMITADA",
    "p": 75.05,
    "v": 1.93,
    "vol": 61551,
@@ -11685,7 +11801,7 @@
   },
   {
    "t": "IMAB11",
-   "n": "IT NOW IMA-B",
+   "n": "IT NOW ID ETF IMA-B FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 123.38,
    "v": 0.28,
    "vol": 53449,
@@ -11707,7 +11823,7 @@
   },
   {
    "t": "IBOB11",
-   "n": "PACTUAL IBOV",
+   "n": "BTG PACTUAL B3 IBOVESPA FUNDO DE ÍNDICE",
    "p": 138.64,
    "v": -0.08,
    "vol": 52546,
@@ -11729,7 +11845,7 @@
   },
   {
    "t": "TECK11",
-   "n": "IT NOW TECK",
+   "n": "IT NOW NYSE FANG+T FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 129.41,
    "v": -0.91,
    "vol": 51834,
@@ -11828,7 +11944,7 @@
   },
   {
    "t": "SPXB11",
-   "n": "BTG S&P 500",
+   "n": "BTG PACTUAL S&P 500 FUNDO DE ÍNDICE",
    "p": 18.49,
    "v": -0.27,
    "vol": 45094,
@@ -11850,7 +11966,7 @@
   },
   {
    "t": "QSOL11",
-   "n": "QR SOLANA",
+   "n": "QR CME CF SOLANA DOLLAR REFERENCE RATE FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 4.03,
    "v": -0.98,
    "vol": 44473,
@@ -11894,7 +12010,7 @@
   },
   {
    "t": "POSB11",
-   "n": "GLGP SELIC B",
+   "n": "GALAPAGOS TEVA TESOURO SELIC & IPCA+ FUNDO DE ÍNDICE",
    "p": 110.65,
    "v": -0.02,
    "vol": 43514,
@@ -12015,7 +12131,7 @@
   },
   {
    "t": "QETH11",
-   "n": "QR ETHER",
+   "n": "QR CME CF ETHER REFERENCE RATE FUNDO DE ÍNDICE - INVESTIMENTO NO EXTERIOR",
    "p": 6.2,
    "v": 1.14,
    "vol": 40202,
@@ -12048,7 +12164,7 @@
   },
   {
    "t": "IRFM11",
-   "n": "IT NOW IRF-M",
+   "n": "IT NOW IRF-M P2 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 109.78,
    "v": 0.2,
    "vol": 39014,
@@ -12081,7 +12197,7 @@
   },
   {
    "t": "CHIP11",
-   "n": "INVESTO CHIP",
+   "n": "INVESTO ETF US LISTED  SEMICONDUCTOR 25 INDEX CLASSE DE ÍNDICE IE RESP LIMITADA",
    "p": 30.9,
    "v": -0.29,
    "vol": 38849,
@@ -12092,7 +12208,7 @@
   },
   {
    "t": "CDII11",
-   "n": "SPARTA CDII",
+   "n": "SPARTA INFRA CDI FI FINANCEIRO EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRAESTRUTURA RF",
    "p": 90.83,
    "v": -0.59,
    "vol": 38673,
@@ -12103,7 +12219,7 @@
   },
   {
    "t": "COIN11",
-   "n": "ETF BV COIN",
+   "n": "BUENA VISTA NEOS BITCOIN HIGH INCOME INDEX FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 27.82,
    "v": 1.42,
    "vol": 38516,
@@ -12180,7 +12296,7 @@
   },
   {
    "t": "WRLD11",
-   "n": "INVESTO WRLD",
+   "n": "INVESTO FTSE GLOBAL EQUITIES ETF CLASSE DE ÍNDICE - IE - RESPONSABILIDADE LIMITADA",
    "p": 154.78,
    "v": -0.1,
    "vol": 37034,
@@ -12191,7 +12307,7 @@
   },
   {
    "t": "XBCI11",
-   "n": "ETF BV XBCI",
+   "n": "BUENA VISTA DEX VETTAFI NEOS BOOSTED BITCOIN HIGH INCOME FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITAD",
    "p": 44.18,
    "v": 1.63,
    "vol": 37016,
@@ -12290,7 +12406,7 @@
   },
   {
    "t": "ARGE11",
-   "n": "INVESTOARGE",
+   "n": "INVESTO ARGENTINA FUNDO DE ÍNDICE",
    "p": 11.57,
    "v": -3.18,
    "vol": 34664,
@@ -12323,7 +12439,7 @@
   },
   {
    "t": "TUDO11",
-   "n": "ITNOWGLOBAL",
+   "n": "IT NOW FTSE GLOBAL ALL CAP FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 48.92,
    "v": 0.27,
    "vol": 33430,
@@ -12411,7 +12527,7 @@
   },
   {
    "t": "XFIX11",
-   "n": "TREND IFIX-L",
+   "n": "TREND ETF IFIX-L  CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 12.8,
    "v": -0.47,
    "vol": 31045,
@@ -12433,7 +12549,7 @@
   },
   {
    "t": "GPRE11",
-   "n": "GRAO PRE 2Y",
+   "n": "CLASSE DE COTAS DO GRÃO TEVA ITBR TESOURO PRÉ 2 ANOS FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 26.18,
    "v": 0,
    "vol": 30420,
@@ -12521,7 +12637,7 @@
   },
   {
    "t": "SLVR11",
-   "n": "TREND PRATA",
+   "n": "TREND ETF LBMA PRATA CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 28.23,
    "v": -1.22,
    "vol": 29038,
@@ -12532,7 +12648,7 @@
   },
   {
    "t": "XRPH11",
-   "n": "XRP HASH",
+   "n": "HASHDEX NASDAQ XRP FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 6.59,
    "v": -0.3,
    "vol": 28925,
@@ -12642,7 +12758,7 @@
   },
   {
    "t": "BITI11",
-   "n": "ETF GALAXY B",
+   "n": "IT NOW BLOOMBERG GALAXY BITCOIN FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 24.74,
    "v": 1.94,
    "vol": 27391,
@@ -12785,7 +12901,7 @@
   },
   {
    "t": "MATB11",
-   "n": "IT NOW IMAT",
+   "n": "IT NOW IMAT FUNDO DE INDICE RESPONSABILIDADE LIMITADA",
    "p": 57.32,
    "v": -0.35,
    "vol": 25415,
@@ -12796,7 +12912,7 @@
   },
   {
    "t": "CPTI11",
-   "n": "FIC IE CAP",
+   "n": "CAPITANIA FI FINANCEIRO EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRAESTRUTURA RENDA FIXA",
    "p": 77.23,
    "v": 1.35,
    "vol": 25175,
@@ -12818,7 +12934,7 @@
   },
   {
    "t": "SPYI11",
-   "n": "ETF BV SPYI",
+   "n": "BUENA VISTA US HIGH INCOME ETF FUNDO DE ÍNDICE NEOS U.S. EQUITY HIGH INCOME INDEX - RESPONSABILIDADE",
    "p": 113.38,
    "v": -0.05,
    "vol": 24998,
@@ -12840,7 +12956,7 @@
   },
   {
    "t": "LLFT11",
-   "n": "BTG TEVALFT",
+   "n": "BTG PACTUAL TEVA TESOURO SELIC FUNDO DE ÍNDICE",
    "p": 123.15,
    "v": 0.1,
    "vol": 24416,
@@ -12994,7 +13110,7 @@
   },
   {
    "t": "AUVP11",
-   "n": "BTGTEVA AUVP",
+   "n": "BTG PACTUAL TEVA AUVP AÇÕES FUNDAMENTOS FUNDO DE ÍNDICE",
    "p": 120.64,
    "v": -0.07,
    "vol": 22424,
@@ -13016,7 +13132,7 @@
   },
   {
    "t": "LVOL11",
-   "n": "NUIBOVLOWVOL",
+   "n": "NU IBOV SMART LOW VOLATILITY B3 CLASSE DE  ÍNDICE -RESPONSABILIDADE LIMITADA",
    "p": 130.94,
    "v": 0.02,
    "vol": 22170,
@@ -13071,7 +13187,7 @@
   },
   {
    "t": "IDKA11",
-   "n": "IT NOW PRE 3",
+   "n": "IT NOW IRFM P3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 64.85,
    "v": 0.23,
    "vol": 21744,
@@ -13082,7 +13198,7 @@
   },
   {
    "t": "MUND11",
-   "n": "INVESTOMUND",
+   "n": "INVESTO FTSE GLOBAL ALL CAP FUNDO DE ÍNDICE",
    "p": 104.35,
    "v": -0.11,
    "vol": 21510,
@@ -13093,7 +13209,7 @@
   },
   {
    "t": "NSDV11",
-   "n": "NU IBOV DIV",
+   "n": "NU IBOV SMART DIVIDENDOS CLASSE DE ÍNDICE-RESPONSABILIDADE LIMITADA",
    "p": 142.48,
    "v": 0.6,
    "vol": 21155,
@@ -13104,7 +13220,7 @@
   },
   {
    "t": "HODL11",
-   "n": "INVESTO HODL",
+   "n": "INVESTO ETF MARKETVECTOR BITCOIN BENCHMARK RATE FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 46.27,
    "v": 1.03,
    "vol": 21075,
@@ -13192,7 +13308,7 @@
   },
   {
    "t": "BDIF11",
-   "n": "FIC INFR BTG",
+   "n": "BTG PACTUAL DÍVIDA INFRA FIF EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRA RENDA FIXA",
    "p": 65.33,
    "v": 1.13,
    "vol": 20272,
@@ -13247,7 +13363,7 @@
   },
   {
    "t": "IB5M11",
-   "n": "IT NOW IB5M",
+   "n": "IT NOW IMA-B5+ FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 133.31,
    "v": -0.02,
    "vol": 19697,
@@ -13280,7 +13396,7 @@
   },
   {
    "t": "CORN11",
-   "n": "BB ETF MILHO",
+   "n": "BB ETF ÍNDICE FUTURO DE MILHO B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 6.46,
    "v": 0.47,
    "vol": 19343,
@@ -13346,7 +13462,7 @@
   },
   {
    "t": "WEB311",
-   "n": "SMART HASH",
+   "n": "HASHDEX SMART CONTRACT PLATFORMS FUNDO DE ÍNDICE",
    "p": 12.03,
    "v": 0.92,
    "vol": 19221,
@@ -13357,7 +13473,7 @@
   },
   {
    "t": "SOLH11",
-   "n": "SOLANA HASH",
+   "n": "HASHDEX NASDAQ SOLANA FUNDO DE ÍNDICE",
    "p": 9.36,
    "v": 0.97,
    "vol": 19199,
@@ -13412,7 +13528,7 @@
   },
   {
    "t": "ISEN11",
-   "n": "ISENTO MAR29",
+   "n": "ITAÚ ISENTO MARÇO 29 FUNDO DE INVESTIMENTO EM COTAS DE FIIF EM INFRA RF - RESP LIMITADA",
    "p": 123.18,
    "v": 0.19,
    "vol": 18541,
@@ -13511,7 +13627,7 @@
   },
   {
    "t": "DIVS11",
-   "n": "SPARTA DIVS",
+   "n": "SPARTA INFRA INFLAÇÃO LONGA FI EM COTAS DE FI EM INFRAESTRUTURA RENDA FIXA - RESP LIMITADA",
    "p": 91.45,
    "v": -0.05,
    "vol": 17285,
@@ -13643,7 +13759,7 @@
   },
   {
    "t": "DIVD11",
-   "n": "IT NOW DIVD",
+   "n": "IT NOW IDIV RENDA DIVIDENDOS FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 57.93,
    "v": -0.02,
    "vol": 16243,
@@ -13753,7 +13869,7 @@
   },
   {
    "t": "NTNS11",
-   "n": "INVESTO NTNS",
+   "n": "INVESTO TEVA TESOURO IPCA+ 0 A 4 ANOS ETF CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 71.49,
    "v": 0.24,
    "vol": 15608,
@@ -13929,7 +14045,7 @@
   },
   {
    "t": "IFRI11",
-   "n": "FI ITAU IFRI",
+   "n": "ITAÚ FIC DE FUNDOS INCENTIVADOS DE INVEST FINANCEIRO EM INFRAESTR CDI RF CRÉD PRIV - RESP LIMITADA",
    "p": 84.74,
    "v": -1.26,
    "vol": 14343,
@@ -14028,7 +14144,7 @@
   },
   {
    "t": "NDIV11",
-   "n": "NU REND IBOV",
+   "n": "NU RENDA IBOV SMART DIVIDENDOS CLASSE DE  ÍNDICE-RESPONSABILIDADE LIMITADA",
    "p": 111.83,
    "v": 0.47,
    "vol": 13872,
@@ -14061,7 +14177,7 @@
   },
   {
    "t": "KNDI11",
-   "n": "FI INFR KNDI",
+   "n": "KINEA ESTRATÉGIA INFRA CDI FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES EM INFRAESTRUTURA RESP LIMITADA",
    "p": 91.39,
    "v": -1.35,
    "vol": 13764,
@@ -14116,7 +14232,7 @@
   },
   {
    "t": "BINC11",
-   "n": "FI BRAD BINC",
+   "n": "BRADESCO FIF - CIC RF INCENTIVADO DE INVESTIMENTO EM INFRAESTRUTURA CDI CRED PRIV - RESP LIMITADA",
    "p": 89.6,
    "v": 0.3,
    "vol": 13401,
@@ -14171,7 +14287,7 @@
   },
   {
    "t": "UTLL11",
-   "n": "INVESTOUTIL",
+   "n": "INVESTO B3 UTILIDADE PÚBLICA FUNDO DE ÍNDICE",
    "p": 120.01,
    "v": 0.27,
    "vol": 13179,
@@ -14182,7 +14298,7 @@
   },
   {
    "t": "EWBZ11",
-   "n": "ISHARES EQWE",
+   "n": "ISHARES BOVESPA BR+ EQUAL WEIGHT B3 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 119.55,
    "v": 0.34,
    "vol": 13136,
@@ -14259,7 +14375,7 @@
   },
   {
    "t": "DIGY11",
-   "n": "OBTC DIG YLD",
+   "n": "ORANJEBTC MARKETVECTOR BITCOIN  TREASURY PREFERRED EQUITY BRL HEDGED INDEX FUNDO DE ÍNDICE",
    "p": 10.06,
    "v": 0.3,
    "vol": 12440,
@@ -14281,7 +14397,7 @@
   },
   {
    "t": "PACG11",
-   "n": "BTGINF GERAL",
+   "n": "BTG PACTUAL IMA-B FUNDO DE ÍNDICE",
    "p": 125.47,
    "v": 0.38,
    "vol": 12397,
@@ -14446,7 +14562,7 @@
   },
   {
    "t": "BTER11",
-   "n": "INVESTOBTER",
+   "n": "INVESTO BRAZIL BESST QUALITY ACUMULAÇÃO FUNDO DE ÍNDICE",
    "p": 19.71,
    "v": -0.05,
    "vol": 11630,
@@ -14479,7 +14595,7 @@
   },
   {
    "t": "FIND11",
-   "n": "IT NOW IFNC",
+   "n": "IT NOW IFNC FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 162.41,
    "v": -0.17,
    "vol": 11584,
@@ -14534,7 +14650,7 @@
   },
   {
    "t": "RARA11",
-   "n": "INVESTRARA11",
+   "n": "INVESTO RARE EARTH/STRATEGIC METALS FUNDO DE ÍNDICE",
    "p": 12.19,
    "v": 0.33,
    "vol": 11330,
@@ -14710,7 +14826,7 @@
   },
   {
    "t": "CAPE11",
-   "n": "ISHARES CAP5",
+   "n": "ISHARES BOVESPA BR+ CAP 5% B3 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 136.66,
    "v": -0.1,
    "vol": 10687,
@@ -14743,7 +14859,7 @@
   },
   {
    "t": "NBIT11",
-   "n": "NUBITCOINFUT",
+   "n": "NU NASDAQ BRAZIL BITCOIN CARRY FUTURES  CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 21.52,
    "v": 1.22,
    "vol": 10515,
@@ -14765,7 +14881,7 @@
   },
   {
    "t": "BBOI11",
-   "n": "BB ETF BOI G",
+   "n": "BB ETF ÍNDICE FUTURO DE BOI GORDO B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 13.07,
    "v": 0.62,
    "vol": 10433,
@@ -14842,7 +14958,7 @@
   },
   {
    "t": "IMBB11",
-   "n": "BRAD IMA-B",
+   "n": "ETF BRADESCO IMA-B - RESPONSABILIDADE LIMITADA",
    "p": 161.97,
    "v": 0.11,
    "vol": 10035,
@@ -14853,7 +14969,7 @@
   },
   {
    "t": "HYPL11",
-   "n": "GLPG HYPRLIQ",
+   "n": "GALAPAGOS FTSE HYPERLIQUID STAKING FUNDO DE ÍNDICE",
    "p": 11.26,
    "v": -5.38,
    "vol": 10030,
@@ -14941,7 +15057,7 @@
   },
   {
    "t": "SNID11",
-   "n": "SUNO FIC FI",
+   "n": "SUNO INFRA DEBÊNTURES FIF EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRA RENDA FIXA",
    "p": 9.12,
    "v": 1.33,
    "vol": 9929,
@@ -15029,7 +15145,7 @@
   },
   {
    "t": "T10R11",
-   "n": "IT NOW TSY10",
+   "n": "IT NOW S&P TESOURO AMERICANO 10 ANOS BRL FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 56.53,
    "v": 0.23,
    "vol": 9197,
@@ -15051,7 +15167,7 @@
   },
   {
    "t": "PACB11",
-   "n": "BTG INF LONG",
+   "n": "BTG PACTUAL TEVA TESOURO IPCA ULTRA LONGO CE FUNDO DE ÍNDICE",
    "p": 11.62,
    "v": 0,
    "vol": 9152,
@@ -15106,7 +15222,7 @@
   },
   {
    "t": "BOVB11",
-   "n": "ETF BRA IBOV",
+   "n": "ETF BRADESCO IBOVESPA FUNDO DE INDICE - RESPONSABILIDADE LIMITADA",
    "p": 172.64,
    "v": -0.12,
    "vol": 8930,
@@ -15128,7 +15244,7 @@
   },
   {
    "t": "BBOV11",
-   "n": "BB ETF IBOV",
+   "n": "BB ETF IBOVESPA FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 88.54,
    "v": -0.06,
    "vol": 8646,
@@ -15315,7 +15431,7 @@
   },
   {
    "t": "VWRA11",
-   "n": "INVESTOVWRA",
+   "n": "INVESTO FTSE ALL-WORLD FUNDO DE ÍNDICE",
    "p": 118.89,
    "v": -0.08,
    "vol": 8115,
@@ -15359,7 +15475,7 @@
   },
   {
    "t": "SFIX11",
-   "n": "BTGP SFIX",
+   "n": "BTG PACTUAL TEVA ITBR IPCA 95-5 FUNDO DE ÍNDICE",
    "p": 119.8,
    "v": 0.22,
    "vol": 7794,
@@ -15370,7 +15486,7 @@
   },
   {
    "t": "BBSD11",
-   "n": "BB ETF SP DV",
+   "n": "BB ETF S&P DIVIDENDOS BRASIL FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 122.95,
    "v": 0.26,
    "vol": 7780,
@@ -15403,7 +15519,7 @@
   },
   {
    "t": "BLFT11",
-   "n": "B INDEX BLFT",
+   "n": "B-INDEX ETF TEVA LFT CURTO PRAZO FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 117.1,
    "v": 0.07,
    "vol": 7718,
@@ -15425,7 +15541,7 @@
   },
   {
    "t": "GPUS11",
-   "n": "INVESTOGPS&P",
+   "n": "INVESTO GP ETF S&P 500 FUNDO DE ÍNDICE",
    "p": 126.92,
    "v": -0.28,
    "vol": 7655,
@@ -15579,7 +15695,7 @@
   },
   {
    "t": "QQQI11",
-   "n": "ETF BV QQQI",
+   "n": "BUENA VISTA NASDAQ-100 NEOS HIGH INCOME ETF INDEX (NDXHIEN) FUNDO DE ÍNDICE - RESPONSABILIDADE LIM",
    "p": 97.07,
    "v": 0.09,
    "vol": 6984,
@@ -15678,7 +15794,7 @@
   },
   {
    "t": "GOLB11",
-   "n": "BTGP GOLB",
+   "n": "BTG PACTUAL FUTURO DE OURO B3 FUNDO DE ÍNDICE",
    "p": 90.5,
    "v": -0.81,
    "vol": 6600,
@@ -15744,7 +15860,7 @@
   },
   {
    "t": "HGBR11",
-   "n": "NUIBOXXBRLIG",
+   "n": "NU IBOXX INVESTMENT GRADE HEDGE CARRY BRL  CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 57.46,
    "v": 0.12,
    "vol": 6408,
@@ -15777,7 +15893,7 @@
   },
   {
    "t": "REAL11",
-   "n": "TREND REAL",
+   "n": "TREND ETF B3 REALBRLCLASSE DE ÍNDICE  RESPONSABILIDADE LIMITADA",
    "p": 45.61,
    "v": -0.8,
    "vol": 6300,
@@ -15986,7 +16102,7 @@
   },
   {
    "t": "ETHY11",
-   "n": "ETF BV ETHY",
+   "n": "BUENA VISTA DEX VETTAFI NEOS ETHEREUM HIGH INCOME FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 39.39,
    "v": 2.07,
    "vol": 5631,
@@ -16118,7 +16234,7 @@
   },
   {
    "t": "HYBR11",
-   "n": "NUIBOXXBRLHY",
+   "n": "NU IBOXX HIGH YIELD HEDGE CARRY BRL CLASSE  DE ÍNDICE -RESPONSABILIDADE LIMITADA",
    "p": 56.82,
    "v": 0.23,
    "vol": 5395,
@@ -16151,7 +16267,7 @@
   },
   {
    "t": "NBOV11",
-   "n": "NUIBOVBRMAIS",
+   "n": "NU IBOVESPA B3 BR+ CLASSE DE ÍNDICE-RESPONSABILIDADE LIMITADA",
    "p": 116.09,
    "v": -0.21,
    "vol": 5339,
@@ -16239,7 +16355,7 @@
   },
   {
    "t": "DORO11",
-   "n": "BB ETF OURO",
+   "n": "BB ETF ÍNDICE FUTURO DE OURO B3 FUNDO DE ÍNDICE  RESPONSABILIDADE LIMITADA",
    "p": 9.62,
    "v": -1.23,
    "vol": 5162,
@@ -16283,7 +16399,7 @@
   },
   {
    "t": "AREA11",
-   "n": "BTGP AREA",
+   "n": "BTG PACTUAL TEVA AUVP RENDA AUTOMÁTICA ITBR IPCA RENDIMENTO FUNDO DE ÍNDICE",
    "p": 108.85,
    "v": -0.05,
    "vol": 5102,
@@ -16349,7 +16465,7 @@
   },
   {
    "t": "SPBB11",
-   "n": "BB ETF SP",
+   "n": "BB ETF ÍNDICE S&P 500 FUTURES QUANTO BRL FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 10.04,
    "v": -0.1,
    "vol": 4903,
@@ -16404,7 +16520,7 @@
   },
   {
    "t": "XPID11",
-   "n": "FIRF XP IE",
+   "n": "XP FIF CL DE INVESTIMENTO EM COTAS DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRA RF RESP LIMITADA",
    "p": 46,
    "v": -1.08,
    "vol": 4766,
@@ -16470,7 +16586,7 @@
   },
   {
    "t": "NLFA11",
-   "n": "NULFSRANBIMA",
+   "n": "NU LETRAS FINANCEIRAS ANBIMA CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 114.78,
    "v": 0.06,
    "vol": 4658,
@@ -16536,7 +16652,7 @@
   },
   {
    "t": "USDB11",
-   "n": "INVESTO USDB",
+   "n": "INVESTO BLOOMBERG US BOND ETF CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 108.58,
    "v": 0.49,
    "vol": 4541,
@@ -16613,7 +16729,7 @@
   },
   {
    "t": "GOAT11",
-   "n": "IT NOW SP+RF",
+   "n": "IT NOW S&P IMA-B FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 61.19,
    "v": 0.33,
    "vol": 4450,
@@ -16657,7 +16773,7 @@
   },
   {
    "t": "PREE11",
-   "n": "SPARTA PREE",
+   "n": "SPARTA INFRA ESTRATÉGICO FIF EM COTAS DE FUNDOS INCENTIVADOS DE INV EM INFR RENDA FIXA RESP LIMITADA",
    "p": 92.48,
    "v": 0.05,
    "vol": 4396,
@@ -16690,7 +16806,7 @@
   },
   {
    "t": "BANX11",
-   "n": "TREND LF S1",
+   "n": "TREND ETF IDEX LETRAS FINANCEIRAS S1 CLASSE  DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 50.35,
    "v": 0.2,
    "vol": 4197,
@@ -16723,7 +16839,7 @@
   },
   {
    "t": "BDAP11",
-   "n": "BB ETF DAP5",
+   "n": "BB ETF ÍNDICE DAP5 B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 13.9,
    "v": 0.22,
    "vol": 4114,
@@ -16745,7 +16861,7 @@
   },
   {
    "t": "FIXA11",
-   "n": "BB FIXA11",
+   "n": "BB ETF RENDA FIXA PRÉ ÍNDICE FUTURO DE TAXAS DE JUROS S&P/B3  FUNDO DE ÍNDICE RESP LIMITADA",
    "p": 20.89,
    "v": 0.34,
    "vol": 4041,
@@ -16877,7 +16993,7 @@
   },
   {
    "t": "BIDB11",
-   "n": "FIC INTER",
+   "n": "INTER INFRA FC DE FIF INCENTIV DE INVEST EM INFRA RENDA FIXA CRÉD PRIV RESP LIMITADA",
    "p": 72.35,
    "v": -0.21,
    "vol": 3841,
@@ -16932,7 +17048,7 @@
   },
   {
    "t": "VTBR11",
-   "n": "NUVTGLOBALBR",
+   "n": "NU FTSE GLOBAL ALL CAP BRL HEDGE CLASSE DE ÍNDICE -  RESPONSABILIDADE LIMITADA",
    "p": 98.04,
    "v": -0.01,
    "vol": 3752,
@@ -16943,7 +17059,7 @@
   },
   {
    "t": "BNKS11",
-   "n": "INVESTOBANK",
+   "n": "INVESTO BRASIL BANCOS B3 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 42.52,
    "v": -0.26,
    "vol": 3747,
@@ -17020,7 +17136,7 @@
   },
   {
    "t": "GENB11",
-   "n": "ETF BTG GENB",
+   "n": "BTG PACTUAL S&P/B3 INGENIUS FUNDO DE ÍNDICE",
    "p": 23.36,
    "v": 2.01,
    "vol": 3589,
@@ -17064,7 +17180,7 @@
   },
   {
    "t": "MARG11",
-   "n": "BTG MARGDEB",
+   "n": "BTG PACTUAL MARGEM DEBÊNTURES ULTRA QUALIDADE DI B3 FUNDO DE ÍNDICE",
    "p": 128.01,
    "v": 0.09,
    "vol": 3514,
@@ -17229,7 +17345,7 @@
   },
   {
    "t": "LIQB11",
-   "n": "BTGP LIQB",
+   "n": "BTG PACTUAL TEVA ITBR TARGET 750 FUNDO DE ÍNDICE",
    "p": 106.35,
    "v": 0.13,
    "vol": 3305,
@@ -17306,7 +17422,7 @@
   },
   {
    "t": "AURO11",
-   "n": "ETF BV AURO",
+   "n": "BUENA VISTA NEOS GOLD HIGH INCOME INDEX FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 84.78,
    "v": -0.63,
    "vol": 3209,
@@ -17317,7 +17433,7 @@
   },
   {
    "t": "5PRE11",
-   "n": "IT NOW PRÉ 5",
+   "n": "IT NOW TEVA ITBR PRÉ 5 ANOS FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 54.84,
    "v": 0.55,
    "vol": 3205,
@@ -17350,7 +17466,7 @@
   },
   {
    "t": "DOLB11",
-   "n": "BTG SP DOLAR",
+   "n": "BTG PACTUAL REFERENCE S&P/B3 CAMBIAL FUNDO DE ÍNDICE",
    "p": 109.59,
    "v": 0.62,
    "vol": 3119,
@@ -17372,7 +17488,7 @@
   },
   {
    "t": "XBB511",
-   "n": "TREND IMA-B5",
+   "n": "TREND ETF IMA-B5 P2 CLASSE DE ÍNDICE -  RESPONSABILIDADE LIMITADA",
    "p": 51.39,
    "v": 0.33,
    "vol": 3091,
@@ -17394,7 +17510,7 @@
   },
   {
    "t": "AMAB11",
-   "n": "BTGP AMAB",
+   "n": "BTG PACTUAL AMAZÔNIA PARA TODOS IS FUNDO DE ÍNDICE",
    "p": 10.38,
    "v": 0,
    "vol": 3062,
@@ -17405,7 +17521,7 @@
   },
   {
    "t": "RBIF11",
-   "n": "FIC FI RB ES",
+   "n": "RIO BRAVO ESG IS FUNDO DE INVESTIMENTO FINANCEIRO",
    "p": 53.5,
    "v": -0.47,
    "vol": 3058,
@@ -17416,7 +17532,7 @@
   },
   {
    "t": "PKIN11",
-   "n": "B INDEX PKIN",
+   "n": "B-INDEX ETF CONNECT CHINA UNIVERSAL CSI 300 FUNDO DE ÍNDICE - RESP LIMITADA",
    "p": 110.14,
    "v": 2.38,
    "vol": 3052,
@@ -17482,7 +17598,7 @@
   },
   {
    "t": "DEBX11",
-   "n": "TRD CORE DI",
+   "n": "TREND ETF IDEX CDI CORE ESG CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 50.35,
    "v": 0,
    "vol": 2905,
@@ -17493,7 +17609,7 @@
   },
   {
    "t": "ABTC11",
-   "n": "BTGP ABTC",
+   "n": "BTG PACTUAL TEVA AUVP BITCOIN FEAR ARBITRAGE FUNDO DE ÍNDICE",
    "p": 89.77,
    "v": 1.18,
    "vol": 2897,
@@ -17581,7 +17697,7 @@
   },
   {
    "t": "ALUG11",
-   "n": "INVESTO ALUG",
+   "n": "INVESTO MSCI US REAL ESTATE ETF CLASSE DE ÍNDICE - IE - RESPONSABILIDADE LIMITADA",
    "p": 47.37,
    "v": -0.73,
    "vol": 2816,
@@ -17614,7 +17730,7 @@
   },
   {
    "t": "PIBB11",
-   "n": "IT NOW PIBB",
+   "n": "IT NOW PIBB IBRX-50 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 301.66,
    "v": -0.23,
    "vol": 2788,
@@ -17702,7 +17818,7 @@
   },
   {
    "t": "XDIV11",
-   "n": "TREND IDIV",
+   "n": "TREND ETF DIVIDENDOS B3 FUNDO DE ÍNDICE  CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 50.53,
    "v": 0.22,
    "vol": 2561,
@@ -17790,7 +17906,7 @@
   },
   {
    "t": "QDFI11",
-   "n": "QR DEFI",
+   "n": "QR BLOOMBERG DEFI FUNDO DE ÍNDICE - INVESTIMENTO NO EXTERIOR",
    "p": 1.7,
    "v": 3.03,
    "vol": 2487,
@@ -17801,7 +17917,7 @@
   },
   {
    "t": "SVAL11",
-   "n": "INVESTO SVAL",
+   "n": "INVESTO ETF S&P SMALLCAP 600 VALUE CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 153.44,
    "v": -0.92,
    "vol": 2465,
@@ -17834,7 +17950,7 @@
   },
   {
    "t": "QLBR11",
-   "n": "RBINVESTOETF",
+   "n": "RIO BRAVO INVESTO MARKETVECTOR BRAZIL MULTIFACTOR QUALITY FUNDO DE ÍNDICE",
    "p": 108.35,
    "v": -0.21,
    "vol": 2433,
@@ -17845,7 +17961,7 @@
   },
   {
    "t": "ISNT11",
-   "n": "ISENTO MAR28",
+   "n": "ITAÚ ISENTO MARÇO 28 FUNDO DE INVESTIMENTO EM COTAS DE FIIF EM INFRA RF - RESP LIMITADA",
    "p": 1190.22,
    "v": -0.44,
    "vol": 2416,
@@ -17900,7 +18016,7 @@
   },
   {
    "t": "BRAX11",
-   "n": "ISHARES BRAX",
+   "n": "ISHARES IBRX - ÍNDICE  BRASIL (IBrX-100) CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 140.46,
    "v": -0.1,
    "vol": 2396,
@@ -17933,7 +18049,7 @@
   },
   {
    "t": "XVAL11",
-   "n": "TREND VALOR",
+   "n": "TREND ETF GIANT VALOR BRASIL CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 41.97,
    "v": 0.21,
    "vol": 2306,
@@ -17999,7 +18115,7 @@
   },
   {
    "t": "USTK11",
-   "n": "INVESTO USTK",
+   "n": "INVESTO ETF MSCI US TECHNOLOGY CLASSE DE ÍNDICE - INVESTIMENTO NO EXTERIOR - RESP LIMITADA",
    "p": 21.92,
    "v": 0.23,
    "vol": 2273,
@@ -18021,7 +18137,7 @@
   },
   {
    "t": "CMDB11",
-   "n": "BTG COMMODIT",
+   "n": "BTG PACTUAL TEVA AÇÕES COMMODITIES BRASIL FUNDO DE ÍNDICE",
    "p": 15.83,
    "v": -0.06,
    "vol": 2245,
@@ -18153,7 +18269,7 @@
   },
   {
    "t": "ISTT11",
-   "n": "ISENTO SET29",
+   "n": "ITAÚ ISENTO SETEMBRO 29 FIC DE FUNDOS INCENTIVADOS DE INV FINANCEIRO EM INFRA RF RESP LIMITADA",
    "p": 1193.47,
    "v": 0.29,
    "vol": 2103,
@@ -18241,7 +18357,7 @@
   },
   {
    "t": "XB3011",
-   "n": "TREND NTNB30",
+   "n": "TREND ETF IDEX B30 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 56.78,
    "v": 0.41,
    "vol": 2015,
@@ -18318,7 +18434,7 @@
   },
   {
    "t": "BODI11",
-   "n": "FIC FI BODI",
+   "n": "BOCAINA INFRA CDI FIC DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM INFRA RENDA FIXA RESP LIMITADA",
    "p": 9.91,
    "v": -0.4,
    "vol": 1927,
@@ -18329,7 +18445,7 @@
   },
   {
    "t": "IVWO11",
-   "n": "INVESTOEMERG",
+   "n": "INVESTO FTSE EMERGING MARKETS ALL CAP CHINA  A INCLUSION CLASSE DE ÍNDICE RESPONS LIMITADADA",
    "p": 20.97,
    "v": 0.05,
    "vol": 1919,
@@ -18428,7 +18544,7 @@
   },
   {
    "t": "GXUS11",
-   "n": "GLPG GLBEXUS",
+   "n": "GALAPAGOS FTSE GLOBAL EQUITIES EX US FUNDO DE ÍNDICE",
    "p": 114.02,
    "v": 0.12,
    "vol": 1822,
@@ -18582,7 +18698,7 @@
   },
   {
    "t": "BPMW16",
-   "n": "FII BPMW",
+   "n": "BASÍLICA PARTNERS MEDWELL FUNDO DE INVESTIMENTO IMOBILIÁRIO FII RESPONSABILIDADE LIMITADA",
    "p": 1000,
    "v": 0,
    "vol": 1700,
@@ -18780,7 +18896,7 @@
   },
   {
    "t": "PACC11",
-   "n": "BTGINF CURTO",
+   "n": "BTG PACTUAL IMA-B 5 P2 FUNDO DE ÍNDICE",
    "p": 129.07,
    "v": 0.22,
    "vol": 1572,
@@ -18901,7 +19017,7 @@
   },
   {
    "t": "XETH11",
-   "n": "TREND ETH",
+   "n": "TREND ETF BLOOMBERG ETHEREUM CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 23.8,
    "v": 2.23,
    "vol": 1462,
@@ -18945,7 +19061,7 @@
   },
   {
    "t": "B5MB11",
-   "n": "BRAD IMA-B5M",
+   "n": "ETF BRADESCO IMAB5+ - RESPONSABILIDADE LIMITADA",
    "p": 140.74,
    "v": -0.02,
    "vol": 1429,
@@ -19022,7 +19138,7 @@
   },
   {
    "t": "DEFI11",
-   "n": "DEFI HASH",
+   "n": "HASHDEX DEFI INDEX FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 11.84,
    "v": 1.11,
    "vol": 1379,
@@ -19066,7 +19182,7 @@
   },
   {
    "t": "BITC11",
-   "n": "BPTEVABITC",
+   "n": "BTG PACTUAL TEVA BITCOIN FUNDO DE ÍNDICE",
    "p": 44.3,
    "v": 1.54,
    "vol": 1355,
@@ -19220,7 +19336,7 @@
   },
   {
    "t": "BNDX11",
-   "n": "INVESTO BNDX",
+   "n": "INVESTO BLOOMBERG GLOBAL BOND ETF CLASSE  DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 108.83,
    "v": 0.59,
    "vol": 1268,
@@ -19242,7 +19358,7 @@
   },
   {
    "t": "TRIG11",
-   "n": "TRG SMIC CAP",
+   "n": "ETF TRÍGONO TEVA AÇÕES MICRO CAP / SMALL CAP FUNDO DE ÍNDICE",
    "p": 38.55,
    "v": 0.13,
    "vol": 1258,
@@ -19253,7 +19369,7 @@
   },
   {
    "t": "XB3511",
-   "n": "TREND NTNB35",
+   "n": "TREND ETF IDEX B35 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 56.94,
    "v": 0.21,
    "vol": 1258,
@@ -19286,7 +19402,7 @@
   },
   {
    "t": "SPBZ11",
-   "n": "BTG SPHEDGE",
+   "n": "BTG PACTUAL S&P 500 FUTURES QUANTO BRL FUNDO DE ÍNDICE",
    "p": 119.24,
    "v": -1.09,
    "vol": 1228,
@@ -19462,7 +19578,7 @@
   },
   {
    "t": "IWMI11",
-   "n": "ETF BV IWMI",
+   "n": "BUENA VISTA NEOS RUSSELL 2000 HIGH INCOME INDEX FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 79.61,
    "v": -0.86,
    "vol": 1123,
@@ -19495,7 +19611,7 @@
   },
   {
    "t": "PRNX11",
-   "n": "BB ETF IRFM",
+   "n": "BB ETF IRF-M P2 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 101.95,
    "v": 0.28,
    "vol": 1110,
@@ -19539,7 +19655,7 @@
   },
   {
    "t": "OURO11",
-   "n": "B INDEX OURO",
+   "n": "B-INDEX ETF OURO BRL B3 FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 81.02,
    "v": -0.83,
    "vol": 1087,
@@ -19572,7 +19688,7 @@
   },
   {
    "t": "PREX11",
-   "n": "TREND IRFM",
+   "n": "TREND ETF IRF-M P2 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 54.77,
    "v": 0.27,
    "vol": 1056,
@@ -19627,7 +19743,7 @@
   },
   {
    "t": "SMAB11",
-   "n": "BTG SMLL CAP",
+   "n": "BTG PACTUAL SMLL B3 FUNDO DE ÍNDICE",
    "p": 7.25,
    "v": 0.14,
    "vol": 1044,
@@ -19638,7 +19754,7 @@
   },
   {
    "t": "GLDX11",
-   "n": "INVESTO GLDX",
+   "n": "CLASSE A DA INVESTO ETF SOLACTIVE GOLD SPOT INDEX DE FUNDO DE ÍNDICE  RESPONSABILIDADE LIMITADA",
    "p": 93.63,
    "v": 0,
    "vol": 1037,
@@ -19649,7 +19765,7 @@
   },
   {
    "t": "GBTC11",
-   "n": "GBTC BV HASH",
+   "n": "BUENA VISTA HASHDEX GOLD & BITCOIN FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 23.8,
    "v": 1.28,
    "vol": 1037,
@@ -19704,7 +19820,7 @@
   },
   {
    "t": "SPYR11",
-   "n": "B INDEX SPYR",
+   "n": "B-INDEX ETF S&P 500 BRL FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 114.48,
    "v": -0.72,
    "vol": 1010,
@@ -19759,7 +19875,7 @@
   },
   {
    "t": "BOL511",
-   "n": "B INDEX BOL",
+   "n": "B-INDEX ETF IMA-B 5 P2 FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 119.08,
    "v": 0.18,
    "vol": 1001,
@@ -19770,7 +19886,7 @@
   },
   {
    "t": "BPRE11",
-   "n": "B INDEX BPRE",
+   "n": "B-INDEX ETF IRF-M P2 FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 116.41,
    "v": 0.12,
    "vol": 1000,
@@ -19847,7 +19963,7 @@
   },
   {
    "t": "BEST11",
-   "n": "INVESTOBEST",
+   "n": "INVESTO BRAZIL BESST QUALITY FUNDO DE ÍNDICE",
    "p": 107.07,
    "v": -0.07,
    "vol": 978,
@@ -19902,7 +20018,7 @@
   },
   {
    "t": "03BK11",
-   "n": "GLPG JR03A",
+   "n": "GALAPAGOS TEVA ITBR TESOURO IPCA 3 ANOS FUNDO DE ÍNDICE",
    "p": 54.07,
    "v": 0.33,
    "vol": 923,
@@ -19924,7 +20040,7 @@
   },
   {
    "t": "10BK11",
-   "n": "GLPG JR10A",
+   "n": "GALAPAGOS TEVA ITBR TESOURO IPCA 10 ANOS FUNDO DE ÍNDICE",
    "p": 54.4,
    "v": -0.07,
    "vol": 915,
@@ -20045,7 +20161,7 @@
   },
   {
    "t": "VTUS11",
-   "n": "NUVTGLOBALUS",
+   "n": "NU FTSE GLOBAL ALL CAP USD CLASSE DE ÍNDICE -  RESPONSABILIDADE LIMITADA",
    "p": 100.57,
    "v": -0.1,
    "vol": 829,
@@ -20177,7 +20293,7 @@
   },
   {
    "t": "POWR11",
-   "n": "INVESTOPOWR",
+   "n": "INVESTO B3 ENERGIA ELÉTRICA FUNDO DE ÍNDICE",
    "p": 40.96,
    "v": 0.34,
    "vol": 798,
@@ -20199,7 +20315,7 @@
   },
   {
    "t": "CRPT11",
-   "n": "CRIPTO20 EMP",
+   "n": "EMPIRICUS TEVA CRIPTOMOEDAS TOP20 FUNDO DE ÍNDICE",
    "p": 9.98,
    "v": 0.1,
    "vol": 792,
@@ -20232,7 +20348,7 @@
   },
   {
    "t": "NUCL11",
-   "n": "INVESTO NUCL",
+   "n": "INVESTO MVIS GLOBAL URANIUM &  NUCLEAR ENERGY ETF CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 57.38,
    "v": -1.32,
    "vol": 787,
@@ -20265,7 +20381,7 @@
   },
   {
    "t": "SELI11",
-   "n": "BB ETF SELIC",
+   "n": "BB ETF TESOURO SELIC B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 104.56,
    "v": 0.17,
    "vol": 760,
@@ -20342,7 +20458,7 @@
   },
   {
    "t": "TOPY11",
-   "n": "ETF BV TOPY",
+   "n": "BUENA VISTA DEX VETTAFI NEOS MULTI HIGH INCOME FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITAD",
    "p": 118.52,
    "v": 0.26,
    "vol": 738,
@@ -20397,7 +20513,7 @@
   },
   {
    "t": "LLBR11",
-   "n": "NUSPLLBRHEDG",
+   "n": "NU S&P USD SELECT LEVERAGED LOAN BRL HEDGE  CARRY CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 101.75,
    "v": -0.84,
    "vol": 710,
@@ -20562,7 +20678,7 @@
   },
   {
    "t": "FSPY11",
-   "n": "GLPG SP500 F",
+   "n": "GALAPAGOS S&P 500 & TEVA ITBR TESOURO SELIC IPCA+ 20/80 FUNDO DE ÍNDICE",
    "p": 101.94,
    "v": 0.11,
    "vol": 680,
@@ -20595,7 +20711,7 @@
   },
   {
    "t": "HTEK11",
-   "n": "IT NOW HCARE",
+   "n": "IT NOW MORNINGSTAR XT US HEALTHCARE FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 91.73,
    "v": -0.14,
    "vol": 673,
@@ -20672,7 +20788,7 @@
   },
   {
    "t": "BVBR11",
-   "n": "INVCONSTQBRL",
+   "n": "INVESTO CONSTÂNCIA FATORES DEFENSIVIDADE FUNDO DE ÍNDICE",
    "p": 20.36,
    "v": -0.29,
    "vol": 623,
@@ -20705,7 +20821,7 @@
   },
   {
    "t": "CASA11",
-   "n": "ETF CASA",
+   "n": "BUENA VISTA NEOS REAL ESTATE HIGH INCOME BR INDEX FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 92.65,
    "v": -0.09,
    "vol": 614,
@@ -20716,7 +20832,7 @@
   },
   {
    "t": "BIMA11",
-   "n": "BB ETF IMA-B",
+   "n": "BB ETF IMA-B FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 100.75,
    "v": 0.08,
    "vol": 610,
@@ -20727,7 +20843,7 @@
   },
   {
    "t": "AGGX11",
-   "n": "TREND US BND",
+   "n": "TREND ETF BLOOMBERG AGGREGATE US BONDS CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 55.1,
    "v": 0.69,
    "vol": 606,
@@ -20925,7 +21041,7 @@
   },
   {
    "t": "NB0511",
-   "n": "NUIPCA05ANOS",
+   "n": "NU TESOURO IPCA B3 PRAZO 5 ANOS CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 54.52,
    "v": 0.31,
    "vol": 542,
@@ -20936,7 +21052,7 @@
   },
   {
    "t": "FMUN11",
-   "n": "GLPG MUNDO F",
+   "n": "GALAPAGOS FTSE GLOBAL EQUITY ALL CAP & TEVA ITBR TESOURO SELIC IPCA+ 20/80 FUNDO DE ÍNDICE",
    "p": 101.95,
    "v": 0.15,
    "vol": 541,
@@ -20980,7 +21096,7 @@
   },
   {
    "t": "XBIT11",
-   "n": "TREND BTC",
+   "n": "TREND ETF BLOOMBERG BITCOIN CLASSE DE  ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 26.77,
    "v": 1.29,
    "vol": 530,
@@ -20991,7 +21107,7 @@
   },
   {
    "t": "ISUS11",
-   "n": "IT NOW ISE",
+   "n": "IT NOW ISE FUNDO DE ÍNDICE INVESTIMENTO SUSTENTÁVEL - RESPONSABILIDADE LIMITADA",
    "p": 41.42,
    "v": 0.22,
    "vol": 528,
@@ -21057,7 +21173,7 @@
   },
   {
    "t": "XB6011",
-   "n": "TREND NTNB60",
+   "n": "TREND ETF IDEX B60 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 54.3,
    "v": -0.51,
    "vol": 511,
@@ -21068,7 +21184,7 @@
   },
   {
    "t": "XB4511",
-   "n": "TREND NTNB45",
+   "n": "TREND ETF IDEX B45 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 54.51,
    "v": 0,
    "vol": 510,
@@ -21112,7 +21228,7 @@
   },
   {
    "t": "GLDI11",
-   "n": "IT NOW GOLD",
+   "n": "IT NOW GOLD BRL FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 46.99,
    "v": -0.8,
    "vol": 504,
@@ -21222,7 +21338,7 @@
   },
   {
    "t": "XB5011",
-   "n": "TREND NTNB50",
+   "n": "TREND ETF IDEX B50 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 55.76,
    "v": -0.38,
    "vol": 500,
@@ -21442,7 +21558,7 @@
   },
   {
    "t": "ISET11",
-   "n": "ISENTO SET28",
+   "n": "ITAÚ ISENTO SETEMBRO 28 FUNDO DE INVESTIMENTO EM COTAS DE FIIF EM INFRA RF RESP LIMITADA",
    "p": 121.81,
    "v": -0.08,
    "vol": 474,
@@ -21464,7 +21580,7 @@
   },
   {
    "t": "FOMO11",
-   "n": "FOMO HASH",
+   "n": "HASHDEX MOMENTUM FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 14.5,
    "v": 1.26,
    "vol": 466,
@@ -21497,7 +21613,7 @@
   },
   {
    "t": "BZEQ11",
-   "n": "BTGP BZEQ",
+   "n": "BTG PACTUAL MSCI BRAZIL 25/50 FUNDO DE ÍNDICE",
    "p": 97.55,
    "v": -0.28,
    "vol": 453,
@@ -21530,7 +21646,7 @@
   },
   {
    "t": "NOVO11",
-   "n": "ETF BV NOVO",
+   "n": "BUENA VISTA NASDAQ NOVO BRAZIL TOTAL RETURN FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 48.82,
    "v": -1.97,
    "vol": 446,
@@ -21585,7 +21701,7 @@
   },
   {
    "t": "XSPI11",
-   "n": "ETF BV XSPI",
+   "n": "BUENA VISTA DEX VETTAFI NEOS BOOSTED S&P 500 HIGH INCOME FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITAD",
    "p": 107.4,
    "v": -0.62,
    "vol": 425,
@@ -21640,7 +21756,7 @@
   },
   {
    "t": "NB0211",
-   "n": "NUIPCA02ANOS",
+   "n": "NU TESOURO IPCA B3 PRAZO 2 ANOS CLASSE DE  ÍNDICE -RESPONSABILIDADE LIMITADA",
    "p": 54.13,
    "v": 0.3,
    "vol": 405,
@@ -21783,7 +21899,7 @@
   },
   {
    "t": "FIXX11",
-   "n": "ETF FIXX",
+   "n": "BUENA VISTA NEOS ENCHANCED INCOME 1-3 MONTH T-BILL ETF BR INDEX FUNDO DE ÍNDICE - RESP LIMITADA",
    "p": 104.35,
    "v": 0.49,
    "vol": 380,
@@ -21794,7 +21910,7 @@
   },
   {
    "t": "NB1011",
-   "n": "NUIPCA10ANOS",
+   "n": "NU TESOURO IPCA B3 PRAZO 10 ANOS CLASSE DE  ÍNDICE -RESPONSABILIDADE LIMITADA",
    "p": 53.91,
    "v": -0.02,
    "vol": 376,
@@ -21827,7 +21943,7 @@
   },
   {
    "t": "GDIV11",
-   "n": "ETF BV GDIV",
+   "n": "BUENA VISTA DEX NEOS INTERNATIONAL HIGH INCOME FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 101.95,
    "v": 0.38,
    "vol": 361,
@@ -21937,7 +22053,7 @@
   },
   {
    "t": "QQQQ11",
-   "n": "ETF QQQQ",
+   "n": "BUENA VISTA NASDAQ-100 HIGH BETA INDEX FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 130.99,
    "v": -0.1,
    "vol": 344,
@@ -22036,7 +22152,7 @@
   },
   {
    "t": "PLUS11",
-   "n": "ETF BV PLUS",
+   "n": "BUENA VISTA DEX VETTAFI NEOS CDI PLUS FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 101.32,
    "v": -0.04,
    "vol": 323,
@@ -22080,7 +22196,7 @@
   },
   {
    "t": "TSOU11",
-   "n": "BB ETF LFTB",
+   "n": "BB ETF LFT-B B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 100.64,
    "v": 0.16,
    "vol": 310,
@@ -22458,14 +22574,14 @@
    "p": 111.1,
    "v": 0.19,
    "vol": 272,
-   "mc": 1505667940383.434,
+   "mc": 1505465330224.639,
    "s": "Finance",
    "tp": "bdr",
    "logo": "https://icons.brapi.dev/icons/H1SB34.svg"
   },
   {
    "t": "DINF11",
-   "n": "BTGP DINF",
+   "n": "BTG PACTUAL TEVA INFRAESTRUTURA HÍBRIDO FUNDO DE ÍNDICE",
    "p": 10.05,
    "v": 0.2,
    "vol": 272,
@@ -22564,7 +22680,7 @@
   },
   {
    "t": "REVE11",
-   "n": "IT NOW GREEN",
+   "n": "IT NOW RUSSELL® 1000 GREEN REVENUES 50 FUNDO DE ÍNDICE INVESTIMENTO SUSTENTÁVEL RESP LIMITADA",
    "p": 83.9,
    "v": 0.14,
    "vol": 262,
@@ -22575,7 +22691,7 @@
   },
   {
    "t": "HYPH11",
-   "n": "HYPE HASH",
+   "n": "HASHDEX NASDAQ HYPERLIQUID FUNDO DE ÍNDICE",
    "p": 23.27,
    "v": 1.17,
    "vol": 260,
@@ -22729,7 +22845,7 @@
   },
   {
    "t": "FDIV11",
-   "n": "GLPG IDIV FA",
+   "n": "GALAPAGOS B3 IDIV & TEVA ITBR TESOURO SELIC IPCA+ 20/80 FUNDO DE ÍNDICE",
    "p": 101.59,
    "v": 0.09,
    "vol": 245,
@@ -22773,7 +22889,7 @@
   },
   {
    "t": "XCAP11",
-   "n": "TREND SMALL",
+   "n": "TREND ETF SMALL CAPS SMART REBAL B3 CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 46.88,
    "v": 0.36,
    "vol": 242,
@@ -22894,7 +23010,7 @@
   },
   {
    "t": "ISNN11",
-   "n": "ISENTO JUL28",
+   "n": "ITAÚ ISENTO JULHO 28 FIC DE FUNDOS INCENTIVADOS DE INV FINANCEIRO EM INFRA RF RESP LIMITADA",
    "p": 1152,
    "v": 0.43,
    "vol": 229,
@@ -22993,7 +23109,7 @@
   },
   {
    "t": "LFIN11",
-   "n": "BTGP LFIN",
+   "n": "BTG PACTUAL TEVA LETRAS FINANCEIRAS DI QUALIDADE FUNDO DE ÍNDICE",
    "p": 118.47,
    "v": 0.1,
    "vol": 214,
@@ -23103,7 +23219,7 @@
   },
   {
    "t": "GICP11",
-   "n": "GENIAL DEBDI",
+   "n": "GENIAL TEVA DEBÊNTURES DI QUALITY HIGH BETA  FUNDO DE ÍNDICE",
    "p": 11.57,
    "v": 0.17,
    "vol": 205,
@@ -23140,7 +23256,7 @@
    "p": 34.5,
    "v": 2.99,
    "vol": 200,
-   "mc": 7302135061,
+   "mc": 6363111397,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/EKTR4.svg"
@@ -23224,7 +23340,7 @@
   },
   {
    "t": "BDEV11",
-   "n": "B INDEX BDEV",
+   "n": "B-INDEX ETF B3 BRASIL SETORES ESTRATÉGICOS FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 101.46,
    "v": 0.26,
    "vol": 200,
@@ -23301,7 +23417,7 @@
   },
   {
    "t": "MILL11",
-   "n": "DIGITAL LIFE",
+   "n": "IT NOW MORNINGSTAR US DIGITAL LIFESTYLE FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 93.91,
    "v": 0.92,
    "vol": 198,
@@ -23400,7 +23516,7 @@
   },
   {
    "t": "PACL11",
-   "n": "BTGP IMAB5",
+   "n": "BTG PACTUAL IMA-B 5+ FUNDO DE ÍNDICE",
    "p": 117.66,
    "v": -0.03,
    "vol": 185,
@@ -23433,7 +23549,7 @@
   },
   {
    "t": "STRH11",
-   "n": "STRC HASH",
+   "n": "HASHDEX STRATEGY PREFERRED STRC DIVIDENDOS BRL FUNDO DE ÍNDICE",
    "p": 100.74,
    "v": 0.16,
    "vol": 183,
@@ -23653,7 +23769,7 @@
   },
   {
    "t": "GOVE11",
-   "n": "IT NOW IGCT",
+   "n": "IT NOW IGCT FUNDO DE INDICE INVESTIMENTO SUSTENTÁVEL RESPONSABILIDADE LIMITADA",
    "p": 72.32,
    "v": 0.67,
    "vol": 154,
@@ -23774,7 +23890,7 @@
   },
   {
    "t": "SILK11",
-   "n": "IT NOW CHINA",
+   "n": "IT NOW ETF CONNECT E FUND MSCI CHINA  A50 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 57.02,
    "v": 2.37,
    "vol": 148,
@@ -23829,7 +23945,7 @@
   },
   {
    "t": "BRIA11",
-   "n": "B-INDEX BRIA",
+   "n": "B-INDEX ETF FTSE AI GLOBAL LEADERS FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 104.58,
    "v": 0.38,
    "vol": 140,
@@ -23873,7 +23989,7 @@
   },
   {
    "t": "PIPE11",
-   "n": "ETF BV PIPE",
+   "n": "BUENA VISTA DEX VETTAFI NEOS ENERGY INFRASTRUCTURE HIGH INCOME FUNDO DE ÍNDICE DE RESPONSABILIDADE L",
    "p": 103.43,
    "v": 0.43,
    "vol": 137,
@@ -23939,7 +24055,7 @@
   },
   {
    "t": "CLOB11",
-   "n": "BTGP CLOB",
+   "n": "BTG PACTUAL DYNAMIC BALANCED CLO FUNDO DE ÍNDICE",
    "p": 105.41,
    "v": 0.67,
    "vol": 132,
@@ -23950,7 +24066,7 @@
   },
   {
    "t": "BMMT11",
-   "n": "B INDEX MOME",
+   "n": "B- INDEX MORNINGSTAR BRASIL MOMENTO FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 153.86,
    "v": 0.13,
    "vol": 131,
@@ -24159,7 +24275,7 @@
   },
   {
    "t": "AGRI11",
-   "n": "BB ETF IAGRO",
+   "n": "BB ETF IAGRO-FFS B3 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 39.44,
    "v": 0.69,
    "vol": 115,
@@ -24203,7 +24319,7 @@
   },
   {
    "t": "OLEO11",
-   "n": "INVESTOOLEO",
+   "n": "INVESTO OIL SERVICES CLASSE DE ÍNDICE -  RESPONSABILIDADE LIMITADA",
    "p": 20.51,
    "v": -1.2,
    "vol": 112,
@@ -24247,7 +24363,7 @@
   },
   {
    "t": "NTB511",
-   "n": "BB ETF IMAB5",
+   "n": "BB ETF IMA-B 5 P2 FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 101.51,
    "v": 0.23,
    "vol": 110,
@@ -24302,7 +24418,7 @@
   },
   {
    "t": "TECX11",
-   "n": "B INDEX TECX",
+   "n": "B-INDEX ETF CONNECT CHINA AMC CHINEXT FUNDO DE ÍNDICE - RESP LIMITADA",
    "p": 116,
    "v": 0.2,
    "vol": 108,
@@ -24445,7 +24561,7 @@
   },
   {
    "t": "BDEF11",
-   "n": "B INDEX DEFE",
+   "n": "B-INDEX MORNINGSTAR SETORES DEFENSIVOS BRASIL FUNDO DE INDICE - RESPONSABILIDADE LIMITADA",
    "p": 161.25,
    "v": 0.78,
    "vol": 102,
@@ -24676,7 +24792,7 @@
   },
   {
    "t": "BCIC11",
-   "n": "B INDEX CICL",
+   "n": "B-INDEX MORNINGSTAR SETORES CICLICOS BRASIL FUNDO DE INDICE - RESPONSABILIDADE LIMITADA",
    "p": 123.47,
    "v": -0.16,
    "vol": 100,
@@ -24819,7 +24935,7 @@
   },
   {
    "t": "BREW11",
-   "n": "B INDEX BREW",
+   "n": "B-INDEX MORNINGSTAR BRASIL PESOS IGUAIS FUNDO DE INDICE - RESPONSABILIDADE LIMITADA",
    "p": 134.83,
    "v": 0.1,
    "vol": 100,
@@ -25028,7 +25144,7 @@
   },
   {
    "t": "LTNB11",
-   "n": "BTGP IRFM",
+   "n": "BTG PACTUAL IRF-M P2 FUNDO DE ÍNDICE",
    "p": 121.03,
    "v": 0.17,
    "vol": 94,
@@ -25215,7 +25331,7 @@
   },
   {
    "t": "GBIT11",
-   "n": "GLPG BITCOIN",
+   "n": "GALAPAGOS BITCOIN CME CF FUNDO DE ÍNDICE",
    "p": 52.49,
    "v": 0.67,
    "vol": 78,
@@ -25270,7 +25386,7 @@
   },
   {
    "t": "NCDI11",
-   "n": "NUCDISELICB3",
+   "n": "NU CDI TESOURO SELIC B3 CLASSE DE ÍNDICE -RESPONSABILIDADE LIMITADA",
    "p": 117.18,
    "v": 0.09,
    "vol": 72,
@@ -25688,7 +25804,7 @@
   },
   {
    "t": "FBOV11",
-   "n": "GLPG IBOV FA",
+   "n": "GALAPAGOS B3 IBOVESPA & TEVA ITBR TESOURO SELIC IPCA+ 20/80 FUNDO DE ÍNDICE",
    "p": 101.58,
    "v": 0.21,
    "vol": 50,
@@ -25809,7 +25925,7 @@
   },
   {
    "t": "ELAS11",
-   "n": "SAFRAETFELAS",
+   "n": "SAFRA ETF MULHERES NA LIDERANÇA FUNDO DE ÍNDICE DE AÇÕES INVESTIMENTO SUSTENTÁVEL - RESP LIMITADA",
    "p": 165.58,
    "v": 0.23,
    "vol": 49,
@@ -25952,7 +26068,7 @@
   },
   {
    "t": "GLMP11",
-   "n": "GLPG ENE LMP",
+   "n": "GALAPAGOS TEVA AÇÕES ENERGIA LIMPA IS ESG FUNDO DE ÍNDICE",
    "p": 93.36,
    "v": 0.15,
    "vol": 44,
@@ -26139,7 +26255,7 @@
   },
   {
    "t": "PRAF11",
-   "n": "GLPG PRATA",
+   "n": "GALAPAGOS PRATA FÍSICA DEX FUNDO DE ÍNDICE",
    "p": 67.81,
    "v": -0.72,
    "vol": 36,
@@ -26161,7 +26277,7 @@
   },
   {
    "t": "BIZD11",
-   "n": "INVESTO BIZD",
+   "n": "INVESTO MVIS®US BUSINESS DEVELOPMENT COMPANIES INDEX ETF FUNDO DE ÍNDICE",
    "p": 77.53,
    "v": -2.83,
    "vol": 34,
@@ -26183,7 +26299,7 @@
   },
   {
    "t": "PEVC11",
-   "n": "INVESTO PEVC",
+   "n": "INVESTO BLUESTAR TOP 10 US LISTED ALTERNATIVE ASSET MANAGERS ETF FUNDO DE INVESTIMENTO DE ÍNDICE - I",
    "p": 167.89,
    "v": -1.14,
    "vol": 34,
@@ -26304,7 +26420,7 @@
   },
   {
    "t": "XF3711",
-   "n": "TREND DI 37",
+   "n": "TREND ETF PREFIXADO DI 2037 CLASSE DE ÍNDICE  RESPONSABILIDADE LIMITADA",
    "p": 46.63,
    "v": -0.09,
    "vol": 31,
@@ -26546,7 +26662,7 @@
   },
   {
    "t": "3PRE11",
-   "n": "GLPG PRE3A",
+   "n": "GALAPAGOS TEVA ITBR TESOURO PRÉ FIXADO 3 ANOS FUNDO DE ÍNDICE",
    "p": 55.62,
    "v": 0.32,
    "vol": 27,
@@ -26766,7 +26882,7 @@
   },
   {
    "t": "MOND11",
-   "n": "ETF BV MOND",
+   "n": "BUENA VISTA BLOOMBERG MULTI-THEMATIC TOTAL RETURN FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 52.61,
    "v": 0.31,
    "vol": 21,
@@ -26986,7 +27102,7 @@
   },
   {
    "t": "HERT11",
-   "n": "ETF HEQREITS",
+   "n": "HEDGE BRASIL EQUITY REITS FUNDO DE ÍNDICE DE RESPONSABILIDADE LIMITADA",
    "p": 19.81,
    "v": -0.25,
    "vol": 17,
@@ -27041,7 +27157,7 @@
   },
   {
    "t": "RICO11",
-   "n": "ETF RICO",
+   "n": "BUENA VISTA BLOOMBERG US BILLIONAIRES INVESTMENT SELECT INDEX FUNDO DE ÍNDICE - RESP LIMITADA",
    "p": 34.01,
    "v": -0.85,
    "vol": 17,
@@ -27140,7 +27256,7 @@
   },
   {
    "t": "ECOO11",
-   "n": "ISHARES ECOO",
+   "n": "ISHARES INDICE CARBONO EFICIENTE (ICO2)  BRASIL IS CLASSE DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 138.94,
    "v": 1.11,
    "vol": 16,
@@ -27426,7 +27542,7 @@
   },
   {
    "t": "JOGO11",
-   "n": "INVESTO JOGO",
+   "n": "INVESTO ETF GLOBAL VIDEO GAMING & ESPORTS CLASSE DE ÍNDICE - IE - RESPONSABILIDADE LIMITADA",
    "p": 149.12,
    "v": 0.87,
    "vol": 12,
@@ -27756,7 +27872,7 @@
   },
   {
    "t": "XBOV11",
-   "n": "CAIXAETFXBOV",
+   "n": "CAIXA ETF IBOVESPA FUNDO DE ÍNDICE - RESPONSABILIDADE LIMITADA",
    "p": 164.25,
    "v": -0.08,
    "vol": 10,
@@ -27855,7 +27971,7 @@
   },
   {
    "t": "BRAZ11",
-   "n": "BB ETF BRAZ",
+   "n": "BB ETF ÍNDICE BOVESPA B3 BR+ FUNDO DE ÍNDICE RESPONSABILIDADE LIMITADA",
    "p": 11.72,
    "v": 1.65,
    "vol": 10,
@@ -28361,7 +28477,7 @@
   },
   {
    "t": "OROF11",
-   "n": "GLPG OURO",
+   "n": "GALAPAGOS OURO FÍSICO DEX FUNDO DE ÍNDICE",
    "p": 90.19,
    "v": 0.32,
    "vol": 6,
@@ -28482,7 +28598,7 @@
   },
   {
    "t": "S1BK11",
-   "n": "BTGP S1BK",
+   "n": "BTG PACTUAL REFERENCE TEVA AÇÕES BANCOS S1 FUNDO DE ÍNDICE",
    "p": 71.35,
    "v": -0.14,
    "vol": 6,
@@ -29120,7 +29236,7 @@
   },
   {
    "t": "EUAT11",
-   "n": "GLPG EUA TM",
+   "n": "GALAPAGOS MORNINGSTAR US TOTAL MARKET AÇÕES FUNDO DE ÍNDICE",
    "p": 104.36,
    "v": 1.07,
    "vol": 4,
@@ -29384,7 +29500,7 @@
   },
   {
    "t": "GLFT11",
-   "n": "GLPG TEVALFT",
+   "n": "GALAPAGOS TEVA TESOURO SELIC FUNDO DE ÍNDICE",
    "p": 117.53,
    "v": 0.11,
    "vol": 3,
@@ -29410,7 +29526,7 @@
    "p": 34.45,
    "v": -0.12,
    "vol": 3,
-   "mc": 7302135061,
+   "mc": 6363111397,
    "s": "Utilities",
    "tp": "stock",
    "logo": "https://icons.brapi.dev/icons/EKTR4F.svg"
